@@ -36,5 +36,20 @@
   "groups": [],
   "accent": "#0f766e",
   "built": true
+ },
+ {
+  "slug": "smoke-test-oslo",
+  "title": "Smoke Test Oslo",
+  "subtitle": "Oslo · Bergen",
+  "start": "2027-08-01",
+  "end": "2027-08-06",
+  "nights": 4,
+  "people": [
+   "Ana",
+   "Ben"
+  ],
+  "groups": [],
+  "accent": "#0f766e",
+  "built": true
  }
 ]
