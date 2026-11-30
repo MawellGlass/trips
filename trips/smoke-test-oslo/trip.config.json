@@ -32,5 +32,6 @@
   },
   "theme": {
     "accent": "#0f766e"
-  }
+  },
+  "hideTabs": []
 }

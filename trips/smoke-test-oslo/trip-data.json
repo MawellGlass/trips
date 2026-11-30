@@ -288,7 +288,14 @@
     ],
     "spend": []
   },
-  "decisions": [],
+  "decisions": [
+    {
+      "id": 1,
+      "q": "Fjord cruise or train?",
+      "options": "",
+      "status": "open"
+    }
+  ],
   "choices": {},
   "suggestions": [],
   "packing": {
