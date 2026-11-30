@@ -1,0 +1,748 @@
+{
+  "meta": {
+    "title": "Family Reunion 2027",
+    "subtitle": "Rome · Florence · Barcelona",
+    "startDate": "2027-06-20",
+    "endDate": "2027-06-29",
+    "nights": 8,
+    "flyIn": "Rome",
+    "flyOut": "Barcelona → PHL",
+    "travelers": "Rivera family + Chen family",
+    "diningProfile": "Sam: pescatarian · Mei: vegetarian · Lily: nut allergy",
+    "lastUpdated": "2026-11-30"
+  },
+  "segments": [
+    {
+      "city": "Rome",
+      "country": "Italy",
+      "flag": "🇮🇹",
+      "checkin": "2027-06-21",
+      "checkout": "2027-06-24",
+      "nights": 3,
+      "role": "Arrival",
+      "blurb": ""
+    },
+    {
+      "city": "Florence",
+      "country": "Italy",
+      "flag": "🇮🇹",
+      "checkin": "2027-06-24",
+      "checkout": "2027-06-26",
+      "nights": 2,
+      "role": "Stop 2",
+      "blurb": ""
+    },
+    {
+      "city": "Barcelona",
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "checkin": "2027-06-26",
+      "checkout": "2027-06-29",
+      "nights": 3,
+      "role": "Final stop",
+      "blurb": ""
+    }
+  ],
+  "flights": [
+    {
+      "leg": "PHL → Rome",
+      "dir": "Outbound",
+      "dates": "Jun 20",
+      "carrier": "",
+      "detail": "",
+      "status": "to_book",
+      "conf": ""
+    },
+    {
+      "leg": "Barcelona → PHL",
+      "dir": "Return",
+      "dates": "Jun 29",
+      "carrier": "",
+      "detail": "",
+      "status": "to_book",
+      "conf": ""
+    }
+  ],
+  "hotels": [
+    {
+      "city": "Rome",
+      "dates": "6/21–6/24",
+      "nights": 3,
+      "status": "to_book",
+      "name": "",
+      "conf": "",
+      "address": "",
+      "price": "",
+      "notes": "",
+      "lat": null,
+      "lng": null,
+      "rooms": [
+        {
+          "who": "riverafamily",
+          "type": "",
+          "conf": ""
+        },
+        {
+          "who": "chenfamily",
+          "type": "",
+          "conf": ""
+        }
+      ]
+    },
+    {
+      "city": "Florence",
+      "dates": "6/24–6/26",
+      "nights": 2,
+      "status": "to_book",
+      "name": "",
+      "conf": "",
+      "address": "",
+      "price": "",
+      "notes": "",
+      "lat": null,
+      "lng": null,
+      "rooms": [
+        {
+          "who": "riverafamily",
+          "type": "",
+          "conf": ""
+        },
+        {
+          "who": "chenfamily",
+          "type": "",
+          "conf": ""
+        }
+      ]
+    },
+    {
+      "city": "Barcelona",
+      "dates": "6/26–6/29",
+      "nights": 3,
+      "status": "to_book",
+      "name": "",
+      "conf": "",
+      "address": "",
+      "price": "",
+      "notes": "",
+      "lat": null,
+      "lng": null,
+      "rooms": [
+        {
+          "who": "riverafamily",
+          "type": "",
+          "conf": ""
+        },
+        {
+          "who": "chenfamily",
+          "type": "",
+          "conf": ""
+        }
+      ]
+    }
+  ],
+  "trains": [
+    {
+      "n": 1,
+      "date": "6/24",
+      "route": "Rome → Florence",
+      "service": "Train (TBD)",
+      "time": "Time TBD",
+      "book": "Not booked yet",
+      "status": "to_book"
+    },
+    {
+      "n": 2,
+      "date": "6/26",
+      "route": "Florence → Barcelona",
+      "service": "flight",
+      "time": "Time TBD",
+      "book": "Not booked yet",
+      "status": "to_book"
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-06-20",
+      "dow": "Sun",
+      "city": "PHL → Rome",
+      "travel": true,
+      "cities": [
+        "Rome"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "✈ Fly PHL → Rome (overnight)",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-21",
+      "dow": "Mon",
+      "city": "Rome",
+      "travel": false,
+      "cities": [
+        "Rome"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check in: Rome",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-22",
+      "dow": "Tue",
+      "city": "Rome",
+      "travel": false,
+      "cities": [
+        "Rome"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-06-23",
+      "dow": "Wed",
+      "city": "Rome",
+      "travel": false,
+      "cities": [
+        "Rome"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-06-24",
+      "dow": "Thu",
+      "city": "Rome → Florence",
+      "travel": true,
+      "cities": [
+        "Rome",
+        "Florence"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check out in Rome",
+          "status": "open"
+        },
+        {
+          "time": "",
+          "text": "🚆 Rome → Florence",
+          "status": "to_book"
+        },
+        {
+          "time": "",
+          "text": "🏨 Check in: Florence",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-25",
+      "dow": "Fri",
+      "city": "Florence",
+      "travel": false,
+      "cities": [
+        "Florence"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-06-26",
+      "dow": "Sat",
+      "city": "Florence → Barcelona",
+      "travel": true,
+      "cities": [
+        "Florence",
+        "Barcelona"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check out in Florence",
+          "status": "open"
+        },
+        {
+          "time": "",
+          "text": "🚆 Florence → Barcelona",
+          "status": "to_book"
+        },
+        {
+          "time": "",
+          "text": "🏨 Check in: Barcelona",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-27",
+      "dow": "Sun",
+      "city": "Barcelona",
+      "travel": false,
+      "cities": [
+        "Barcelona"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-06-28",
+      "dow": "Mon",
+      "city": "Barcelona",
+      "travel": false,
+      "cities": [
+        "Barcelona"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-06-29",
+      "dow": "Tue",
+      "city": "Barcelona → PHL",
+      "travel": true,
+      "cities": [
+        "Barcelona"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check out",
+          "status": "open"
+        },
+        {
+          "time": "",
+          "text": "✈ Fly home Barcelona → PHL",
+          "status": "to_book"
+        }
+      ]
+    }
+  ],
+  "dining": [],
+  "shopping": [],
+  "tickets": [],
+  "budget": {
+    "baseCurrency": "USD",
+    "rates": {
+      "USD": 1,
+      "EUR": 1.094
+    },
+    "ratesDate": "2026-11-30",
+    "note": "Estimates in each line's own currency. Rates fill in live when online; the rates saved here are only a fallback.",
+    "lines": [
+      {
+        "cat": "Flights",
+        "label": "PHL → Rome (outbound)",
+        "date": "Jun 20",
+        "cur": "USD",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Flights",
+        "label": "Barcelona → PHL (home)",
+        "date": "Jun 29",
+        "cur": "USD",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Hotels",
+        "label": "Rome — 3 nights",
+        "date": "Jun 21",
+        "cur": "EUR",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Hotels",
+        "label": "Florence — 2 nights",
+        "date": "Jun 24",
+        "cur": "EUR",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Hotels",
+        "label": "Barcelona — 3 nights",
+        "date": "Jun 26",
+        "cur": "EUR",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Transport",
+        "label": "Rome → Florence",
+        "date": "6/24",
+        "cur": "EUR",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Transport",
+        "label": "Florence → Barcelona",
+        "date": "6/26",
+        "cur": "EUR",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Food & fun",
+        "label": "Rome — meals & sights",
+        "date": "Jun 21",
+        "cur": "EUR",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "planned",
+        "note": "Daily spending estimate",
+        "bucket": true
+      },
+      {
+        "cat": "Food & fun",
+        "label": "Florence — meals & sights",
+        "date": "Jun 24",
+        "cur": "EUR",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "planned",
+        "note": "Daily spending estimate",
+        "bucket": true
+      },
+      {
+        "cat": "Food & fun",
+        "label": "Barcelona — meals & sights",
+        "date": "Jun 26",
+        "cur": "EUR",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "planned",
+        "note": "Daily spending estimate",
+        "bucket": true
+      }
+    ],
+    "spend": []
+  },
+  "decisions": [],
+  "choices": {},
+  "suggestions": [],
+  "packing": {
+    "note": "Starter list — edit it in Trip Studio. Ticks and quantities sync between phones once sync is on.",
+    "bags": [],
+    "sections": [
+      {
+        "id": "docs",
+        "icon": "🛂",
+        "title": "Documents & money",
+        "hint": "Keep these on you, never in checked bags",
+        "items": [
+          {
+            "id": "docs-1",
+            "who": "both",
+            "t": "Passport (valid 6+ months past the return date)"
+          },
+          {
+            "id": "docs-2",
+            "who": "both",
+            "t": "Driver's license"
+          },
+          {
+            "id": "docs-3",
+            "who": "both",
+            "t": "Credit cards (2, kept apart)"
+          },
+          {
+            "id": "docs-4",
+            "who": "both",
+            "t": "Some local cash for day 1"
+          },
+          {
+            "id": "docs-5",
+            "who": "shared:riverafamily",
+            "t": "Travel insurance details"
+          },
+          {
+            "id": "docs-6",
+            "who": "shared:chenfamily",
+            "t": "Travel insurance details"
+          },
+          {
+            "id": "docs-7",
+            "who": "shared:riverafamily",
+            "t": "Printed copies of bookings"
+          },
+          {
+            "id": "docs-8",
+            "who": "shared:chenfamily",
+            "t": "Printed copies of bookings"
+          }
+        ]
+      },
+      {
+        "id": "clothes",
+        "icon": "👕",
+        "title": "Clothes",
+        "hint": "Check the Today tab weather a week out",
+        "items": [
+          {
+            "id": "clothes-1",
+            "who": "both",
+            "t": "Tops",
+            "qty": 5
+          },
+          {
+            "id": "clothes-2",
+            "who": "both",
+            "t": "Bottoms",
+            "qty": 3
+          },
+          {
+            "id": "clothes-3",
+            "who": "both",
+            "t": "Underwear",
+            "qty": 7
+          },
+          {
+            "id": "clothes-4",
+            "who": "both",
+            "t": "Socks",
+            "qty": 7
+          },
+          {
+            "id": "clothes-5",
+            "who": "both",
+            "t": "Sleepwear"
+          },
+          {
+            "id": "clothes-6",
+            "who": "both",
+            "t": "Comfortable walking shoes"
+          },
+          {
+            "id": "clothes-7",
+            "who": "both",
+            "t": "Nicer outfit for a special dinner"
+          },
+          {
+            "id": "clothes-8",
+            "who": "both",
+            "t": "Light rain jacket"
+          },
+          {
+            "id": "clothes-9",
+            "who": "both",
+            "t": "Warm layer"
+          }
+        ]
+      },
+      {
+        "id": "toiletries",
+        "icon": "🧴",
+        "title": "Toiletries & health",
+        "hint": "Liquids ≤100 ml in carry-on",
+        "items": [
+          {
+            "id": "toiletries-1",
+            "who": "both",
+            "t": "Toothbrush & toothpaste"
+          },
+          {
+            "id": "toiletries-2",
+            "who": "both",
+            "t": "Deodorant"
+          },
+          {
+            "id": "toiletries-3",
+            "who": "both",
+            "t": "Prescription meds (in original packaging)"
+          },
+          {
+            "id": "toiletries-4",
+            "who": "both",
+            "t": "Sunscreen"
+          },
+          {
+            "id": "toiletries-5",
+            "who": "both",
+            "t": "Glasses / contacts"
+          },
+          {
+            "id": "toiletries-6",
+            "who": "shared:riverafamily",
+            "t": "Basic first-aid kit"
+          },
+          {
+            "id": "toiletries-7",
+            "who": "shared:chenfamily",
+            "t": "Basic first-aid kit"
+          },
+          {
+            "id": "toiletries-8",
+            "who": "shared:riverafamily",
+            "t": "Pain relief & stomach meds"
+          },
+          {
+            "id": "toiletries-9",
+            "who": "shared:chenfamily",
+            "t": "Pain relief & stomach meds"
+          }
+        ]
+      },
+      {
+        "id": "tech",
+        "icon": "🔌",
+        "title": "Tech",
+        "hint": "Download offline maps before you go",
+        "items": [
+          {
+            "id": "tech-1",
+            "who": "both",
+            "t": "Phone + charger"
+          },
+          {
+            "id": "tech-2",
+            "who": "both",
+            "t": "Power bank"
+          },
+          {
+            "id": "tech-3",
+            "who": "both",
+            "t": "Headphones"
+          },
+          {
+            "id": "tech-4",
+            "who": "both",
+            "t": "eSIM / roaming plan set up"
+          },
+          {
+            "id": "tech-5",
+            "who": "shared:riverafamily",
+            "t": "Plug adapters — type C, F, L",
+            "qty": 2
+          },
+          {
+            "id": "tech-6",
+            "who": "shared:chenfamily",
+            "t": "Plug adapters — type C, F, L",
+            "qty": 2
+          }
+        ]
+      },
+      {
+        "id": "misc",
+        "icon": "🎒",
+        "title": "Day bag & misc",
+        "hint": "",
+        "items": [
+          {
+            "id": "misc-1",
+            "who": "both",
+            "t": "Reusable water bottle"
+          },
+          {
+            "id": "misc-2",
+            "who": "both",
+            "t": "Sunglasses"
+          },
+          {
+            "id": "misc-3",
+            "who": "both",
+            "t": "Snacks for travel days"
+          },
+          {
+            "id": "misc-4",
+            "who": "shared:riverafamily",
+            "t": "Small umbrella"
+          },
+          {
+            "id": "misc-5",
+            "who": "shared:chenfamily",
+            "t": "Small umbrella"
+          },
+          {
+            "id": "misc-6",
+            "who": "shared:riverafamily",
+            "t": "Laundry bag"
+          },
+          {
+            "id": "misc-7",
+            "who": "shared:chenfamily",
+            "t": "Laundry bag"
+          }
+        ]
+      }
+    ]
+  },
+  "help": {
+    "checked": "",
+    "state": "If you can't reach the embassy/consulate in an emergency, call State Department Overseas Citizens Services: +1-202-501-4444 (from abroad) · 1-888-407-4747 (from the US/Canada). Source: travel.state.gov",
+    "emergency": [
+      {
+        "country": "🇮🇹 Italy (Rome, Florence)",
+        "general": "112",
+        "police": "113",
+        "ambulance": "118",
+        "fire": "115",
+        "note": "Verify before you travel."
+      },
+      {
+        "country": "🇪🇸 Spain (Barcelona)",
+        "general": "112",
+        "police": "091",
+        "ambulance": "061",
+        "fire": "",
+        "note": "Verify before you travel."
+      }
+    ],
+    "basics": [
+      {
+        "country": "🇮🇹 Italy",
+        "currency": "EUR",
+        "plugs": "C, F, L",
+        "volts": 230,
+        "drive": "Right",
+        "tipping": "A cover charge (coperto) is common; tipping is optional—round up or leave a few euros.",
+        "water": "safe"
+      },
+      {
+        "country": "🇪🇸 Spain",
+        "currency": "EUR",
+        "plugs": "C, F",
+        "volts": 230,
+        "drive": "Right",
+        "tipping": "Tipping is modest: round up or leave 5–10% for good service; round up taxi fares.",
+        "water": "safe"
+      }
+    ],
+    "consulates": [],
+    "passport": [
+      "Report it to local police and get a written report (needed for a replacement and insurance).",
+      "Contact your nearest embassy/consulate (add them in Trip Studio → Help) — most issue an emergency passport within 1–2 days.",
+      "Bring: police report, a passport photo, proof of travel (flight booking) and a copy of the lost passport if you have one."
+    ]
+  }
+}

@@ -1,0 +1,763 @@
+{
+ "langs": {
+  "it": {
+   "name": "Italiano",
+   "flag": "🇮🇹",
+   "tts": "it-IT",
+   "english": "Italian",
+   "where": "Rome · Florence"
+  },
+  "es": {
+   "name": "Español",
+   "flag": "🇪🇸",
+   "tts": "es-ES",
+   "english": "Spanish",
+   "where": "Barcelona"
+  }
+ },
+ "cats": [
+  [
+   "basics",
+   "Essentials"
+  ],
+  [
+   "dining",
+   "Restaurant"
+  ],
+  [
+   "diet",
+   "Dietary card"
+  ],
+  [
+   "move",
+   "Trains, buses & directions"
+  ],
+  [
+   "shop",
+   "Shopping & hotel"
+  ],
+  [
+   "help",
+   "Help"
+  ]
+ ],
+ "phrases": [
+  {
+   "id": "hello",
+   "cat": "basics",
+   "en": "Hello / good day",
+   "it": [
+    "Buongiorno",
+    "bwon-JOR-no"
+   ],
+   "es": [
+    "Hola / Buenos días",
+    "OH-la / BWEH-nos DEE-as"
+   ]
+  },
+  {
+   "id": "evening",
+   "cat": "basics",
+   "en": "Good evening",
+   "it": [
+    "Buonasera",
+    "bwo-na-SEH-ra"
+   ],
+   "es": [
+    "Buenas tardes / Buenas noches",
+    "BWEH-nas TAR-des / BWEH-nas NO-ches"
+   ]
+  },
+  {
+   "id": "please",
+   "cat": "basics",
+   "en": "Please",
+   "it": [
+    "Per favore",
+    "pair fa-VOH-reh"
+   ],
+   "es": [
+    "Por favor",
+    "por fa-VOR"
+   ]
+  },
+  {
+   "id": "thanks",
+   "cat": "basics",
+   "en": "Thank you very much",
+   "it": [
+    "Grazie mille",
+    "GRAHT-see-eh MEE-leh"
+   ],
+   "es": [
+    "Muchas gracias",
+    "MOO-chas GRA-syas"
+   ]
+  },
+  {
+   "id": "sorry",
+   "cat": "basics",
+   "en": "Excuse me / sorry",
+   "it": [
+    "Mi scusi",
+    "mee SKOO-zee"
+   ],
+   "es": [
+    "Perdón / Disculpe",
+    "per-DON / dees-KOOL-peh"
+   ]
+  },
+  {
+   "id": "english",
+   "cat": "basics",
+   "en": "Do you speak English?",
+   "it": [
+    "Parla inglese?",
+    "PAR-la een-GLEH-zeh"
+   ],
+   "es": [
+    "¿Habla inglés?",
+    "AH-bla een-GLES"
+   ]
+  },
+  {
+   "id": "little",
+   "cat": "basics",
+   "en": "I only speak a little [language]",
+   "it": [
+    "Parlo solo un po' d'italiano",
+    "PAR-lo SO-lo oon po dee-tahl-YAH-no"
+   ],
+   "es": [
+    "Solo hablo un poco de español",
+    "SO-lo AH-blo oon PO-ko deh es-pa-NYOL"
+   ]
+  },
+  {
+   "id": "slowly",
+   "cat": "basics",
+   "en": "Could you speak more slowly, please?",
+   "it": [
+    "Può parlare più lentamente, per favore?",
+    "pwo par-LAH-reh pyoo len-ta-MEN-teh"
+   ],
+   "es": [
+    "¿Puede hablar más despacio, por favor?",
+    "PWEH-deh a-BLAR mas des-PA-syo, por fa-VOR"
+   ]
+  },
+  {
+   "id": "yesno",
+   "cat": "basics",
+   "en": "Yes / No",
+   "it": [
+    "Sì / No",
+    "see / no"
+   ],
+   "es": [
+    "Sí / No",
+    "see / no"
+   ]
+  },
+  {
+   "id": "bye",
+   "cat": "basics",
+   "en": "Goodbye",
+   "it": [
+    "Arrivederci",
+    "ah-ree-veh-DAIR-chee"
+   ],
+   "es": [
+    "Adiós",
+    "a-DYOS"
+   ]
+  },
+  {
+   "id": "table",
+   "cat": "dining",
+   "en": "A table for two, please",
+   "it": [
+    "Un tavolo per due, per favore",
+    "oon TAH-vo-lo pair DOO-eh"
+   ],
+   "es": [
+    "Una mesa para dos, por favor",
+    "OO-na MEH-sa PA-ra dos, por fa-VOR"
+   ]
+  },
+  {
+   "id": "menu",
+   "cat": "dining",
+   "en": "The menu, please",
+   "it": [
+    "Il menù, per favore",
+    "eel meh-NOO"
+   ],
+   "es": [
+    "La carta, por favor",
+    "la KAR-ta, por fa-VOR"
+   ]
+  },
+  {
+   "id": "recommend",
+   "cat": "dining",
+   "en": "What do you recommend?",
+   "it": [
+    "Cosa ci consiglia?",
+    "KO-za chee kon-SEEL-ya"
+   ],
+   "es": [
+    "¿Qué nos recomienda?",
+    "keh nos reh-ko-MYEN-da"
+   ]
+  },
+  {
+   "id": "local",
+   "cat": "dining",
+   "en": "We'd like to try a local specialty",
+   "it": [
+    "Vorremmo assaggiare una specialità locale",
+    "vor-REM-mo as-sad-JAH-reh OO-na speh-cha-lee-TA lo-KAH-leh"
+   ],
+   "es": [
+    "Nos gustaría probar un plato típico de la zona",
+    "nos goos-ta-REE-a pro-BAR oon PLA-to TEE-pee-ko deh la SO-na"
+   ]
+  },
+  {
+   "id": "water",
+   "cat": "dining",
+   "en": "Tap water, please",
+   "it": [
+    "Acqua del rubinetto, per favore",
+    "AHK-wa del roo-bee-NET-to"
+   ],
+   "es": [
+    "Agua del grifo, por favor",
+    "AH-gwa del GREE-fo, por fa-VOR"
+   ]
+  },
+  {
+   "id": "bill",
+   "cat": "dining",
+   "en": "The bill, please",
+   "it": [
+    "Il conto, per favore",
+    "eel KON-to"
+   ],
+   "es": [
+    "La cuenta, por favor",
+    "la KWEN-ta, por fa-VOR"
+   ]
+  },
+  {
+   "id": "card",
+   "cat": "dining",
+   "en": "Can I pay by card?",
+   "it": [
+    "Posso pagare con la carta?",
+    "POS-so pa-GAH-reh kon la KAR-ta"
+   ],
+   "es": [
+    "¿Puedo pagar con tarjeta?",
+    "PWEH-do pa-GAR kon tar-HEH-ta"
+   ]
+  },
+  {
+   "id": "delicious",
+   "cat": "dining",
+   "en": "It was delicious!",
+   "it": [
+    "Era buonissimo!",
+    "EH-ra bwo-NEES-see-mo"
+   ],
+   "es": [
+    "¡Estaba delicioso!",
+    "es-TA-ba deh-lee-SYO-so"
+   ]
+  },
+  {
+   "id": "cheers",
+   "cat": "dining",
+   "en": "Cheers!",
+   "it": [
+    "Salute! / Cin cin!",
+    "sa-LOO-teh / cheen cheen"
+   ],
+   "es": [
+    "¡Salud!",
+    "sa-LOOD"
+   ]
+  },
+  {
+   "id": "nomeat",
+   "cat": "diet",
+   "en": "She doesn't eat meat, but she does eat fish",
+   "it": [
+    "Lei non mangia carne, ma mangia pesce",
+    "lay non MAHN-ja KAR-neh, ma MAHN-ja PEH-sheh"
+   ],
+   "es": [
+    "Ella no come carne, pero sí come pescado",
+    "EH-ya no KO-meh KAR-neh, PEH-ro SEE KO-meh pes-KA-do"
+   ]
+  },
+  {
+   "id": "broth",
+   "cat": "diet",
+   "en": "Is there any meat in it — even in the stock?",
+   "it": [
+    "C'è carne dentro, anche nel brodo?",
+    "cheh KAR-neh DEN-tro, AHN-keh nel BRO-do"
+   ],
+   "es": [
+    "¿Lleva carne? ¿Incluso en el caldo?",
+    "YEH-va KAR-neh? een-KLOO-so en el KAL-do"
+   ]
+  },
+  {
+   "id": "noham",
+   "cat": "diet",
+   "en": "Without ham or bacon, please",
+   "it": [
+    "Senza prosciutto né pancetta, per favore",
+    "SEN-tsa pro-SHOOT-to neh pan-CHET-ta"
+   ],
+   "es": [
+    "Sin jamón ni tocino, por favor",
+    "seen ha-MON nee to-SEE-no, por fa-VOR"
+   ]
+  },
+  {
+   "id": "fishday",
+   "cat": "diet",
+   "en": "What's the fish of the day?",
+   "it": [
+    "Qual è il pesce del giorno?",
+    "kwa-LEH eel PEH-sheh del JOR-no"
+   ],
+   "es": [
+    "¿Cuál es el pescado del día?",
+    "kwal es el pes-KA-do del DEE-a"
+   ]
+  },
+  {
+   "id": "vegstock",
+   "cat": "diet",
+   "en": "Can it be made with vegetable stock?",
+   "it": [
+    "Si può fare con brodo vegetale?",
+    "see pwo FAH-reh kon BRO-do veh-jeh-TAH-leh"
+   ],
+   "es": [
+    "¿Se puede hacer con caldo de verduras?",
+    "seh PWEH-deh a-SER kon KAL-do deh ver-DOO-ras"
+   ]
+  },
+  {
+   "id": "vegetarian",
+   "cat": "diet",
+   "en": "I'm vegetarian — no meat or fish",
+   "it": [
+    "Sono vegetariano/a — niente carne né pesce",
+    "SO-no veh-jeh-ta-RYAH-no — NYEN-teh KAR-neh neh PEH-sheh"
+   ],
+   "es": [
+    "Soy vegetariano/a: no como carne ni pescado",
+    "soy veh-heh-ta-RYA-no/na: no KO-mo KAR-neh nee pes-KA-do"
+   ]
+  },
+  {
+   "id": "nuts",
+   "cat": "diet",
+   "en": "I'm allergic to nuts — it's serious",
+   "it": [
+    "Sono allergico/a alla frutta a guscio — è grave",
+    "SO-no al-LAIR-jee-ko AL-la FROOT-ta a GOO-sho — eh GRAH-veh"
+   ],
+   "es": [
+    "Tengo alergia a los frutos secos — es grave",
+    "TEN-go a-LER-hya a los FROO-tos SEH-kos — es GRA-veh"
+   ]
+  },
+  {
+   "id": "allergy",
+   "cat": "diet",
+   "en": "I have a serious food allergy — please check with the chef",
+   "it": [
+    "Ho una grave allergia alimentare — può chiedere allo chef, per favore?",
+    "o OO-na GRAH-veh al-lair-JEE-a a-lee-men-TAH-reh — pwo KYEH-deh-reh AL-lo SHEF"
+   ],
+   "es": [
+    "Tengo una alergia alimentaria grave — por favor, consúltelo con el cocinero",
+    "TEN-go OO-na a-LER-hya a-lee-men-TA-rya GRA-veh — por fa-VOR, kon-SOOL-teh-lo kon el ko-see-NEH-ro"
+   ]
+  },
+  {
+   "id": "station",
+   "cat": "move",
+   "en": "Where is the train station?",
+   "it": [
+    "Dov'è la stazione?",
+    "do-VEH la sta-TSYOH-neh"
+   ],
+   "es": [
+    "¿Dónde está la estación de tren?",
+    "DON-deh es-TA la es-ta-SYON deh tren"
+   ]
+  },
+  {
+   "id": "platform",
+   "cat": "move",
+   "en": "Which platform for the train to …?",
+   "it": [
+    "Da quale binario parte il treno per …?",
+    "da KWA-leh bee-NAH-ryo PAR-teh eel TREH-no pair"
+   ],
+   "es": [
+    "¿De qué andén sale el tren a …?",
+    "deh keh an-DEN SA-leh el tren a"
+   ]
+  },
+  {
+   "id": "tickets",
+   "cat": "move",
+   "en": "Two tickets to …, please",
+   "it": [
+    "Due biglietti per …, per favore",
+    "DOO-eh beel-YET-tee pair"
+   ],
+   "es": [
+    "Dos billetes para …, por favor",
+    "dos bee-YEH-tes PA-ra …, por fa-VOR"
+   ]
+  },
+  {
+   "id": "bus",
+   "cat": "move",
+   "en": "Does this bus go to …?",
+   "it": [
+    "Questo autobus va a …?",
+    "KWES-to OW-to-boos va a"
+   ],
+   "es": [
+    "¿Este autobús va a …?",
+    "ES-teh ow-to-BOOS va a"
+   ]
+  },
+  {
+   "id": "stop",
+   "cat": "move",
+   "en": "Where do I get off for …?",
+   "it": [
+    "Dove devo scendere per …?",
+    "DO-veh DEH-vo SHEN-deh-reh pair"
+   ],
+   "es": [
+    "¿Dónde me bajo para ir a …?",
+    "DON-deh meh BA-ho PA-ra eer a"
+   ]
+  },
+  {
+   "id": "seat",
+   "cat": "move",
+   "en": "Is this seat free?",
+   "it": [
+    "È libero questo posto?",
+    "eh LEE-beh-ro KWES-to POS-to"
+   ],
+   "es": [
+    "¿Está libre este asiento?",
+    "es-TA LEE-breh ES-teh a-SYEN-to"
+   ]
+  },
+  {
+   "id": "wc",
+   "cat": "move",
+   "en": "Where are the toilets?",
+   "it": [
+    "Dov'è il bagno?",
+    "do-VEH eel BAHN-yo"
+   ],
+   "es": [
+    "¿Dónde están los baños?",
+    "DON-deh es-TAN los BA-nyos"
+   ]
+  },
+  {
+   "id": "howmuch",
+   "cat": "shop",
+   "en": "How much is it?",
+   "it": [
+    "Quanto costa?",
+    "KWAN-to KOS-ta"
+   ],
+   "es": [
+    "¿Cuánto cuesta?",
+    "KWAN-to KWES-ta"
+   ]
+  },
+  {
+   "id": "looking",
+   "cat": "shop",
+   "en": "Just looking, thanks",
+   "it": [
+    "Sto solo guardando, grazie",
+    "sto SO-lo gwar-DAN-do"
+   ],
+   "es": [
+    "Solo estoy mirando, gracias",
+    "SO-lo es-TOY mee-RAN-do, GRA-syas"
+   ]
+  },
+  {
+   "id": "taxfree",
+   "cat": "shop",
+   "en": "Can I get a tax-free (VAT refund) form?",
+   "it": [
+    "Posso avere il modulo tax free?",
+    "POS-so a-VEH-reh eel MO-doo-lo tax free"
+   ],
+   "es": [
+    "¿Me puede dar el formulario de devolución del IVA (tax free)?",
+    "meh PWEH-deh dar el for-moo-LA-ryo deh deh-vo-loo-SYON del EE-va"
+   ]
+  },
+  {
+   "id": "bags",
+   "cat": "shop",
+   "en": "Can we leave our bags here?",
+   "it": [
+    "Possiamo lasciare i bagagli qui?",
+    "pos-SYAH-mo la-SHAH-reh ee ba-GAHL-yee kwee"
+   ],
+   "es": [
+    "¿Podemos dejar las maletas aquí?",
+    "po-DEH-mos deh-HAR las ma-LEH-tas a-KEE"
+   ]
+  },
+  {
+   "id": "laundry",
+   "cat": "shop",
+   "en": "Wash, dry and fold, please — can we pick it up on [day]?",
+   "it": [
+    "Lavaggio, asciugatura e piegatura, per favore. Possiamo ritirare lunedì sera?",
+    "la-VAD-jo, a-shoo-ga-TOO-ra eh pyeh-ga-TOO-ra — pos-SYAH-mo ree-tee-RAH-reh loo-neh-DEE SEH-ra"
+   ],
+   "es": [
+    "Lavar, secar y doblar, por favor — ¿podemos recogerlo el [día]?",
+    "la-VAR, seh-KAR ee do-BLAR — po-DEH-mos reh-ko-HER-lo el"
+   ]
+  },
+  {
+   "id": "doctor",
+   "cat": "help",
+   "en": "I need a doctor",
+   "it": [
+    "Ho bisogno di un medico",
+    "oh bee-ZOHN-yo dee oon MEH-dee-ko"
+   ],
+   "es": [
+    "Necesito un médico",
+    "neh-seh-SEE-to oon MEH-dee-ko"
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "cat": "help",
+   "en": "Where is the pharmacy?",
+   "it": [
+    "Dov'è la farmacia?",
+    "do-VEH la far-ma-CHEE-a"
+   ],
+   "es": [
+    "¿Dónde está la farmacia?",
+    "DON-deh es-TA la far-MA-sya"
+   ]
+  },
+  {
+   "id": "lost",
+   "cat": "help",
+   "en": "I'm lost — can you show me on the map?",
+   "it": [
+    "Mi sono perso — me lo mostra sulla mappa?",
+    "mee SO-no PAIR-so — meh lo MOS-tra SOOL-la MAP-pa"
+   ],
+   "es": [
+    "Me he perdido — ¿me lo puede enseñar en el mapa?",
+    "meh eh per-DEE-do — meh lo PWEH-deh en-seh-NYAR en el MA-pa"
+   ]
+  }
+ ],
+ "tips": {
+  "it": [
+   "<b>“Buongiorno”</b> until early afternoon, then <b>“Buonasera”</b>. “Ciao” is for friends — use “Salve” as a safe neutral hello.",
+   "<b>Coperto</b> (cover charge, ~€2–4 pp) on the bill is normal and not a tip. Tipping isn't expected — round up or leave a couple of euros.",
+   "Coffee standing at the bar is cheaper than sitting. Cappuccino is a morning drink; after meals order <b>“un caffè”</b> (an espresso).",
+   "Regional train tickets bought on paper must be <b>validated</b> (convalida) in the machine before boarding — your Ventimiglia, Monza and Como legs.",
+   "Italians appreciate any attempt — even “Grazie” and “Per favore” land warmly. If they switch to English, keep the greetings in Italian."
+  ],
+  "es": [
+   "Greet people when you walk into a shop, bar or even a lift: <b>“Hola, buenos días”</b> in the morning, <b>“Buenas tardes”</b> from lunch until dark, <b>“Buenas noches”</b> late in the evening. Use <b>usted</b> (the polite “you”) with older people and staff.",
+   "Meals run late in Spain: lunch about 2–4pm, dinner from 9pm, and many kitchens close between meals. At lunch look for the <b>menú del día</b> — a fixed-price set meal that is the best value going. In Latin America lunch is the main meal, around 1–3pm.",
+   "Tipping: in Spain service is included — round up or leave 5–10% for good service. In much of Latin America about 10% is customary and is often already added as <b>propina</b> or <b>servicio</b>, so check the bill first. Waiters won't bring the bill until you ask for <b>la cuenta</b>.",
+   "Tap water is safe in Spain — ask for <b>agua del grifo</b>. In much of Latin America drink bottled water (<b>agua embotellada</b>) and skip ice unless it's purified.",
+   "Vocabulary shifts between countries: ticket is <b>billete</b> in Spain but <b>boleto</b> in Latin America; tap is <b>grifo</b> vs <b>llave</b>; bus can be <b>autobús</b>, <b>camión</b> (Mexico) or <b>colectivo</b>. Everyone will understand you either way."
+  ]
+ },
+ "menu": {
+  "it": [
+   [
+    "Risotto alla milanese",
+    "Saffron risotto — traditionally beef stock + bone marrow; ask “con brodo vegetale?”",
+    "ask"
+   ],
+   [
+    "Cotoletta alla milanese",
+    "Breaded, pan-fried veal cutlet",
+    "meat"
+   ],
+   [
+    "Ossobuco",
+    "Braised veal shank",
+    "meat"
+   ],
+   [
+    "Baccalà mantecato",
+    "Venetian whipped salt cod on polenta or bread",
+    "ok"
+   ],
+   [
+    "Sarde in saor",
+    "Venetian sweet-and-sour sardines with onions",
+    "ok"
+   ],
+   [
+    "Nero di seppia",
+    "Cuttlefish-ink pasta or risotto",
+    "ok"
+   ],
+   [
+    "Fritto misto (di mare)",
+    "Mixed fried seafood",
+    "ok"
+   ],
+   [
+    "Cicchetti",
+    "Venetian bar snacks — mixed, point at the fish ones",
+    "ask"
+   ],
+   [
+    "Panzerotti",
+    "Fried filled dough (Luini in Milan) — fillings vary",
+    "ask"
+   ],
+   [
+    "Schiacciata",
+    "Tuscan flatbread sandwich (All'Antico Vinaio) — pick a non-meat filling",
+    "ask"
+   ],
+   [
+    "Coperto",
+    "Cover charge per person on the bill — normal, not a tip",
+    "info"
+   ]
+  ],
+  "es": [
+   [
+    "Tortilla española",
+    "Thick potato-and-egg omelet, sometimes with onion",
+    "ok"
+   ],
+   [
+    "Gazpacho",
+    "Chilled blended tomato, pepper and cucumber soup",
+    "ok"
+   ],
+   [
+    "Salmorejo",
+    "Thick cold tomato-and-bread soup — usually topped with chopped ham and egg; ask “sin jamón”",
+    "ask"
+   ],
+   [
+    "Paella de marisco",
+    "Saffron rice with prawns, mussels and squid",
+    "ok"
+   ],
+   [
+    "Pimientos de Padrón",
+    "Blistered little green peppers with sea salt",
+    "ok"
+   ],
+   [
+    "Croquetas",
+    "Fried béchamel croquettes — often ham (jamón) or chicken; ask for cod (bacalao) or mushroom (setas)",
+    "ask"
+   ],
+   [
+    "Pulpo a la gallega",
+    "Boiled octopus with paprika, olive oil and potatoes",
+    "ok"
+   ],
+   [
+    "Lentejas / garbanzos",
+    "Lentil or chickpea stew — looks vegetarian but is usually cooked with chorizo or pork",
+    "ask"
+   ],
+   [
+    "Jamón ibérico",
+    "Cured Iberian ham, thinly sliced",
+    "meat"
+   ],
+   [
+    "Empanadas",
+    "Filled pastries — usually beef, chicken or tuna; ask what's inside",
+    "ask"
+   ],
+   [
+    "Menú del día",
+    "Fixed-price lunch: starter, main, dessert or coffee, often a drink",
+    "info"
+   ],
+   [
+    "Tapa / media ración / ración",
+    "Serving sizes: small bite / half plate / full sharing plate",
+    "info"
+   ]
+  ]
+ },
+ "tools": [
+  "<b>Download offline language packs</b> for Italian and Spanish in Microsoft Translator, Google Translate or Apple Translate — they work with no signal (tunnels, trains, roaming gaps).",
+  "<b>Camera translation for menus</b>: point the Translate app's camera at a menu or sign for an instant overlay.",
+  "<b>Conversation mode</b> (Apple Translate / Microsoft Translator / Google Translate) for longer exchanges — pharmacy, hotel issue, lost item.",
+  "<b>Add Italian and Spanish keyboards</b> on your phone so autocorrect doesn't fight you when typing accents and searching places.",
+  "This tab works offline once loaded, and 🔊 uses your phone's built-in voices — no data needed."
+ ],
+ "cities": {
+  "it": [
+   "Rome",
+   "Florence"
+  ],
+  "es": [
+   "Barcelona"
+  ]
+ },
+ "calm": {
+  "it": [
+   "Sto avendo un attacco di panico. Ho bisogno di un momento.",
+   "Può aiutarmi, per favore?",
+   "Un po’ d’acqua, per favore?",
+   "Chiami il 112, per favore."
+  ],
+  "es": [
+   "Estoy teniendo un ataque de pánico. Necesito un momento.",
+   "¿Me puede ayudar, por favor?",
+   "¿Un poco de agua, por favor?",
+   "Por favor, llame al 112."
+  ]
+ },
+ "taxi": {
+  "it": "Buongiorno! A questo indirizzo, per favore:",
+  "es": "¡Hola! A esta dirección, por favor:"
+ }
+}

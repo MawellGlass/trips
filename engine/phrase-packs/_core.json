@@ -1,0 +1,337 @@
+{
+ "note": "Shared phrase list. Language packs supply translations by phrase id. Diet phrases carry 'diets' tags: a phrase is included when any traveler's diet text contains one of its tags (case-insensitive).",
+ "cats": [
+  [
+   "basics",
+   "Essentials"
+  ],
+  [
+   "dining",
+   "Restaurant"
+  ],
+  [
+   "diet",
+   "Dietary card"
+  ],
+  [
+   "move",
+   "Trains, buses & directions"
+  ],
+  [
+   "shop",
+   "Shopping & hotel"
+  ],
+  [
+   "help",
+   "Help"
+  ]
+ ],
+ "phrases": [
+  {
+   "id": "hello",
+   "cat": "basics",
+   "en": "Hello / good day"
+  },
+  {
+   "id": "evening",
+   "cat": "basics",
+   "en": "Good evening"
+  },
+  {
+   "id": "please",
+   "cat": "basics",
+   "en": "Please"
+  },
+  {
+   "id": "thanks",
+   "cat": "basics",
+   "en": "Thank you very much"
+  },
+  {
+   "id": "sorry",
+   "cat": "basics",
+   "en": "Excuse me / sorry"
+  },
+  {
+   "id": "english",
+   "cat": "basics",
+   "en": "Do you speak English?"
+  },
+  {
+   "id": "little",
+   "cat": "basics",
+   "en": "I only speak a little [language]"
+  },
+  {
+   "id": "slowly",
+   "cat": "basics",
+   "en": "Could you speak more slowly, please?"
+  },
+  {
+   "id": "yesno",
+   "cat": "basics",
+   "en": "Yes / No"
+  },
+  {
+   "id": "bye",
+   "cat": "basics",
+   "en": "Goodbye"
+  },
+  {
+   "id": "table",
+   "cat": "dining",
+   "en": "A table for two, please"
+  },
+  {
+   "id": "menu",
+   "cat": "dining",
+   "en": "The menu, please"
+  },
+  {
+   "id": "recommend",
+   "cat": "dining",
+   "en": "What do you recommend?"
+  },
+  {
+   "id": "local",
+   "cat": "dining",
+   "en": "We'd like to try a local specialty"
+  },
+  {
+   "id": "water",
+   "cat": "dining",
+   "en": "Tap water, please"
+  },
+  {
+   "id": "bill",
+   "cat": "dining",
+   "en": "The bill, please"
+  },
+  {
+   "id": "card",
+   "cat": "dining",
+   "en": "Can I pay by card?"
+  },
+  {
+   "id": "delicious",
+   "cat": "dining",
+   "en": "It was delicious!"
+  },
+  {
+   "id": "cheers",
+   "cat": "dining",
+   "en": "Cheers!"
+  },
+  {
+   "id": "nomeat",
+   "cat": "diet",
+   "en": "She doesn't eat meat, but she does eat fish",
+   "diets": [
+    "pescatarian"
+   ]
+  },
+  {
+   "id": "broth",
+   "cat": "diet",
+   "en": "Is there any meat in it — even in the stock?",
+   "diets": [
+    "pescatarian",
+    "vegetarian",
+    "vegan"
+   ]
+  },
+  {
+   "id": "noham",
+   "cat": "diet",
+   "en": "Without ham or bacon, please",
+   "diets": [
+    "pescatarian",
+    "vegetarian",
+    "no pork",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "id": "fishday",
+   "cat": "diet",
+   "en": "What's the fish of the day?",
+   "diets": [
+    "pescatarian"
+   ]
+  },
+  {
+   "id": "vegstock",
+   "cat": "diet",
+   "en": "Can it be made with vegetable stock?",
+   "diets": [
+    "pescatarian",
+    "vegetarian",
+    "vegan"
+   ]
+  },
+  {
+   "id": "vegetarian",
+   "cat": "diet",
+   "en": "I'm vegetarian — no meat or fish",
+   "diets": [
+    "vegetarian"
+   ]
+  },
+  {
+   "id": "vegan",
+   "cat": "diet",
+   "en": "I'm vegan — no meat, fish, eggs or dairy",
+   "diets": [
+    "vegan"
+   ]
+  },
+  {
+   "id": "gluten",
+   "cat": "diet",
+   "en": "I can't eat gluten (wheat, barley, rye)",
+   "diets": [
+    "gluten",
+    "celiac",
+    "coeliac"
+   ]
+  },
+  {
+   "id": "nuts",
+   "cat": "diet",
+   "en": "I'm allergic to nuts — it's serious",
+   "diets": [
+    "nut"
+   ]
+  },
+  {
+   "id": "shellfish",
+   "cat": "diet",
+   "en": "I'm allergic to shellfish",
+   "diets": [
+    "shellfish"
+   ]
+  },
+  {
+   "id": "nopork",
+   "cat": "diet",
+   "en": "No pork, please",
+   "diets": [
+    "no pork",
+    "halal",
+    "kosher"
+   ]
+  },
+  {
+   "id": "dairy",
+   "cat": "diet",
+   "en": "No milk, butter or cheese, please",
+   "diets": [
+    "dairy",
+    "lactose",
+    "vegan"
+   ]
+  },
+  {
+   "id": "allergy",
+   "cat": "diet",
+   "en": "I have a serious food allergy — please check with the chef",
+   "diets": [
+    "allerg",
+    "celiac",
+    "coeliac"
+   ]
+  },
+  {
+   "id": "station",
+   "cat": "move",
+   "en": "Where is the train station?"
+  },
+  {
+   "id": "platform",
+   "cat": "move",
+   "en": "Which platform for the train to …?"
+  },
+  {
+   "id": "tickets",
+   "cat": "move",
+   "en": "Two tickets to …, please"
+  },
+  {
+   "id": "bus",
+   "cat": "move",
+   "en": "Does this bus go to …?"
+  },
+  {
+   "id": "stop",
+   "cat": "move",
+   "en": "Where do I get off for …?"
+  },
+  {
+   "id": "seat",
+   "cat": "move",
+   "en": "Is this seat free?"
+  },
+  {
+   "id": "wc",
+   "cat": "move",
+   "en": "Where are the toilets?"
+  },
+  {
+   "id": "howmuch",
+   "cat": "shop",
+   "en": "How much is it?"
+  },
+  {
+   "id": "looking",
+   "cat": "shop",
+   "en": "Just looking, thanks"
+  },
+  {
+   "id": "taxfree",
+   "cat": "shop",
+   "en": "Can I get a tax-free (VAT refund) form?"
+  },
+  {
+   "id": "bags",
+   "cat": "shop",
+   "en": "Can we leave our bags here?"
+  },
+  {
+   "id": "laundry",
+   "cat": "shop",
+   "en": "Wash, dry and fold, please — can we pick it up on [day]?"
+  },
+  {
+   "id": "doctor",
+   "cat": "help",
+   "en": "I need a doctor"
+  },
+  {
+   "id": "pharmacy",
+   "cat": "help",
+   "en": "Where is the pharmacy?"
+  },
+  {
+   "id": "lost",
+   "cat": "help",
+   "en": "I'm lost — can you show me on the map?"
+  }
+ ],
+ "tools": [
+  "<b>Download offline language packs</b> for {LANGS} in Microsoft Translator, Google Translate or Apple Translate — they work with no signal (tunnels, trains, roaming gaps).",
+  "<b>Camera translation for menus</b>: point the Translate app's camera at a menu or sign for an instant overlay.",
+  "<b>Conversation mode</b> (Apple Translate / Microsoft Translator / Google Translate) for longer exchanges — pharmacy, hotel issue, lost item.",
+  "<b>Add {LANGS} keyboards</b> on your phone so autocorrect doesn't fight you when typing accents and searching places.",
+  "This tab works offline once loaded, and 🔊 uses your phone's built-in voices — no data needed."
+ ],
+ "calm": [
+  "I'm having a panic attack. I need a moment.",
+  "Can you help me, please?",
+  "Some water, please?",
+  "Please call 112."
+ ],
+ "taxi": [
+  "Hello! To this address, please:"
+ ]
+}

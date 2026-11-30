@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex,nofollow">
+<title>Trip Studio</title>
+<link rel="icon" type="image/png" href="engine/assets/icon-192.png">
+<link rel="stylesheet" href="studio/studio.css">
+<script src="engine/config.js"></script>
+<script src="engine/games.js"></script>
+<script src="engine/scaffold-core.js"></script>
+<script src="engine/render.js"></script>
+</head>
+<body>
+<header class="top">
+  <a href="#/" class="brand">✈️ <b>Trip Studio</b></a>
+  <nav>
+    <a href="#/" data-nav="home">Trips</a>
+    <a href="#/new" data-nav="new">＋ New trip</a>
+    <a href="#/languages" data-nav="languages">Languages</a>
+    <a href="#/settings" data-nav="settings">Settings</a>
+  </nav>
+  <span id="mode" class="mode"></span>
+</header>
+<main id="app"><div class="loading">Loading…</div></main>
+<div id="toast" class="toast"></div>
+<script src="studio/studio.js"></script>
+<script src="studio/editors.js"></script>
+<script src="studio/languages.js"></script>
+</body>
+</html>

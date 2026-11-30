@@ -1,0 +1,209 @@
+{
+ "code": "sw",
+ "lang": {
+  "name": "Kiswahili",
+  "flag": "🇹🇿",
+  "tts": "sw-TZ",
+  "english": "Kiswahili",
+  "draft": true
+ },
+ "phrases": {
+  "hello": [
+   "Habari / siku njema",
+   ""
+  ],
+  "evening": [
+   "Habari za jioni",
+   ""
+  ],
+  "please": [
+   "Tafadhali",
+   ""
+  ],
+  "thanks": [
+   "Asante sana",
+   ""
+  ],
+  "sorry": [
+   "Samahani / samahani",
+   ""
+  ],
+  "english": [
+   "Je, unazungumza Kiingereza?",
+   ""
+  ],
+  "little": [
+   "Nazungumza Kiswahili kidogo tu",
+   ""
+  ],
+  "slowly": [
+   "Unaweza kuongea polepole zaidi, tafadhali?",
+   ""
+  ],
+  "yesno": [
+   "Ndiyo / Hapana",
+   ""
+  ],
+  "bye": [
+   "Kwaheri",
+   ""
+  ],
+  "table": [
+   "Jedwali la watu wawili, tafadhali",
+   ""
+  ],
+  "menu": [
+   "Menyu, tafadhali",
+   ""
+  ],
+  "recommend": [
+   "Je, unapendekeza nini?",
+   ""
+  ],
+  "local": [
+   "Tungependa kujaribu taaluma ya ndani",
+   ""
+  ],
+  "water": [
+   "Maji ya bomba, tafadhali",
+   ""
+  ],
+  "bill": [
+   "Mswada, tafadhali",
+   ""
+  ],
+  "card": [
+   "Je, ninaweza kulipa kwa kadi?",
+   ""
+  ],
+  "delicious": [
+   "Ilikuwa ladha!",
+   ""
+  ],
+  "cheers": [
+   "Hongera!",
+   ""
+  ],
+  "nomeat": [
+   "Hakula nyama, lakini anakula samaki",
+   ""
+  ],
+  "broth": [
+   "Je! kuna nyama ndani yake - hata kwenye hisa?",
+   ""
+  ],
+  "noham": [
+   "Bila ham au bacon, tafadhali",
+   ""
+  ],
+  "fishday": [
+   "Ni samaki gani wa siku?",
+   ""
+  ],
+  "vegstock": [
+   "Je, inaweza kufanywa na hisa ya mboga?",
+   ""
+  ],
+  "vegetarian": [
+   "Mimi ni mboga - hakuna nyama au samaki",
+   ""
+  ],
+  "vegan": [
+   "Mimi ni vegan - hakuna nyama, samaki, mayai au maziwa",
+   ""
+  ],
+  "gluten": [
+   "Siwezi kula gluteni (ngano, shayiri, rye)",
+   ""
+  ],
+  "nuts": [
+   "Nina mzio wa karanga - ni mbaya",
+   ""
+  ],
+  "shellfish": [
+   "Nina mzio wa samakigamba",
+   ""
+  ],
+  "nopork": [
+   "Hakuna nyama ya nguruwe, tafadhali",
+   ""
+  ],
+  "dairy": [
+   "Hakuna maziwa, siagi au jibini, tafadhali",
+   ""
+  ],
+  "allergy": [
+   "Nina mzio mkubwa wa chakula - tafadhali wasiliana na mpishi",
+   ""
+  ],
+  "station": [
+   "Kituo cha treni kiko wapi?",
+   ""
+  ],
+  "platform": [
+   "Ni jukwaa gani la treni kwenda…?",
+   ""
+  ],
+  "tickets": [
+   "Tikiti mbili za kwenda ..., tafadhali",
+   ""
+  ],
+  "bus": [
+   "Je, basi hili linaenda ...?",
+   ""
+  ],
+  "stop": [
+   "Je, nitashuka wapi kuelekea…?",
+   ""
+  ],
+  "seat": [
+   "Je, kiti hiki hakilipishwi?",
+   ""
+  ],
+  "wc": [
+   "Vyoo viko wapi?",
+   ""
+  ],
+  "howmuch": [
+   "Ni kiasi gani?",
+   ""
+  ],
+  "looking": [
+   "Kuangalia tu, asante",
+   ""
+  ],
+  "taxfree": [
+   "Je, ninaweza kupata fomu isiyo na kodi (kurejeshewa VAT)?",
+   ""
+  ],
+  "bags": [
+   "Je, tunaweza kuacha mifuko yetu hapa?",
+   ""
+  ],
+  "laundry": [
+   "Osha, kausha na ukunje, tafadhali - je tunaweza kuichukua [siku]?",
+   ""
+  ],
+  "doctor": [
+   "Nahitaji daktari",
+   ""
+  ],
+  "pharmacy": [
+   "Duka la dawa liko wapi?",
+   ""
+  ],
+  "lost": [
+   "Nimepotea — unaweza kunionyesha kwenye ramani?",
+   ""
+  ]
+ },
+ "calm": [
+  "Nina shambulio la hofu. Nahitaji muda.",
+  "Unaweza kunisaidia, tafadhali?",
+  "Maji, tafadhali?",
+  "Tafadhali piga simu 112."
+ ],
+ "taxi": "Habari! Kwa anwani hii, tafadhali:",
+ "tips": [],
+ "menu": []
+}

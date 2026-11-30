@@ -1,0 +1,275 @@
+{
+ "code": "nl",
+ "lang": {
+  "name": "Nederlands",
+  "flag": "🇳🇱",
+  "tts": "nl-NL",
+  "english": "Dutch"
+ },
+ "phrases": {
+  "hello": [
+   "Hallo / Goedendag",
+   "HAH-loh / khoo-duh-DAHKH"
+  ],
+  "evening": [
+   "Goedenavond",
+   "khoo-duh-AH-vont"
+  ],
+  "please": [
+   "Alstublieft",
+   "ahl-stuu-BLEEFT"
+  ],
+  "thanks": [
+   "Dank u wel",
+   "DAHNK uu vel"
+  ],
+  "sorry": [
+   "Pardon / Sorry",
+   "par-DON / SOR-ee"
+  ],
+  "english": [
+   "Spreekt u Engels?",
+   "spraykt uu ENG-uhls"
+  ],
+  "little": [
+   "Ik spreek maar een beetje Nederlands",
+   "ik sprayk mahr uhn BAY-tyuh NAY-der-lahnts"
+  ],
+  "slowly": [
+   "Kunt u wat langzamer praten, alstublieft?",
+   "kunt uu vaht LAHNG-zah-mer PRAH-tuh, ahl-stuu-BLEEFT"
+  ],
+  "yesno": [
+   "Ja / Nee",
+   "yah / nay"
+  ],
+  "bye": [
+   "Tot ziens",
+   "tot ZEENS"
+  ],
+  "table": [
+   "Een tafel voor twee, alstublieft",
+   "uhn TAH-fuhl vohr TVAY, ahl-stuu-BLEEFT"
+  ],
+  "menu": [
+   "De menukaart, alstublieft",
+   "duh muh-NUU-kahrt, ahl-stuu-BLEEFT"
+  ],
+  "recommend": [
+   "Wat raadt u aan?",
+   "vaht RAHT uu AHN"
+  ],
+  "local": [
+   "We willen graag een lokale specialiteit proeven",
+   "vuh VIL-uh khrahkh uhn loh-KAH-luh spay-shah-lee-TITE PROO-vuh"
+  ],
+  "water": [
+   "Kraanwater, alstublieft",
+   "KRAHN-vah-ter, ahl-stuu-BLEEFT"
+  ],
+  "bill": [
+   "Mag ik de rekening, alstublieft?",
+   "makh ik duh RAY-kuh-ning, ahl-stuu-BLEEFT"
+  ],
+  "card": [
+   "Kan ik met de kaart betalen?",
+   "kahn ik met duh KAHRT buh-TAH-luh"
+  ],
+  "delicious": [
+   "Het was heerlijk!",
+   "het vahs HAIR-luhk"
+  ],
+  "cheers": [
+   "Proost!",
+   "PROHST"
+  ],
+  "nomeat": [
+   "Ze eet geen vlees, maar wel vis",
+   "zuh ayt khayn VLAYS, mahr vel VIS"
+  ],
+  "broth": [
+   "Zit er vlees in — ook in de bouillon?",
+   "zit er VLAYS in — ohk in duh boo-YON"
+  ],
+  "noham": [
+   "Zonder ham of spek, alstublieft",
+   "ZON-der HAHM of SPEK, ahl-stuu-BLEEFT"
+  ],
+  "fishday": [
+   "Wat is de vis van de dag?",
+   "vaht is duh VIS vahn duh DAHKH"
+  ],
+  "vegstock": [
+   "Kan het met groentebouillon gemaakt worden?",
+   "kahn het met KHROON-tuh-boo-yon khuh-MAHKT VOR-duh"
+  ],
+  "vegetarian": [
+   "Ik ben vegetariër — geen vlees of vis",
+   "ik ben vay-khuh-TAH-ree-er — khayn VLAYS of VIS"
+  ],
+  "vegan": [
+   "Ik ben veganist — geen vlees, vis, eieren of zuivel",
+   "ik ben vay-khah-NIST — khayn VLAYS, VIS, EYE-uh-ruh of ZOW-vuhl"
+  ],
+  "gluten": [
+   "Ik kan geen gluten eten (tarwe, gerst, rogge)",
+   "ik kahn khayn KHLUU-tuh AY-tuh (TAR-vuh, KHERST, ROKH-uh)"
+  ],
+  "nuts": [
+   "Ik ben allergisch voor noten — het is ernstig",
+   "ik ben ah-LER-khees vohr NOH-tuh — het is ERN-stukh"
+  ],
+  "shellfish": [
+   "Ik ben allergisch voor schaal- en schelpdieren",
+   "ik ben ah-LER-khees vohr SKHAHL en SKHELP-dee-ruh"
+  ],
+  "nopork": [
+   "Geen varkensvlees, alstublieft",
+   "khayn VAR-kuns-vlays, ahl-stuu-BLEEFT"
+  ],
+  "dairy": [
+   "Geen melk, boter of kaas, alstublieft",
+   "khayn MELK, BOH-ter of KAHS, ahl-stuu-BLEEFT"
+  ],
+  "allergy": [
+   "Ik heb een ernstige voedselallergie — wilt u het bij de kok navragen?",
+   "ik hep uhn ERN-stuh-khuh VOOT-suhl-ah-ler-khee — vilt uu het bye duh KOK NAH-vrah-khuh"
+  ],
+  "station": [
+   "Waar is het station?",
+   "vahr is het stah-SHON"
+  ],
+  "platform": [
+   "Van welk spoor vertrekt de trein naar …?",
+   "vahn velk SPOHR ver-TREKT duh TRINE nahr"
+  ],
+  "tickets": [
+   "Twee kaartjes naar …, alstublieft",
+   "tvay KAHR-tyus nahr …, ahl-stuu-BLEEFT"
+  ],
+  "bus": [
+   "Gaat deze bus naar …?",
+   "khaht DAY-zuh BUS nahr"
+  ],
+  "stop": [
+   "Waar moet ik uitstappen voor …?",
+   "vahr moot ik OWT-stah-puh vohr"
+  ],
+  "seat": [
+   "Is deze plaats vrij?",
+   "is DAY-zuh plahts VRY"
+  ],
+  "wc": [
+   "Waar is het toilet?",
+   "vahr is het twah-LET"
+  ],
+  "howmuch": [
+   "Hoeveel kost het?",
+   "hoo-VAYL KOST het"
+  ],
+  "looking": [
+   "Ik kijk alleen even, dank u",
+   "ik KIKE ah-LAYN AY-vuh, DAHNK uu"
+  ],
+  "taxfree": [
+   "Kan ik een formulier voor btw-teruggave krijgen?",
+   "kahn ik uhn for-muu-LEER vohr bay-tay-VAY tuh-RUKH-khah-vuh KRY-khuh"
+  ],
+  "bags": [
+   "Kunnen we onze bagage hier laten?",
+   "KUN-uh vuh ON-zuh bah-KHAH-zhuh HEER LAH-tuh"
+  ],
+  "laundry": [
+   "Wassen, drogen en vouwen, alstublieft — kunnen we het op [dag] ophalen?",
+   "VAH-suh, DROH-khuh en VOW-uh — KUN-uh vuh het op … OP-hah-luh"
+  ],
+  "doctor": [
+   "Ik heb een dokter nodig",
+   "ik hep uhn DOK-ter NOH-dukh"
+  ],
+  "pharmacy": [
+   "Waar is de apotheek?",
+   "vahr is duh ah-poh-TAYK"
+  ],
+  "lost": [
+   "Ik ben verdwaald — kunt u het op de kaart laten zien?",
+   "ik ben ver-DVAHLT — kunt uu het op duh KAHRT LAH-tuh ZEEN"
+  ]
+ },
+ "calm": [
+  "Ik heb een paniekaanval. Ik heb even een moment nodig.",
+  "Kunt u mij helpen, alstublieft?",
+  "Mag ik wat water, alstublieft?",
+  "Bel alstublieft 112."
+ ],
+ "taxi": "Hallo! Naar dit adres, alstublieft:",
+ "tips": [
+  "A simple <b>“Hallo”</b> or <b>“Goedemorgen”</b> works everywhere. Dutch speakers are famously direct — bluntness isn't rudeness. Nearly everyone speaks excellent English, but a few words of Dutch are warmly received. Use <b>u</b> with older people; <b>je</b> is fine with younger staff.",
+  "To pay by card is <b>pinnen</b>. Many places are card-only (<b>“alleen pin”</b>), and some don't take non-European credit cards — carry a contactless Visa/Mastercard or phone wallet plus a little cash as backup.",
+  "Service is included; round up or leave about 5–10% at sit-down restaurants for good service. No tip is expected at counters or cafés.",
+  "Tap water is excellent — ask for <b>kraanwater</b>. Some restaurants charge a small fee for it or steer you to bottled water.",
+  "Dinner is early, around 6–7pm, and kitchens often close by 10pm; lunch is usually just a sandwich. Red-paved lanes are bike paths, not sidewalks — look both ways before stepping out. Dutch is also spoken in northern Belgium (Flanders)."
+ ],
+ "menu": [
+  [
+   "Erwtensoep (snert)",
+   "Thick split-pea soup — almost always with smoked sausage and pork",
+   "ask"
+  ],
+  [
+   "Haring (Hollandse nieuwe)",
+   "Raw brined herring with chopped onion and pickles",
+   "ok"
+  ],
+  [
+   "Kibbeling",
+   "Battered fried chunks of white fish with garlic sauce",
+   "ok"
+  ],
+  [
+   "Bitterballen",
+   "Crispy fried balls of beef ragout — classic bar snack",
+   "meat"
+  ],
+  [
+   "Kroket",
+   "Fried croquette, usually beef or veal ragout (vegetarian ones exist — ask)",
+   "ask"
+  ],
+  [
+   "Stamppot",
+   "Mashed potato with kale or sauerkraut — usually served with smoked sausage and bacon",
+   "ask"
+  ],
+  [
+   "Pannenkoeken",
+   "Large thin pancakes, sweet or savoury — savoury ones often include bacon (spek)",
+   "ask"
+  ],
+  [
+   "Uitsmijter",
+   "Fried eggs on bread, typically with ham and cheese",
+   "ask"
+  ],
+  [
+   "Poffertjes",
+   "Tiny puffy pancakes with butter and powdered sugar",
+   "ok"
+  ],
+  [
+   "Stroopwafel",
+   "Thin waffle cookie filled with caramel syrup",
+   "ok"
+  ],
+  [
+   "Patat / friet",
+   "Fries, usually with mayo — in Belgium often fried in beef fat",
+   "ask"
+  ],
+  [
+   "Vegetarisch / vlees / vis",
+   "Vegetarian / meat / fish",
+   "info"
+  ]
+ ]
+}

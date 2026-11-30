@@ -1,0 +1,1133 @@
+{
+ "CITY_FLAG": {},
+ "STAKE_DEF": {},
+ "WORDS": {
+  "City or place": [],
+  "Food & drink": [
+   "Pizza",
+   "Sushi",
+   "Tacos",
+   "Croissant",
+   "Espresso",
+   "Ice Cream",
+   "Pancakes",
+   "Dumplings",
+   "Noodles",
+   "Burger",
+   "Paella",
+   "Curry",
+   "Ramen",
+   "Lemonade",
+   "Hot Chocolate",
+   "Cheesecake",
+   "Smoothie",
+   "Waffles",
+   "Bagel",
+   "Omelette",
+   "Street Food",
+   "Fried Rice",
+   "Gelato",
+   "Cappuccino",
+   "Pastry",
+   "Barbecue",
+   "Chocolate Cake",
+   "Fruit Salad"
+  ],
+  "Landmark": [
+   "Eiffel Tower",
+   "Statue of Liberty",
+   "Colosseum",
+   "Great Wall",
+   "Taj Mahal",
+   "Machu Picchu",
+   "Big Ben",
+   "Golden Gate Bridge",
+   "Sydney Opera House",
+   "Pyramids of Giza",
+   "Mount Fuji",
+   "Niagara Falls",
+   "Stonehenge",
+   "Christ the Redeemer",
+   "Grand Canyon",
+   "Leaning Tower of Pisa",
+   "Acropolis",
+   "Petra",
+   "Angkor Wat",
+   "Times Square",
+   "Sagrada Família",
+   "Burj Khalifa",
+   "Tower Bridge",
+   "Mount Everest"
+  ],
+  "Art & culture": [
+   "Mona Lisa",
+   "Van Gogh",
+   "Picasso",
+   "Opera",
+   "Ballet",
+   "Museum",
+   "Sculpture",
+   "Fresco",
+   "Mosaic",
+   "Gothic",
+   "Baroque",
+   "Renaissance",
+   "Street Art",
+   "Jazz",
+   "Orchestra",
+   "Festival",
+   "Carnival",
+   "Theater",
+   "Photography",
+   "Architecture"
+  ],
+  "Travel": [
+   "Passport",
+   "Boarding Pass",
+   "Suitcase",
+   "Jet Lag",
+   "Window Seat",
+   "Layover",
+   "Souvenir",
+   "Itinerary",
+   "Postcard",
+   "Sunglasses",
+   "Train Ticket",
+   "Platform",
+   "Conductor",
+   "Hotel Key",
+   "Room Service",
+   "Currency Exchange",
+   "Phrasebook",
+   "Adapter Plug",
+   "Carry-On",
+   "Customs",
+   "Anniversary",
+   "Honeymoon"
+  ]
+ },
+ "CAT_LIST": [
+  "A city in the world",
+  "Something on a menu",
+  "Something sweet",
+  "A cheese",
+  "A drink",
+  "Something in a train station",
+  "Something you'd pack",
+  "Things in a museum",
+  "A famous artist",
+  "A famous landmark",
+  "Something at the beach",
+  "Something in the mountains",
+  "A country",
+  "A river",
+  "An animal",
+  "A boy's name",
+  "A girl's name",
+  "A fruit",
+  "A vegetable",
+  "Something in a hotel room",
+  "Things you buy at a market",
+  "A car brand",
+  "A fashion brand",
+  "Something made with chocolate",
+  "A movie",
+  "A TV show",
+  "A song",
+  "A band or singer",
+  "A famous couple",
+  "Something romantic",
+  "Something you say at dinner",
+  "A board or card game",
+  "A sport",
+  "An athlete",
+  "Something at an airport",
+  "Something on a plane",
+  "A job",
+  "A hobby",
+  "Something cold",
+  "Something hot",
+  "Something red",
+  "Something green",
+  "Things with wheels",
+  "Something in a church",
+  "Something in a kitchen",
+  "A dessert",
+  "A breakfast food",
+  "A color",
+  "A body of water",
+  "Something that flies",
+  "Something with a strong smell",
+  "Things in a bakery",
+  "A pasta shape",
+  "A pizza topping",
+  "Something in a pharmacy",
+  "A holiday",
+  "Something in a castle",
+  "A musical instrument",
+  "A flower",
+  "A tree",
+  "A historical figure",
+  "A superhero or villain",
+  "A book or author",
+  "Something you'd photograph",
+  "Something that makes noise",
+  "Something soft",
+  "A reason to be late",
+  "An excuse to order dessert",
+  "A souvenir",
+  "A cocktail",
+  "A gift for your mom",
+  "Something you do on a train",
+  "Things in a park",
+  "A store or shop",
+  "Something in a wallet",
+  "A famous painting",
+  "Something you'd find in a garden",
+  "Things that are round",
+  "A local dish",
+  "A word in another language"
+ ],
+ "WYR": [
+  "have a fancy Michelin dinner every night or street food every night?",
+  "lose your luggage or lose your phone for a day?",
+  "speak every language fluently or play any instrument perfectly?",
+  "wake up at sunrise every day of the trip or stay out past midnight every night?",
+  "only travel by train for the rest of your life or only by plane?",
+  "have dinner with Leonardo da Vinci or with Pablo Picasso?",
+  "always know the perfect restaurant nearby or always get a table without a reservation?",
+  "travel with only a backpack or with three big suitcases?",
+  "have perfect weather all trip or no lines anywhere all trip?",
+  "spend a rainy day in a museum or in a cozy café?",
+  "eat the same perfect pizza every day or a different okay pizza every day?",
+  "stay in a castle or in a treehouse?",
+  "give up coffee or dessert for the rest of the trip?",
+  "have a personal tour guide or a personal chef for the trip?",
+  "see what the city we're in looked like 500 years ago or 500 years from now?",
+  "climb every church tower we pass or take every boat ride we see?",
+  "ride a slow train with amazing views or a fast train with no windows?",
+  "get a free first-class upgrade on every train or a free upgrade at every hotel?",
+  "be able to teleport between cities or never get jet lag again?",
+  "eat dinner at 6pm like at home or at 9pm like the locals?",
+  "read every sign in the local language or understand every waiter perfectly?",
+  "relive the best day of this trip or skip the worst day of this trip?",
+  "only drink wine or only drink beer for the rest of the trip?",
+  "have your portrait painted or sculpted in marble?",
+  "have me plan a surprise day for you or plan a surprise day for me?",
+  "eat a meal with a stunning view or the best meal of your life with no view?",
+  "learn to make fresh pasta or learn to make croissants?",
+  "spend a day without your phone or a day without speaking English?",
+  "have a window seat on every flight or an aisle seat with extra legroom?",
+  "explore a new city with no map or with a perfect local guide?",
+  "eat only street food or only fancy restaurants for a week?",
+  "travel with just a backpack or with unlimited luggage you have to carry yourself?",
+  "watch every sunrise or every sunset of the trip?",
+  "speak every language or be able to teleport home for dinner any night?",
+  "stay in a treehouse or an overwater bungalow?",
+  "have breakfast in bed every day or a picnic lunch every day?",
+  "go on a food tour or a history walking tour?",
+  "spend a day at a spa or a day at a theme park?"
+ ],
+ "TALK": [
+  "What's been your favorite meal of the trip so far?",
+  "If we could live in one city on this trip, which one, and why?",
+  "What's one moment from today you want to remember forever?",
+  "What surprised you most about this country?",
+  "Which place do you most want to come back to?",
+  "What's your ideal day in this city, from breakfast to bedtime?",
+  "What's something new you tried on this trip?",
+  "If you could bring one food home with us, what would it be?",
+  "What's the best view we've seen so far?",
+  "What's a travel memory from childhood you still think about?",
+  "Where should our next big trip be?",
+  "What's one thing you love about traveling together?",
+  "If we had a totally free day tomorrow, what would you do?",
+  "Which local habit would you bring home with us?",
+  "What's the funniest thing that's happened on this trip?",
+  "Which souvenir means the most to you so far?",
+  "If this trip were a movie, what would it be called?",
+  "Who would play us in the movie of this trip?",
+  "What's your favorite anniversary memory of ours?",
+  "What's one dream you have for the next year?",
+  "What's a skill you'd love to learn after this trip?",
+  "What's the most beautiful building we've seen?",
+  "If you could have dinner with anyone from this city's history, who would it be?",
+  "What's your perfect café order here?",
+  "Rank the cities so far, top to bottom.",
+  "What's one thing that went wrong that we'll laugh about later?",
+  "What's the nicest thing a stranger has done for us on this trip?",
+  "Describe today in three words.",
+  "What song will always remind you of this trip?",
+  "If we opened a little shop here, what would it sell?",
+  "Which artwork has stayed with you most?",
+  "What do you appreciate more after seeing how people live here?",
+  "What would you tell a friend visiting here next month?",
+  "What's your favorite thing about mornings on vacation?",
+  "Which train ride had the best scenery?",
+  "What are you proud of us for figuring out on this trip?",
+  "If we came back in 10 years, what would you want to do?",
+  "What's your favorite little detail of this city: a door, a smell, a sound?",
+  "What's been the most 'us' moment of this trip?",
+  "If you could master one local recipe, which would it be?",
+  "Which place beat your expectations?",
+  "Which place would you skip next time?",
+  "What made you laugh hardest today?",
+  "What's a tradition we should start after this trip?",
+  "How would you describe this country to a 5-year-old?",
+  "What's the best dessert you've had so far?",
+  "Which hotel has been your favorite, and why?",
+  "What's one thing you'd add to our bucket list after this trip?",
+  "What do you think locals think of tourists like us?",
+  "Pick a city on this trip: what would our life look like living there?",
+  "What's a small luxury you'd love to have every day?",
+  "What's your favorite photo from the trip so far, and why?",
+  "If you could ask a local one question, what would it be?",
+  "What's something you learned about history on this trip?",
+  "What are you most looking forward to for the rest of the trip?"
+ ],
+ "CQ": [
+  {
+   "q": "On a long train ride, I'd rather…",
+   "o": [
+    "Nap",
+    "Read or scroll",
+    "Play games together",
+    "Stare out of the window"
+   ]
+  },
+  {
+   "q": "A souvenir I'd actually buy:",
+   "o": [
+    "Food or wine",
+    "Fashion or leather",
+    "Art or a print",
+    "A fridge magnet"
+   ]
+  },
+  {
+   "q": "If we missed a train, I'd…",
+   "o": [
+    "Calmly find the next one",
+    "Panic a little",
+    "Blame the other one",
+    "Call it an adventure"
+   ]
+  },
+  {
+   "q": "First morning in a new city, I want to…",
+   "o": [
+    "Go for an early walk",
+    "Have a long breakfast",
+    "Sleep in",
+    "Grab coffee, then sightsee"
+   ]
+  },
+  {
+   "q": "My travel superpower:",
+   "o": [
+    "Navigating",
+    "Finding great food",
+    "Packing",
+    "Chatting with locals"
+   ]
+  },
+  {
+   "q": "My ideal hotel is…",
+   "o": [
+    "Boutique & quirky",
+    "Five-star luxury",
+    "Cheap but central",
+    "Anywhere with a view"
+   ]
+  },
+  {
+   "q": "My aperitivo drink:",
+   "o": [
+    "Aperol Spritz",
+    "Negroni",
+    "A glass of wine",
+    "A cold beer"
+   ]
+  },
+  {
+   "q": "Rainy day plan:",
+   "o": [
+    "A museum",
+    "Café-hopping",
+    "Shopping",
+    "Nap and a movie"
+   ]
+  },
+  {
+   "q": "On a plane I want…",
+   "o": [
+    "The window",
+    "The aisle",
+    "Whatever's next to you",
+    "I don't care, I'm asleep"
+   ]
+  },
+  {
+   "q": "Least favorite part of traveling:",
+   "o": [
+    "Packing",
+    "Airports",
+    "Jet lag",
+    "All the planning"
+   ]
+  },
+  {
+   "q": "Best way to see a city:",
+   "o": [
+    "Walking tour",
+    "Bike",
+    "Boat",
+    "Just wander"
+   ]
+  },
+  {
+   "q": "Pick a pizza:",
+   "o": [
+    "Margherita",
+    "Diavola (spicy salami)",
+    "Quattro formaggi",
+    "Marinara"
+   ]
+  },
+  {
+   "q": "Dinner guest from history:",
+   "o": [
+    "Leonardo da Vinci",
+    "Grace Kelly",
+    "Picasso",
+    "James Joyce"
+   ]
+  },
+  {
+   "q": "My most-used app on this trip:",
+   "o": [
+    "Maps",
+    "Camera",
+    "Translate",
+    "This trip app 😄"
+   ]
+  },
+  {
+   "q": "At a fancy dinner, I'll order…",
+   "o": [
+    "The tasting menu",
+    "The local specialty",
+    "The fish",
+    "Whatever you're having"
+   ]
+  },
+  {
+   "q": "My vacation photos are mostly…",
+   "o": [
+    "Selfies of us",
+    "Landscapes",
+    "Food",
+    "Candid shots of you"
+   ]
+  },
+  {
+   "q": "Where I'd splurge:",
+   "o": [
+    "Food",
+    "Experiences",
+    "Shopping",
+    "Nowhere: save it!"
+   ]
+  },
+  {
+   "q": "Bedtime on vacation:",
+   "o": [
+    "Before 10",
+    "10 to midnight",
+    "After midnight",
+    "Whenever I fall asleep"
+   ]
+  },
+  {
+   "q": "Best sightseeing weather:",
+   "o": [
+    "Crisp and sunny",
+    "Cozy drizzle",
+    "A bit of snow",
+    "Warm"
+   ]
+  },
+  {
+   "q": "What I'll miss most from home:",
+   "o": [
+    "Our bed",
+    "Family & friends",
+    "A big American breakfast",
+    "Our own shower"
+   ]
+  },
+  {
+   "q": "The thing I'm most likely to lose on this trip:",
+   "o": [
+    "My phone",
+    "Sunglasses",
+    "Train tickets",
+    "My patience"
+   ]
+  },
+  {
+   "q": "Best meal of this trip is going to be…",
+   "o": [
+    "A fancy dinner",
+    "Street food",
+    "A long lazy lunch",
+    "A breakfast with a view"
+   ]
+  },
+  {
+   "q": "Perfect free afternoon on this trip?",
+   "o": [
+    "Wandering with no plan",
+    "A museum or gallery",
+    "A long café stop",
+    "A nap, honestly"
+   ]
+  },
+  {
+   "q": "The part of the trip I'm most excited about:",
+   "o": [
+    "The food",
+    "The sights",
+    "Just being together",
+    "The shopping"
+   ]
+  },
+  {
+   "q": "If we had to live in one city from this trip, I'd pick…",
+   "o": [
+    "The first one",
+    "The biggest one",
+    "The smallest one",
+    "None, home is best"
+   ]
+  }
+ ],
+ "TRIV": [
+  {
+   "q": "Which is the world's most visited country by international tourists?",
+   "a": [
+    "France",
+    "Spain",
+    "United States",
+    "Italy"
+   ]
+  },
+  {
+   "q": "How many time zones does Russia span?",
+   "a": [
+    "11",
+    "7",
+    "9",
+    "13"
+   ]
+  },
+  {
+   "q": "Which city has the world's oldest subway system?",
+   "a": [
+    "London",
+    "Paris",
+    "New York",
+    "Budapest"
+   ],
+   "f": "The London Underground opened in 1863."
+  },
+  {
+   "q": "The world's busiest airport by passengers is usually…",
+   "a": [
+    "Atlanta",
+    "Dubai",
+    "London Heathrow",
+    "Tokyo Haneda"
+   ]
+  },
+  {
+   "q": "What does 'jet lag' disrupt?",
+   "a": [
+    "Your circadian rhythm",
+    "Your inner ear",
+    "Your blood pressure",
+    "Your sense of taste"
+   ]
+  },
+  {
+   "q": "Which of these is NOT a real country?",
+   "a": [
+    "Westeros",
+    "Andorra",
+    "Liechtenstein",
+    "San Marino"
+   ]
+  },
+  {
+   "q": "The 'Chunnel' links England with…",
+   "a": [
+    "France",
+    "Belgium",
+    "the Netherlands",
+    "Ireland"
+   ]
+  },
+  {
+   "q": "Which currency is used in the most countries as official currency?",
+   "a": [
+    "The euro",
+    "The US dollar",
+    "The CFA franc",
+    "The pound"
+   ],
+   "f": "The euro is official in 20 EU countries plus a few microstates."
+  },
+  {
+   "q": "What's the longest river in the world (by most measures)?",
+   "a": [
+    "The Nile",
+    "The Amazon",
+    "The Yangtze",
+    "The Mississippi"
+   ]
+  },
+  {
+   "q": "Which ocean is the largest?",
+   "a": [
+    "Pacific",
+    "Atlantic",
+    "Indian",
+    "Arctic"
+   ]
+  },
+  {
+   "q": "In which country would you find Machu Picchu?",
+   "a": [
+    "Peru",
+    "Bolivia",
+    "Chile",
+    "Ecuador"
+   ]
+  },
+  {
+   "q": "A 'Schengen' visa lets you travel freely in…",
+   "a": [
+    "Most of Europe",
+    "Southeast Asia",
+    "South America",
+    "The Caribbean"
+   ]
+  },
+  {
+   "q": "What is the smallest country in the world?",
+   "a": [
+    "Vatican City",
+    "Monaco",
+    "San Marino",
+    "Liechtenstein"
+   ]
+  },
+  {
+   "q": "Which city is known as 'The Big Apple'?",
+   "a": [
+    "New York",
+    "Chicago",
+    "Los Angeles",
+    "Boston"
+   ]
+  },
+  {
+   "q": "Which country drives on the left?",
+   "a": [
+    "Japan",
+    "Germany",
+    "Brazil",
+    "Canada"
+   ]
+  },
+  {
+   "q": "The Great Barrier Reef is off the coast of…",
+   "a": [
+    "Australia",
+    "Indonesia",
+    "The Philippines",
+    "New Zealand"
+   ]
+  },
+  {
+   "q": "Which country invented the croissant's ancestor, the kipferl?",
+   "a": [
+    "Austria",
+    "France",
+    "Belgium",
+    "Switzerland"
+   ]
+  },
+  {
+   "q": "Which is the tallest building in the world?",
+   "a": [
+    "Burj Khalifa",
+    "Shanghai Tower",
+    "Taipei 101",
+    "One World Trade Center"
+   ]
+  },
+  {
+   "q": "How many countries are in the European Union (2026)?",
+   "a": [
+    "27",
+    "25",
+    "28",
+    "30"
+   ]
+  },
+  {
+   "q": "Which mountain range separates Europe from Asia?",
+   "a": [
+    "The Urals",
+    "The Alps",
+    "The Carpathians",
+    "The Caucasus"
+   ]
+  }
+ ],
+ "WA_PLACES": [],
+ "PR_ITEMS": [],
+ "PH_LANG": {},
+ "PH": [],
+ "BG_ANY": [
+  "A Vespa or scooter",
+  "A tiny dog on a walk",
+  "A street musician",
+  "Church bells ringing",
+  "Someone eating ice cream",
+  "A pigeon on a statue",
+  "A bike with a basket",
+  "A bright red door",
+  "A cat in a window",
+  "Laundry hanging from a window",
+  "A fountain",
+  "A selfie stick",
+  "A clock tower",
+  "A cobblestone street",
+  "Christmas lights or decorations",
+  "A café terrace with heaters",
+  "A fruit or flower stall",
+  "The country's flag",
+  "A tram",
+  "A queue outside a bakery",
+  "A dog inside a café or shop",
+  "A couple in matching outfits",
+  "A big mural or street art",
+  "Someone in a suit on a bike",
+  "A green pharmacy cross",
+  "Love locks on a railing",
+  "A sign in three languages",
+  "Someone sketching or painting",
+  "A tiny car squeezed into a parking spot",
+  "A shop with only one kind of thing",
+  "A wedding or bride"
+ ],
+ "BG_CITY": {},
+ "MEM_EMO": [
+  "🥐",
+  "🍕",
+  "🍝",
+  "🧀",
+  "🍫",
+  "🍷",
+  "☕",
+  "🍦",
+  "🥨",
+  "🚆",
+  "⛵",
+  "🏰",
+  "🗻",
+  "🎨",
+  "⛪",
+  "🚡",
+  "🛶",
+  "🎻",
+  "🍋",
+  "🦢",
+  "🌻",
+  "🎄",
+  "🍺",
+  "🥖",
+  "⌚",
+  "🎡"
+ ],
+ "FLEET": [
+  [
+   "Cruise ship",
+   4
+  ],
+  [
+   "Ferry",
+   3
+  ],
+  [
+   "Yacht",
+   3
+  ],
+  [
+   "Sailboat",
+   2
+  ],
+  [
+   "Kayak",
+   2
+  ]
+ ],
+ "DRAW_WORDS": [
+  "Croissant",
+  "Pizza",
+  "Train",
+  "Mountain",
+  "Castle",
+  "Cheese",
+  "Bicycle",
+  "Suitcase",
+  "Passport",
+  "Airplane",
+  "Cable car",
+  "Snowman",
+  "Christmas tree",
+  "Ice cream cone",
+  "Wine glass",
+  "Coffee cup",
+  "Lighthouse",
+  "Sailboat",
+  "Bridge",
+  "Church",
+  "Clock tower",
+  "Umbrella",
+  "Sunglasses",
+  "Beach",
+  "Palm tree",
+  "Fish",
+  "Octopus",
+  "Swan",
+  "Cow",
+  "Goat",
+  "Lion",
+  "Spaghetti",
+  "Baguette",
+  "Pretzel",
+  "Chocolate bar",
+  "Hot-air balloon",
+  "Ferris wheel",
+  "Roller coaster",
+  "Map",
+  "Compass",
+  "Camera",
+  "Postcard",
+  "Ticket",
+  "Backpack",
+  "Bed",
+  "Taxi",
+  "Bus",
+  "Tram",
+  "Scooter",
+  "Race car",
+  "Trophy",
+  "Crown",
+  "Diamond ring",
+  "Watch",
+  "Handbag",
+  "High heels",
+  "Painting",
+  "Statue",
+  "Fountain",
+  "Moon",
+  "Sunset",
+  "Rainbow",
+  "Snowflake",
+  "Waterfall",
+  "Lake",
+  "Forest",
+  "Mushroom",
+  "Grapes",
+  "Lemon",
+  "Olive",
+  "Tomato",
+  "Cake",
+  "Cupcake",
+  "Candle",
+  "Guitar",
+  "Violin",
+  "Accordion",
+  "Dancing",
+  "Swimming",
+  "Skiing",
+  "Hiking",
+  "Sleeping",
+  "Kiss",
+  "Heart",
+  "Eiffel Tower",
+  "Windmill",
+  "Croquet",
+  "Bell",
+  "Key",
+  "Anchor",
+  "Shell",
+  "Crab",
+  "Dog",
+  "Cat",
+  "Pigeon",
+  "Seagull",
+  "Butterfly"
+ ],
+ "WD_WORDS": [
+  "PASTA",
+  "PIZZA",
+  "CREPE",
+  "TRAIN",
+  "COAST",
+  "BEACH",
+  "OCEAN",
+  "RIVER",
+  "CANAL",
+  "BOATS",
+  "FERRY",
+  "PLANE",
+  "HOTEL",
+  "OPERA",
+  "PIANO",
+  "TOWER",
+  "VILLA",
+  "LUNCH",
+  "FEAST",
+  "TOAST",
+  "GRAPE",
+  "OLIVE",
+  "LEMON",
+  "MELON",
+  "BERRY",
+  "SUGAR",
+  "CANDY",
+  "CREAM",
+  "SAUCE",
+  "SPICE",
+  "BASIL",
+  "THYME",
+  "HONEY",
+  "BAGEL",
+  "SCONE",
+  "FRIES",
+  "STEAK",
+  "SALAD",
+  "ROAST",
+  "LAGER",
+  "DRINK",
+  "GLASS",
+  "TABLE",
+  "CHAIR",
+  "CLOCK",
+  "WATCH",
+  "MONEY",
+  "COINS",
+  "LIGHT",
+  "NIGHT",
+  "STARS",
+  "SUNNY",
+  "RAINY",
+  "SNOWY",
+  "CLOUD",
+  "STORM",
+  "FROST",
+  "PEAKS",
+  "SLOPE",
+  "CLIMB",
+  "HIKER",
+  "SKIER",
+  "LODGE",
+  "CABIN",
+  "GUIDE",
+  "VISIT",
+  "ROUTE",
+  "PHOTO",
+  "SMILE",
+  "HAPPY",
+  "DANCE",
+  "MUSIC",
+  "VOICE",
+  "HEART",
+  "ROSES",
+  "TULIP",
+  "DAISY",
+  "BENCH",
+  "FIELD",
+  "WOODS",
+  "GATES",
+  "WALLS",
+  "BRICK",
+  "STONE",
+  "PAINT",
+  "BRUSH",
+  "FRAME",
+  "CROWN",
+  "ROYAL",
+  "QUEEN",
+  "SHIPS",
+  "YACHT",
+  "SHORE",
+  "WAVES",
+  "SANDY",
+  "SHELL",
+  "PEARL",
+  "CORAL",
+  "SQUID",
+  "TROUT",
+  "SEATS",
+  "AISLE",
+  "PURSE",
+  "SCARF",
+  "BOOTS",
+  "GLOVE",
+  "SHIRT",
+  "DRESS",
+  "SHOES",
+  "LATTE",
+  "MOCHA",
+  "PESTO",
+  "PENNE",
+  "CHEFS",
+  "MENUS",
+  "ORDER",
+  "TASTE",
+  "SWEET",
+  "FRESH",
+  "CRISP",
+  "FLAKY",
+  "TORTE",
+  "WAFER",
+  "CACAO",
+  "TRUCK",
+  "METRO",
+  "TICKS",
+  "PLAZA",
+  "LOCAL",
+  "MAPLE"
+ ],
+ "HU_ACT": [
+  "Eating spaghetti",
+  "Skiing",
+  "Taking a selfie",
+  "Running for a train",
+  "Ordering an espresso",
+  "Dancing the tango",
+  "Sleeping on a plane",
+  "Playing the violin",
+  "Driving a race car",
+  "Yodeling",
+  "Riding a bike",
+  "Packing a suitcase",
+  "Swimming",
+  "Painting a portrait",
+  "Climbing a mountain",
+  "Singing opera",
+  "Tasting wine",
+  "Flipping a crêpe",
+  "Tossing pizza dough",
+  "Hailing a taxi",
+  "Reading a map upside down",
+  "Airport security",
+  "Building a snowman",
+  "Ice skating",
+  "Fishing",
+  "Proposing",
+  "Juggling",
+  "Lost luggage",
+  "Jet lag",
+  "Haggling at a market",
+  "Feeding pigeons",
+  "Taking a cable car",
+  "Sunbathing",
+  "Surfing",
+  "Drinking from a fountain",
+  "Kneading bread",
+  "Melting cheese",
+  "Chasing a bus",
+  "Riding a Vespa",
+  "Window shopping",
+  "Ringing church bells",
+  "Playing the accordion",
+  "Rock climbing",
+  "Walking a tightrope",
+  "Getting a haircut",
+  "Brushing your teeth",
+  "Changing a tire",
+  "Sneezing",
+  "Being a statue",
+  "Doing yoga",
+  "Playing tennis",
+  "Playing golf",
+  "Bowling",
+  "Conducting an orchestra",
+  "Making a snow angel",
+  "Paddleboarding",
+  "Carrying a heavy backpack",
+  "Flying a kite"
+ ],
+ "TRUTH_TOPICS": [
+  "Your childhood",
+  "Food you've tried",
+  "Travel mishaps",
+  "Your first job",
+  "Famous people you've met (or almost met)",
+  "Something you're secretly good at",
+  "Your school days",
+  "Pets you've had",
+  "Your worst haircut",
+  "Things in your suitcase right now",
+  "Weird things you've eaten",
+  "Places you've slept",
+  "Sports you've played",
+  "Your guilty pleasures",
+  "Embarrassing moments",
+  "Things you've broken",
+  "Concerts you've been to",
+  "Your phobias",
+  "Your hidden talents",
+  "Your first car",
+  "Times you got lost",
+  "Things you collected as a kid",
+  "Your best Halloween costume",
+  "Movies that made you cry",
+  "Skills you'd put on a résumé as a joke",
+  "Your family traditions",
+  "Things you've won",
+  "Accidents you've had",
+  "Your celebrity crushes",
+  "Things you did in college",
+  "Your wildest dream",
+  "Countries you've visited",
+  "Words you can say in other languages",
+  "Jobs you almost had",
+  "Things you believed as a child",
+  "Your worst date (before us!)",
+  "Your most expensive purchase",
+  "Injuries you've had",
+  "Your secret recipes",
+  "Things that happened on this trip"
+ ],
+ "CC_CATS": {
+  "places": "a city, country or place",
+  "food": "a food or drink",
+  "any": "any noun (person, place or thing)"
+ },
+ "Q20_CATS": [
+  "City or place",
+  "Food & drink",
+  "Landmark",
+  "Art & culture",
+  "Travel"
+ ],
+ "PRICE_ICON": "💰"
+}

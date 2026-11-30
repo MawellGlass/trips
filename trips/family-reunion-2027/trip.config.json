@@ -1,0 +1,94 @@
+{
+  "appName": "Family Reunion 2027",
+  "fullName": "Family Reunion 2027 — Rivera family & Chen family",
+  "slug": "family-reunion-2027",
+  "storagePrefix": "familyreunio_",
+  "people": [
+    {
+      "id": "alex",
+      "name": "Alex",
+      "group": "riverafamily"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "group": "riverafamily",
+      "diet": "pescatarian"
+    },
+    {
+      "id": "jordan",
+      "name": "Jordan",
+      "group": "chenfamily"
+    },
+    {
+      "id": "mei",
+      "name": "Mei",
+      "group": "chenfamily",
+      "diet": "vegetarian"
+    },
+    {
+      "id": "lily",
+      "name": "Lily",
+      "group": "chenfamily",
+      "diet": "nut allergy"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "group": "chenfamily"
+    },
+    {
+      "id": "grandmarose",
+      "name": "Grandma Rose"
+    }
+  ],
+  "groups": [
+    {
+      "id": "riverafamily",
+      "name": "Rivera family"
+    },
+    {
+      "id": "chenfamily",
+      "name": "Chen family"
+    }
+  ],
+  "homeCurrency": "USD",
+  "currencies": [
+    {
+      "code": "EUR",
+      "where": "Rome · Florence · Barcelona"
+    }
+  ],
+  "cityLang": {
+    "Rome": "it",
+    "Florence": "it",
+    "Barcelona": "es"
+  },
+  "reservationName": "Alex",
+  "emergency": {
+    "number": "112",
+    "where": "in every country on this trip",
+    "note": "Free from any phone, including foreign mobiles."
+  },
+  "theme": {
+    "accent": "#7c3aed"
+  },
+  "weatherFallback": {
+    "Rome": [
+      41.8919,
+      12.5113
+    ],
+    "Florence": [
+      43.7793,
+      11.2463
+    ],
+    "Barcelona": [
+      41.3888,
+      2.159
+    ]
+  },
+  "fallbackRates": {
+    "EUR": 0.9143
+  },
+  "fallbackRatesDate": "2026-11-30"
+}

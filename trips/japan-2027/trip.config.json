@@ -1,0 +1,61 @@
+{
+  "appName": "Japan 2027",
+  "fullName": "Japan 2027 — Alex & Sam",
+  "slug": "japan-2027",
+  "storagePrefix": "japan2027_",
+  "people": [
+    {
+      "id": "alex",
+      "name": "Alex"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "diet": "pescatarian"
+    }
+  ],
+  "homeCurrency": "USD",
+  "currencies": [
+    {
+      "code": "JPY",
+      "where": "Tokyo · Hakone · Kyoto · Osaka"
+    }
+  ],
+  "cityLang": {
+    "Tokyo": "ja",
+    "Hakone": "ja",
+    "Kyoto": "ja",
+    "Osaka": "ja"
+  },
+  "reservationName": "Alex",
+  "emergency": {
+    "number": "119",
+    "where": "in Japan",
+    "note": "Free from any phone, including foreign mobiles."
+  },
+  "theme": {
+    "accent": "#0f766e"
+  },
+  "weatherFallback": {
+    "Tokyo": [
+      35.6895,
+      139.6917
+    ],
+    "Hakone": [
+      35.1895,
+      139.0265
+    ],
+    "Kyoto": [
+      35.0211,
+      135.7539
+    ],
+    "Osaka": [
+      34.6938,
+      135.5011
+    ]
+  },
+  "fallbackRates": {
+    "JPY": 159.5
+  },
+  "fallbackRatesDate": "2026-11-30"
+}

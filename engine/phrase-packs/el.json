@@ -1,0 +1,275 @@
+{
+ "code": "el",
+ "lang": {
+  "name": "Ελληνικά",
+  "flag": "🇬🇷",
+  "tts": "el-GR",
+  "english": "Greek"
+ },
+ "phrases": {
+  "hello": [
+   "Γεια σας / Καλημέρα",
+   "YAH-sas / kah-lee-MEH-rah"
+  ],
+  "evening": [
+   "Καλησπέρα",
+   "kah-lee-SPEH-rah"
+  ],
+  "please": [
+   "Παρακαλώ",
+   "pah-rah-kah-LOH"
+  ],
+  "thanks": [
+   "Ευχαριστώ πολύ",
+   "ef-khah-ree-STOH poh-LEE"
+  ],
+  "sorry": [
+   "Συγγνώμη",
+   "seeg-NOH-mee"
+  ],
+  "english": [
+   "Μιλάτε αγγλικά;",
+   "mee-LAH-teh ahn-glee-KAH"
+  ],
+  "little": [
+   "Μιλάω μόνο λίγα ελληνικά",
+   "mee-LAH-oh MOH-noh LEE-ghah eh-lee-nee-KAH"
+  ],
+  "slowly": [
+   "Μπορείτε να μιλάτε πιο αργά, παρακαλώ;",
+   "boh-REE-teh nah mee-LAH-teh pyoh ar-GHAH, pah-rah-kah-LOH"
+  ],
+  "yesno": [
+   "Ναι / Όχι",
+   "neh / OH-khee"
+  ],
+  "bye": [
+   "Αντίο σας",
+   "ahn-DEE-oh sas"
+  ],
+  "table": [
+   "Ένα τραπέζι για δύο, παρακαλώ",
+   "EH-nah trah-PEH-zee yah DHEE-oh, pah-rah-kah-LOH"
+  ],
+  "menu": [
+   "Τον κατάλογο, παρακαλώ",
+   "ton kah-TAH-loh-ghoh, pah-rah-kah-LOH"
+  ],
+  "recommend": [
+   "Τι μας προτείνετε;",
+   "tee mas proh-TEE-neh-teh"
+  ],
+  "local": [
+   "Θα θέλαμε να δοκιμάσουμε ένα τοπικό πιάτο",
+   "thah THEH-lah-meh nah dhoh-kee-MAH-soo-meh EH-nah toh-pee-KOH PYAH-toh"
+  ],
+  "water": [
+   "Νερό της βρύσης, παρακαλώ",
+   "neh-ROH tees VREE-sees, pah-rah-kah-LOH"
+  ],
+  "bill": [
+   "Τον λογαριασμό, παρακαλώ",
+   "ton loh-ghahr-yahz-MOH, pah-rah-kah-LOH"
+  ],
+  "card": [
+   "Μπορώ να πληρώσω με κάρτα;",
+   "boh-ROH nah plee-ROH-soh meh KAR-tah"
+  ],
+  "delicious": [
+   "Ήταν πεντανόστιμο!",
+   "EE-tahn pen-dah-NOH-stee-moh"
+  ],
+  "cheers": [
+   "Γεια μας!",
+   "YAH mas"
+  ],
+  "nomeat": [
+   "Αυτή δεν τρώει κρέας, αλλά τρώει ψάρι",
+   "af-TEE dhen TROH-ee KREH-ahs, ah-LAH TROH-ee PSAH-ree"
+  ],
+  "broth": [
+   "Έχει κρέας; Ακόμα και στον ζωμό;",
+   "EH-khee KREH-ahs? ah-KOH-mah keh ston zoh-MOH"
+  ],
+  "noham": [
+   "Χωρίς ζαμπόν ή μπέικον, παρακαλώ",
+   "khoh-REES zahm-BON ee BAY-kon, pah-rah-kah-LOH"
+  ],
+  "fishday": [
+   "Τι φρέσκο ψάρι έχετε σήμερα;",
+   "tee FRES-koh PSAH-ree EH-kheh-teh SEE-meh-rah"
+  ],
+  "vegstock": [
+   "Μπορεί να γίνει με ζωμό λαχανικών;",
+   "boh-REE nah YEE-nee meh zoh-MOH lah-khah-nee-KON"
+  ],
+  "vegetarian": [
+   "Είμαι χορτοφάγος — δεν τρώω κρέας ούτε ψάρι",
+   "EE-meh khor-toh-FAH-ghos — dhen TROH-oh KREH-ahs OO-teh PSAH-ree"
+  ],
+  "vegan": [
+   "Είμαι βίγκαν — δεν τρώω κρέας, ψάρι, αυγά ούτε γαλακτοκομικά",
+   "EE-meh VEE-gahn — dhen TROH-oh KREH-ahs, PSAH-ree, av-GHAH OO-teh ghah-lahk-toh-koh-mee-KAH"
+  ],
+  "gluten": [
+   "Δεν μπορώ να φάω γλουτένη (σιτάρι, κριθάρι, σίκαλη)",
+   "dhen boh-ROH nah FAH-oh ghloo-TEH-nee (see-TAH-ree, kree-THAH-ree, SEE-kah-lee)"
+  ],
+  "nuts": [
+   "Έχω αλλεργία στους ξηρούς καρπούς — είναι σοβαρό",
+   "EH-khoh ah-ler-YEE-ah stoos ksee-ROOS kar-POOS — EE-neh soh-vah-ROH"
+  ],
+  "shellfish": [
+   "Έχω αλλεργία στα οστρακοειδή (γαρίδες, μύδια κ.λπ.)",
+   "EH-khoh ah-ler-YEE-ah stah oh-strah-koh-ee-DHEE (ghah-REE-dhes, MEE-dhyah)"
+  ],
+  "nopork": [
+   "Χωρίς χοιρινό, παρακαλώ",
+   "khoh-REES khee-ree-NOH, pah-rah-kah-LOH"
+  ],
+  "dairy": [
+   "Χωρίς γάλα, βούτυρο ή τυρί, παρακαλώ",
+   "khoh-REES GHAH-lah, VOO-tee-roh ee tee-REE, pah-rah-kah-LOH"
+  ],
+  "allergy": [
+   "Έχω σοβαρή τροφική αλλεργία — παρακαλώ ρωτήστε τον σεφ",
+   "EH-khoh soh-vah-REE troh-fee-KEE ah-ler-YEE-ah — pah-rah-kah-LOH roh-TEE-steh ton SEF"
+  ],
+  "station": [
+   "Πού είναι ο σιδηροδρομικός σταθμός;",
+   "POO EE-neh oh see-dhee-roh-dhroh-mee-KOS stahth-MOS"
+  ],
+  "platform": [
+   "Από ποια αποβάθρα φεύγει το τρένο για …;",
+   "ah-POH pyah ah-poh-VAH-thrah FEV-yee toh TREH-noh yah"
+  ],
+  "tickets": [
+   "Δύο εισιτήρια για …, παρακαλώ",
+   "DHEE-oh ee-see-TEE-ree-ah yah …, pah-rah-kah-LOH"
+  ],
+  "bus": [
+   "Αυτό το λεωφορείο πάει για …;",
+   "af-TOH toh leh-oh-foh-REE-oh PAH-ee yah"
+  ],
+  "stop": [
+   "Πού πρέπει να κατέβω για …;",
+   "POO PREH-pee nah kah-TEH-voh yah"
+  ],
+  "seat": [
+   "Είναι ελεύθερη αυτή η θέση;",
+   "EE-neh eh-LEF-theh-ree af-TEE ee THEH-see"
+  ],
+  "wc": [
+   "Πού είναι η τουαλέτα;",
+   "POO EE-neh ee too-ah-LEH-tah"
+  ],
+  "howmuch": [
+   "Πόσο κάνει;",
+   "POH-soh KAH-nee"
+  ],
+  "looking": [
+   "Απλώς κοιτάζω, ευχαριστώ",
+   "ahp-LOS kee-TAH-zoh, ef-khah-ree-STOH"
+  ],
+  "taxfree": [
+   "Μπορώ να έχω έντυπο επιστροφής ΦΠΑ (tax free);",
+   "boh-ROH nah EH-khoh EN-dee-poh eh-pee-stroh-FEES fee-pee-AH"
+  ],
+  "bags": [
+   "Μπορούμε να αφήσουμε τις βαλίτσες μας εδώ;",
+   "boh-ROO-meh nah ah-FEE-soo-meh tees vah-LEE-tses mas eh-DHOH"
+  ],
+  "laundry": [
+   "Πλύσιμο, στέγνωμα και δίπλωμα, παρακαλώ — μπορούμε να τα πάρουμε την [ημέρα];",
+   "PLEE-see-moh, STEH-ghnoh-mah keh DHEE-ploh-mah — boh-ROO-meh nah tah PAH-roo-meh teen"
+  ],
+  "doctor": [
+   "Χρειάζομαι γιατρό",
+   "khree-AH-zoh-meh yah-TROH"
+  ],
+  "pharmacy": [
+   "Πού είναι το φαρμακείο;",
+   "POO EE-neh toh far-mah-KEE-oh"
+  ],
+  "lost": [
+   "Έχω χαθεί — μπορείτε να μου δείξετε στον χάρτη;",
+   "EH-khoh khah-THEE — boh-REE-teh nah moo DHEE-kseh-teh ston KHAR-tee"
+  ]
+ },
+ "calm": [
+  "Έχω κρίση πανικού. Χρειάζομαι μια στιγμή.",
+  "Μπορείτε να με βοηθήσετε, παρακαλώ;",
+  "Λίγο νερό, παρακαλώ;",
+  "Παρακαλώ, καλέστε το 112."
+ ],
+ "taxi": "Γεια σας! Σε αυτή τη διεύθυνση, παρακαλώ:",
+ "tips": [
+  "<b>“Γεια σας”</b> (YAH-sas) is the polite hello and goodbye; say <b>“Καλημέρα”</b> (good morning) until early afternoon and <b>“Καλησπέρα”</b> (good evening) after. Watch out: <b>“ναι”</b> (neh) means <i>yes</i>, and a quick upward head-tilt, often with a click of the tongue, means <i>no</i>.",
+  "Meals run late: lunch about 1–4pm, dinner from 9pm. In tavernas it's normal to look in the kitchen or display case to pick dishes, and everyone shares plates. Bread and a small cover charge (<b>κουβέρ</b>, kou-VER) may be added to the bill.",
+  "Tipping: service is included; round up or leave 5–10% in cash on the table for good service. Ask for the bill — it won't come until you do.",
+  "Tap water is generally safe on the mainland, but on many islands it's desalinated or hard — drink bottled there. In much of Greece toilet paper goes in the bin, not the toilet (narrow pipes) — follow the signs.",
+  "Look for dishes marked <b>νηστίσιμο</b> (nee-STEE-see-moh, Orthodox “fasting” food): no meat, dairy or eggs — great for vegetarians and vegans, though squid, octopus or shellfish may be included. Avoid the open-palm “stop” gesture toward someone's face (the <b>moutza</b>) — it's a serious insult."
+ ],
+ "menu": [
+  [
+   "Χωριάτικη σαλάτα (choriátiki)",
+   "Greek salad: tomato, cucumber, onion, olives and feta",
+   "ok"
+  ],
+  [
+   "Σπανακόπιτα (spanakópita)",
+   "Spinach and feta filo pie",
+   "ok"
+  ],
+  [
+   "Χταπόδι στα κάρβουνα (chtapódi)",
+   "Chargrilled octopus with olive oil and oregano",
+   "ok"
+  ],
+  [
+   "Καλαμαράκια (kalamarákia)",
+   "Fried squid",
+   "ok"
+  ],
+  [
+   "Γίγαντες (gígantes)",
+   "Giant white beans baked in tomato sauce",
+   "ok"
+  ],
+  [
+   "Φασολάδα (fasoláda)",
+   "White bean and tomato soup, traditionally meat-free",
+   "ok"
+  ],
+  [
+   "Γεμιστά (gemistá)",
+   "Tomatoes and peppers stuffed with rice and herbs — sometimes with minced meat; ask",
+   "ask"
+  ],
+  [
+   "Ντολμαδάκια (dolmadákia)",
+   "Stuffed vine leaves — rice-only versions are common, but some contain minced meat; ask",
+   "ask"
+  ],
+  [
+   "Μουσακάς (mousakás)",
+   "Baked layers of eggplant, minced meat and béchamel",
+   "meat"
+  ],
+  [
+   "Σουβλάκι / Γύρος (souvláki / gýros)",
+   "Grilled pork or chicken skewers / spit-roasted meat in pita",
+   "meat"
+  ],
+  [
+   "Παστίτσιο (pastítsio)",
+   "Baked pasta with minced meat and béchamel",
+   "meat"
+  ],
+  [
+   "Νηστίσιμο (nistísimo)",
+   "“Fasting” dish — no meat, dairy or eggs (seafood may appear)",
+   "info"
+  ]
+ ]
+}

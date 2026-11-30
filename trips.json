@@ -1,0 +1,40 @@
+[
+ {
+  "slug": "family-reunion-2027",
+  "title": "Family Reunion 2027",
+  "subtitle": "Rome · Florence · Barcelona",
+  "start": "2027-06-20",
+  "end": "2027-06-29",
+  "nights": 8,
+  "people": [
+   "Alex",
+   "Sam",
+   "Jordan",
+   "Mei",
+   "Lily",
+   "Leo",
+   "Grandma Rose"
+  ],
+  "groups": [
+   "Rivera family",
+   "Chen family"
+  ],
+  "accent": "#7c3aed",
+  "built": true
+ },
+ {
+  "slug": "japan-2027",
+  "title": "Japan 2027",
+  "subtitle": "Tokyo · Hakone · Kyoto · Osaka",
+  "start": "2027-04-01",
+  "end": "2027-04-12",
+  "nights": 10,
+  "people": [
+   "Alex",
+   "Sam"
+  ],
+  "groups": [],
+  "accent": "#0f766e",
+  "built": true
+ }
+]

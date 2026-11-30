@@ -1,0 +1,114 @@
+{
+ "code": "ch",
+ "lang": {
+  "name": "Swiss German",
+  "flag": "🇨🇭",
+  "tts": "de-CH",
+  "base": "de",
+  "english": "German"
+ },
+ "phrases": {
+  "hello": [
+   "Grüezi (a group: Grüezi mitenand)",
+   "GREW-et-see"
+  ],
+  "evening": [
+   "Guete Abig",
+   "GWEH-teh AH-bik"
+  ],
+  "thanks": [
+   "Merci vielmal",
+   "MAIR-see FEEL-mahl"
+  ],
+  "bye": [
+   "Uf Widerluege (casual: Ade / Tschüss)",
+   "oof VEE-der-loo-eh-geh"
+  ],
+  "bill": [
+   "Zahle, bitte",
+   "TSAH-leh BIT-teh"
+  ],
+  "delicious": [
+   "Es isch sehr fein gsi!",
+   "es ish zair fine g-SEE"
+  ],
+  "cheers": [
+   "Proscht! / Zum Wohl!",
+   "prohsht / tsoom vohl"
+  ],
+  "tickets": [
+   "Zwei Billett nach …, bitte",
+   "tsvy bee-YET nahkh"
+  ],
+  "looking": [
+   "Ich luege nur, merci",
+   "ikh LOO-eh-geh noor"
+  ]
+ },
+ "tips": [
+  "Basel, Zurich and Lucerne speak <b>Swiss German</b> (a dialect), but everyone understands <b>Standard German</b> and most people speak good English. Use the Deutsch phrases; sprinkle in the Swiss greetings.",
+  "Hello = <b>“Grüezi”</b> (to a group: “Grüezi mitenand”). Thanks = <b>“Merci”</b> or “Merci vielmal” — yes, the French word. Bye = <b>“Uf Widerluege”</b> or “Ade”.",
+  "Service is included in Swiss prices; round up or add a few francs for good service.",
+  "Tap water is safe but some restaurants charge for it — bottled water is often the default.",
+  "Trains: platforms are <b>“Gleis”</b>, tickets are <b>“Billett”</b>. Swiss trains leave exactly on time."
+ ],
+ "menu": [
+  [
+   "Raclette",
+   "Melted cheese scraped over potatoes, pickles",
+   "ok"
+  ],
+  [
+   "Fondue",
+   "Shared pot of melted cheese with bread",
+   "ok"
+  ],
+  [
+   "Rösti",
+   "Crispy grated-potato cake — fine unless “mit Speck”",
+   "ask"
+  ],
+  [
+   "Egli(filet)",
+   "Lake perch fillets",
+   "ok"
+  ],
+  [
+   "Felchen",
+   "Lake whitefish",
+   "ok"
+  ],
+  [
+   "Zürcher Geschnetzeltes",
+   "Sliced veal in cream-mushroom sauce",
+   "meat"
+  ],
+  [
+   "Bratwurst / Cervelat",
+   "Grilled sausage",
+   "meat"
+  ],
+  [
+   "Älplermagronen",
+   "Alpine mac & cheese — often with bacon; ask “ohne Speck”",
+   "ask"
+  ],
+  [
+   "Spätzli",
+   "Small egg noodles",
+   "ok"
+  ],
+  [
+   "Basler Läckerli",
+   "Basel's honey-spice biscuit",
+   "ok"
+  ]
+ ],
+ "calm": [
+  "Ich habe eine Panikattacke. Ich brauche einen Moment.",
+  "Können Sie mir bitte helfen?",
+  "Etwas Wasser, bitte?",
+  "Bitte rufen Sie die 112 an."
+ ],
+ "taxi": "Grüezi! Bitte zu dieser Adresse:"
+}

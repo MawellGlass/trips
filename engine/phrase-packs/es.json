@@ -1,0 +1,275 @@
+{
+ "code": "es",
+ "lang": {
+  "name": "Español",
+  "flag": "🇪🇸",
+  "tts": "es-ES",
+  "english": "Spanish"
+ },
+ "phrases": {
+  "hello": [
+   "Hola / Buenos días",
+   "OH-la / BWEH-nos DEE-as"
+  ],
+  "evening": [
+   "Buenas tardes / Buenas noches",
+   "BWEH-nas TAR-des / BWEH-nas NO-ches"
+  ],
+  "please": [
+   "Por favor",
+   "por fa-VOR"
+  ],
+  "thanks": [
+   "Muchas gracias",
+   "MOO-chas GRA-syas"
+  ],
+  "sorry": [
+   "Perdón / Disculpe",
+   "per-DON / dees-KOOL-peh"
+  ],
+  "english": [
+   "¿Habla inglés?",
+   "AH-bla een-GLES"
+  ],
+  "little": [
+   "Solo hablo un poco de español",
+   "SO-lo AH-blo oon PO-ko deh es-pa-NYOL"
+  ],
+  "slowly": [
+   "¿Puede hablar más despacio, por favor?",
+   "PWEH-deh a-BLAR mas des-PA-syo, por fa-VOR"
+  ],
+  "yesno": [
+   "Sí / No",
+   "see / no"
+  ],
+  "bye": [
+   "Adiós",
+   "a-DYOS"
+  ],
+  "table": [
+   "Una mesa para dos, por favor",
+   "OO-na MEH-sa PA-ra dos, por fa-VOR"
+  ],
+  "menu": [
+   "La carta, por favor",
+   "la KAR-ta, por fa-VOR"
+  ],
+  "recommend": [
+   "¿Qué nos recomienda?",
+   "keh nos reh-ko-MYEN-da"
+  ],
+  "local": [
+   "Nos gustaría probar un plato típico de la zona",
+   "nos goos-ta-REE-a pro-BAR oon PLA-to TEE-pee-ko deh la SO-na"
+  ],
+  "water": [
+   "Agua del grifo, por favor",
+   "AH-gwa del GREE-fo, por fa-VOR"
+  ],
+  "bill": [
+   "La cuenta, por favor",
+   "la KWEN-ta, por fa-VOR"
+  ],
+  "card": [
+   "¿Puedo pagar con tarjeta?",
+   "PWEH-do pa-GAR kon tar-HEH-ta"
+  ],
+  "delicious": [
+   "¡Estaba delicioso!",
+   "es-TA-ba deh-lee-SYO-so"
+  ],
+  "cheers": [
+   "¡Salud!",
+   "sa-LOOD"
+  ],
+  "nomeat": [
+   "Ella no come carne, pero sí come pescado",
+   "EH-ya no KO-meh KAR-neh, PEH-ro SEE KO-meh pes-KA-do"
+  ],
+  "broth": [
+   "¿Lleva carne? ¿Incluso en el caldo?",
+   "YEH-va KAR-neh? een-KLOO-so en el KAL-do"
+  ],
+  "noham": [
+   "Sin jamón ni tocino, por favor",
+   "seen ha-MON nee to-SEE-no, por fa-VOR"
+  ],
+  "fishday": [
+   "¿Cuál es el pescado del día?",
+   "kwal es el pes-KA-do del DEE-a"
+  ],
+  "vegstock": [
+   "¿Se puede hacer con caldo de verduras?",
+   "seh PWEH-deh a-SER kon KAL-do deh ver-DOO-ras"
+  ],
+  "vegetarian": [
+   "Soy vegetariano/a: no como carne ni pescado",
+   "soy veh-heh-ta-RYA-no/na: no KO-mo KAR-neh nee pes-KA-do"
+  ],
+  "vegan": [
+   "Soy vegano/a: no como carne, pescado, huevos ni lácteos",
+   "soy veh-GA-no/na: no KO-mo KAR-neh, pes-KA-do, WEH-vos nee LAK-teh-os"
+  ],
+  "gluten": [
+   "No puedo comer gluten (trigo, cebada, centeno)",
+   "no PWEH-do ko-MER GLOO-ten (TREE-go, seh-BA-da, sen-TEH-no)"
+  ],
+  "nuts": [
+   "Tengo alergia a los frutos secos — es grave",
+   "TEN-go a-LER-hya a los FROO-tos SEH-kos — es GRA-veh"
+  ],
+  "shellfish": [
+   "Tengo alergia a los mariscos",
+   "TEN-go a-LER-hya a los ma-REES-kos"
+  ],
+  "nopork": [
+   "Sin cerdo, por favor",
+   "seen SER-do, por fa-VOR"
+  ],
+  "dairy": [
+   "Sin leche, mantequilla ni queso, por favor",
+   "seen LEH-cheh, man-teh-KEE-ya nee KEH-so, por fa-VOR"
+  ],
+  "allergy": [
+   "Tengo una alergia alimentaria grave — por favor, consúltelo con el cocinero",
+   "TEN-go OO-na a-LER-hya a-lee-men-TA-rya GRA-veh — por fa-VOR, kon-SOOL-teh-lo kon el ko-see-NEH-ro"
+  ],
+  "station": [
+   "¿Dónde está la estación de tren?",
+   "DON-deh es-TA la es-ta-SYON deh tren"
+  ],
+  "platform": [
+   "¿De qué andén sale el tren a …?",
+   "deh keh an-DEN SA-leh el tren a"
+  ],
+  "tickets": [
+   "Dos billetes para …, por favor",
+   "dos bee-YEH-tes PA-ra …, por fa-VOR"
+  ],
+  "bus": [
+   "¿Este autobús va a …?",
+   "ES-teh ow-to-BOOS va a"
+  ],
+  "stop": [
+   "¿Dónde me bajo para ir a …?",
+   "DON-deh meh BA-ho PA-ra eer a"
+  ],
+  "seat": [
+   "¿Está libre este asiento?",
+   "es-TA LEE-breh ES-teh a-SYEN-to"
+  ],
+  "wc": [
+   "¿Dónde están los baños?",
+   "DON-deh es-TAN los BA-nyos"
+  ],
+  "howmuch": [
+   "¿Cuánto cuesta?",
+   "KWAN-to KWES-ta"
+  ],
+  "looking": [
+   "Solo estoy mirando, gracias",
+   "SO-lo es-TOY mee-RAN-do, GRA-syas"
+  ],
+  "taxfree": [
+   "¿Me puede dar el formulario de devolución del IVA (tax free)?",
+   "meh PWEH-deh dar el for-moo-LA-ryo deh deh-vo-loo-SYON del EE-va"
+  ],
+  "bags": [
+   "¿Podemos dejar las maletas aquí?",
+   "po-DEH-mos deh-HAR las ma-LEH-tas a-KEE"
+  ],
+  "laundry": [
+   "Lavar, secar y doblar, por favor — ¿podemos recogerlo el [día]?",
+   "la-VAR, seh-KAR ee do-BLAR — po-DEH-mos reh-ko-HER-lo el"
+  ],
+  "doctor": [
+   "Necesito un médico",
+   "neh-seh-SEE-to oon MEH-dee-ko"
+  ],
+  "pharmacy": [
+   "¿Dónde está la farmacia?",
+   "DON-deh es-TA la far-MA-sya"
+  ],
+  "lost": [
+   "Me he perdido — ¿me lo puede enseñar en el mapa?",
+   "meh eh per-DEE-do — meh lo PWEH-deh en-seh-NYAR en el MA-pa"
+  ]
+ },
+ "calm": [
+  "Estoy teniendo un ataque de pánico. Necesito un momento.",
+  "¿Me puede ayudar, por favor?",
+  "¿Un poco de agua, por favor?",
+  "Por favor, llame al 112."
+ ],
+ "taxi": "¡Hola! A esta dirección, por favor:",
+ "tips": [
+  "Greet people when you walk into a shop, bar or even a lift: <b>“Hola, buenos días”</b> in the morning, <b>“Buenas tardes”</b> from lunch until dark, <b>“Buenas noches”</b> late in the evening. Use <b>usted</b> (the polite “you”) with older people and staff.",
+  "Meals run late in Spain: lunch about 2–4pm, dinner from 9pm, and many kitchens close between meals. At lunch look for the <b>menú del día</b> — a fixed-price set meal that is the best value going. In Latin America lunch is the main meal, around 1–3pm.",
+  "Tipping: in Spain service is included — round up or leave 5–10% for good service. In much of Latin America about 10% is customary and is often already added as <b>propina</b> or <b>servicio</b>, so check the bill first. Waiters won't bring the bill until you ask for <b>la cuenta</b>.",
+  "Tap water is safe in Spain — ask for <b>agua del grifo</b>. In much of Latin America drink bottled water (<b>agua embotellada</b>) and skip ice unless it's purified.",
+  "Vocabulary shifts between countries: ticket is <b>billete</b> in Spain but <b>boleto</b> in Latin America; tap is <b>grifo</b> vs <b>llave</b>; bus can be <b>autobús</b>, <b>camión</b> (Mexico) or <b>colectivo</b>. Everyone will understand you either way."
+ ],
+ "menu": [
+  [
+   "Tortilla española",
+   "Thick potato-and-egg omelet, sometimes with onion",
+   "ok"
+  ],
+  [
+   "Gazpacho",
+   "Chilled blended tomato, pepper and cucumber soup",
+   "ok"
+  ],
+  [
+   "Salmorejo",
+   "Thick cold tomato-and-bread soup — usually topped with chopped ham and egg; ask “sin jamón”",
+   "ask"
+  ],
+  [
+   "Paella de marisco",
+   "Saffron rice with prawns, mussels and squid",
+   "ok"
+  ],
+  [
+   "Pimientos de Padrón",
+   "Blistered little green peppers with sea salt",
+   "ok"
+  ],
+  [
+   "Croquetas",
+   "Fried béchamel croquettes — often ham (jamón) or chicken; ask for cod (bacalao) or mushroom (setas)",
+   "ask"
+  ],
+  [
+   "Pulpo a la gallega",
+   "Boiled octopus with paprika, olive oil and potatoes",
+   "ok"
+  ],
+  [
+   "Lentejas / garbanzos",
+   "Lentil or chickpea stew — looks vegetarian but is usually cooked with chorizo or pork",
+   "ask"
+  ],
+  [
+   "Jamón ibérico",
+   "Cured Iberian ham, thinly sliced",
+   "meat"
+  ],
+  [
+   "Empanadas",
+   "Filled pastries — usually beef, chicken or tuna; ask what's inside",
+   "ask"
+  ],
+  [
+   "Menú del día",
+   "Fixed-price lunch: starter, main, dessert or coffee, often a drink",
+   "info"
+  ],
+  [
+   "Tapa / media ración / ración",
+   "Serving sizes: small bite / half plate / full sharing plate",
+   "info"
+  ]
+ ]
+}

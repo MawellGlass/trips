@@ -1,0 +1,762 @@
+{
+  "meta": {
+    "title": "Japan 2027",
+    "subtitle": "Tokyo · Hakone · Kyoto · Osaka",
+    "startDate": "2027-04-01",
+    "endDate": "2027-04-12",
+    "nights": 10,
+    "flyIn": "Tokyo",
+    "flyOut": "Osaka → PHL",
+    "travelers": "Alex & Sam",
+    "diningProfile": "Sam: pescatarian",
+    "lastUpdated": "2026-11-30"
+  },
+  "segments": [
+    {
+      "city": "Tokyo",
+      "country": "Japan",
+      "flag": "🇯🇵",
+      "checkin": "2027-04-02",
+      "checkout": "2027-04-06",
+      "nights": 4,
+      "role": "Arrival",
+      "blurb": ""
+    },
+    {
+      "city": "Hakone",
+      "country": "Japan",
+      "flag": "🇯🇵",
+      "checkin": "2027-04-06",
+      "checkout": "2027-04-07",
+      "nights": 1,
+      "role": "Stop 2",
+      "blurb": ""
+    },
+    {
+      "city": "Kyoto",
+      "country": "Japan",
+      "flag": "🇯🇵",
+      "checkin": "2027-04-07",
+      "checkout": "2027-04-10",
+      "nights": 3,
+      "role": "Stop 3",
+      "blurb": ""
+    },
+    {
+      "city": "Osaka",
+      "country": "Japan",
+      "flag": "🇯🇵",
+      "checkin": "2027-04-10",
+      "checkout": "2027-04-12",
+      "nights": 2,
+      "role": "Final stop",
+      "blurb": ""
+    }
+  ],
+  "flights": [
+    {
+      "leg": "PHL → Tokyo",
+      "dir": "Outbound",
+      "dates": "Apr 1",
+      "carrier": "",
+      "detail": "",
+      "status": "to_book",
+      "conf": ""
+    },
+    {
+      "leg": "Osaka → PHL",
+      "dir": "Return",
+      "dates": "Apr 12",
+      "carrier": "",
+      "detail": "",
+      "status": "to_book",
+      "conf": ""
+    }
+  ],
+  "hotels": [
+    {
+      "city": "Tokyo",
+      "dates": "4/2–4/6",
+      "nights": 4,
+      "status": "to_book",
+      "name": "",
+      "conf": "",
+      "address": "",
+      "price": "",
+      "notes": "",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "city": "Hakone",
+      "dates": "4/6–4/7",
+      "nights": 1,
+      "status": "to_book",
+      "name": "",
+      "conf": "",
+      "address": "",
+      "price": "",
+      "notes": "",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "city": "Kyoto",
+      "dates": "4/7–4/10",
+      "nights": 3,
+      "status": "to_book",
+      "name": "",
+      "conf": "",
+      "address": "",
+      "price": "",
+      "notes": "",
+      "lat": null,
+      "lng": null
+    },
+    {
+      "city": "Osaka",
+      "dates": "4/10–4/12",
+      "nights": 2,
+      "status": "to_book",
+      "name": "",
+      "conf": "",
+      "address": "",
+      "price": "",
+      "notes": "",
+      "lat": null,
+      "lng": null
+    }
+  ],
+  "trains": [
+    {
+      "n": 1,
+      "date": "4/6",
+      "route": "Tokyo → Hakone",
+      "service": "Train (TBD)",
+      "time": "Time TBD",
+      "book": "Not booked yet",
+      "status": "to_book"
+    },
+    {
+      "n": 2,
+      "date": "4/7",
+      "route": "Hakone → Kyoto",
+      "service": "Train (TBD)",
+      "time": "Time TBD",
+      "book": "Not booked yet",
+      "status": "to_book"
+    },
+    {
+      "n": 3,
+      "date": "4/10",
+      "route": "Kyoto → Osaka",
+      "service": "Train (TBD)",
+      "time": "Time TBD",
+      "book": "Not booked yet",
+      "status": "to_book"
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-04-01",
+      "dow": "Thu",
+      "city": "PHL → Tokyo",
+      "travel": true,
+      "cities": [
+        "Tokyo"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "✈ Fly PHL → Tokyo (overnight)",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-02",
+      "dow": "Fri",
+      "city": "Tokyo",
+      "travel": false,
+      "cities": [
+        "Tokyo"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check in: Tokyo",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-03",
+      "dow": "Sat",
+      "city": "Tokyo",
+      "travel": false,
+      "cities": [
+        "Tokyo"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-04-04",
+      "dow": "Sun",
+      "city": "Tokyo",
+      "travel": false,
+      "cities": [
+        "Tokyo"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-04-05",
+      "dow": "Mon",
+      "city": "Tokyo",
+      "travel": false,
+      "cities": [
+        "Tokyo"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-04-06",
+      "dow": "Tue",
+      "city": "Tokyo → Hakone",
+      "travel": true,
+      "cities": [
+        "Tokyo",
+        "Hakone"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check out in Tokyo",
+          "status": "open"
+        },
+        {
+          "time": "",
+          "text": "🚆 Tokyo → Hakone",
+          "status": "to_book"
+        },
+        {
+          "time": "",
+          "text": "🏨 Check in: Hakone",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-07",
+      "dow": "Wed",
+      "city": "Hakone → Kyoto",
+      "travel": true,
+      "cities": [
+        "Hakone",
+        "Kyoto"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check out in Hakone",
+          "status": "open"
+        },
+        {
+          "time": "",
+          "text": "🚆 Hakone → Kyoto",
+          "status": "to_book"
+        },
+        {
+          "time": "",
+          "text": "🏨 Check in: Kyoto",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-08",
+      "dow": "Thu",
+      "city": "Kyoto",
+      "travel": false,
+      "cities": [
+        "Kyoto"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-04-09",
+      "dow": "Fri",
+      "city": "Kyoto",
+      "travel": false,
+      "cities": [
+        "Kyoto"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-04-10",
+      "dow": "Sat",
+      "city": "Kyoto → Osaka",
+      "travel": true,
+      "cities": [
+        "Kyoto",
+        "Osaka"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check out in Kyoto",
+          "status": "open"
+        },
+        {
+          "time": "",
+          "text": "🚆 Kyoto → Osaka",
+          "status": "to_book"
+        },
+        {
+          "time": "",
+          "text": "🏨 Check in: Osaka",
+          "status": "to_book"
+        }
+      ]
+    },
+    {
+      "date": "2027-04-11",
+      "dow": "Sun",
+      "city": "Osaka",
+      "travel": false,
+      "cities": [
+        "Osaka"
+      ],
+      "items": []
+    },
+    {
+      "date": "2027-04-12",
+      "dow": "Mon",
+      "city": "Osaka → PHL",
+      "travel": true,
+      "cities": [
+        "Osaka"
+      ],
+      "items": [
+        {
+          "time": "",
+          "text": "🏨 Check out",
+          "status": "open"
+        },
+        {
+          "time": "",
+          "text": "✈ Fly home Osaka → PHL",
+          "status": "to_book"
+        }
+      ]
+    }
+  ],
+  "dining": [],
+  "shopping": [],
+  "tickets": [],
+  "budget": {
+    "baseCurrency": "USD",
+    "rates": {
+      "USD": 1,
+      "JPY": 0.006268
+    },
+    "ratesDate": "2026-11-30",
+    "note": "Estimates in each line's own currency. Rates fill in live when online; the rates saved here are only a fallback.",
+    "lines": [
+      {
+        "cat": "Flights",
+        "label": "PHL → Tokyo (outbound)",
+        "date": "Apr 1",
+        "cur": "USD",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Flights",
+        "label": "Osaka → PHL (home)",
+        "date": "Apr 12",
+        "cur": "USD",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Hotels",
+        "label": "Tokyo — 4 nights",
+        "date": "Apr 2",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Hotels",
+        "label": "Hakone — 1 night",
+        "date": "Apr 6",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Hotels",
+        "label": "Kyoto — 3 nights",
+        "date": "Apr 7",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Hotels",
+        "label": "Osaka — 2 nights",
+        "date": "Apr 10",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Transport",
+        "label": "Tokyo → Hakone",
+        "date": "4/6",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Transport",
+        "label": "Hakone → Kyoto",
+        "date": "4/7",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Transport",
+        "label": "Kyoto → Osaka",
+        "date": "4/10",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "todo",
+        "note": ""
+      },
+      {
+        "cat": "Food & fun",
+        "label": "Tokyo — meals & sights",
+        "date": "Apr 2",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "planned",
+        "note": "Daily spending estimate",
+        "bucket": true
+      },
+      {
+        "cat": "Food & fun",
+        "label": "Hakone — meals & sights",
+        "date": "Apr 6",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "planned",
+        "note": "Daily spending estimate",
+        "bucket": true
+      },
+      {
+        "cat": "Food & fun",
+        "label": "Kyoto — meals & sights",
+        "date": "Apr 7",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "planned",
+        "note": "Daily spending estimate",
+        "bucket": true
+      },
+      {
+        "cat": "Food & fun",
+        "label": "Osaka — meals & sights",
+        "date": "Apr 10",
+        "cur": "JPY",
+        "est": 0,
+        "actual": null,
+        "paid": null,
+        "status": "planned",
+        "note": "Daily spending estimate",
+        "bucket": true
+      }
+    ],
+    "spend": []
+  },
+  "decisions": [],
+  "choices": {},
+  "suggestions": [],
+  "packing": {
+    "note": "Starter list — edit it in Trip Studio. Ticks and quantities sync between phones once sync is on.",
+    "bags": [],
+    "sections": [
+      {
+        "id": "docs",
+        "icon": "🛂",
+        "title": "Documents & money",
+        "hint": "Keep these on you, never in checked bags",
+        "items": [
+          {
+            "id": "docs-1",
+            "who": "both",
+            "t": "Passport (valid 6+ months past the return date)"
+          },
+          {
+            "id": "docs-2",
+            "who": "both",
+            "t": "Driver's license"
+          },
+          {
+            "id": "docs-3",
+            "who": "both",
+            "t": "Credit cards (2, kept apart)"
+          },
+          {
+            "id": "docs-4",
+            "who": "both",
+            "t": "Some local cash for day 1"
+          },
+          {
+            "id": "docs-5",
+            "who": "shared",
+            "t": "Travel insurance details"
+          },
+          {
+            "id": "docs-6",
+            "who": "shared",
+            "t": "Printed copies of bookings"
+          }
+        ]
+      },
+      {
+        "id": "clothes",
+        "icon": "👕",
+        "title": "Clothes",
+        "hint": "Check the Today tab weather a week out",
+        "items": [
+          {
+            "id": "clothes-1",
+            "who": "both",
+            "t": "Tops",
+            "qty": 5
+          },
+          {
+            "id": "clothes-2",
+            "who": "both",
+            "t": "Bottoms",
+            "qty": 3
+          },
+          {
+            "id": "clothes-3",
+            "who": "both",
+            "t": "Underwear",
+            "qty": 7
+          },
+          {
+            "id": "clothes-4",
+            "who": "both",
+            "t": "Socks",
+            "qty": 7
+          },
+          {
+            "id": "clothes-5",
+            "who": "both",
+            "t": "Sleepwear"
+          },
+          {
+            "id": "clothes-6",
+            "who": "both",
+            "t": "Comfortable walking shoes"
+          },
+          {
+            "id": "clothes-7",
+            "who": "both",
+            "t": "Nicer outfit for a special dinner"
+          },
+          {
+            "id": "clothes-8",
+            "who": "both",
+            "t": "Light rain jacket"
+          },
+          {
+            "id": "clothes-9",
+            "who": "both",
+            "t": "Warm layer"
+          }
+        ]
+      },
+      {
+        "id": "toiletries",
+        "icon": "🧴",
+        "title": "Toiletries & health",
+        "hint": "Liquids ≤100 ml in carry-on",
+        "items": [
+          {
+            "id": "toiletries-1",
+            "who": "both",
+            "t": "Toothbrush & toothpaste"
+          },
+          {
+            "id": "toiletries-2",
+            "who": "both",
+            "t": "Deodorant"
+          },
+          {
+            "id": "toiletries-3",
+            "who": "both",
+            "t": "Prescription meds (in original packaging)"
+          },
+          {
+            "id": "toiletries-4",
+            "who": "both",
+            "t": "Sunscreen"
+          },
+          {
+            "id": "toiletries-5",
+            "who": "both",
+            "t": "Glasses / contacts"
+          },
+          {
+            "id": "toiletries-6",
+            "who": "shared",
+            "t": "Basic first-aid kit"
+          },
+          {
+            "id": "toiletries-7",
+            "who": "shared",
+            "t": "Pain relief & stomach meds"
+          }
+        ]
+      },
+      {
+        "id": "tech",
+        "icon": "🔌",
+        "title": "Tech",
+        "hint": "Download offline maps before you go",
+        "items": [
+          {
+            "id": "tech-1",
+            "who": "both",
+            "t": "Phone + charger"
+          },
+          {
+            "id": "tech-2",
+            "who": "both",
+            "t": "Power bank"
+          },
+          {
+            "id": "tech-3",
+            "who": "both",
+            "t": "Headphones"
+          },
+          {
+            "id": "tech-4",
+            "who": "both",
+            "t": "eSIM / roaming plan set up"
+          },
+          {
+            "id": "tech-5",
+            "who": "shared",
+            "t": "Plug adapters",
+            "qty": 2
+          }
+        ]
+      },
+      {
+        "id": "misc",
+        "icon": "🎒",
+        "title": "Day bag & misc",
+        "hint": "",
+        "items": [
+          {
+            "id": "misc-1",
+            "who": "both",
+            "t": "Reusable water bottle"
+          },
+          {
+            "id": "misc-2",
+            "who": "both",
+            "t": "Sunglasses"
+          },
+          {
+            "id": "misc-3",
+            "who": "both",
+            "t": "Snacks for travel days"
+          },
+          {
+            "id": "misc-4",
+            "who": "shared",
+            "t": "Small umbrella"
+          },
+          {
+            "id": "misc-5",
+            "who": "shared",
+            "t": "Laundry bag"
+          }
+        ]
+      }
+    ]
+  },
+  "help": {
+    "checked": "",
+    "state": "If you can't reach the embassy/consulate in an emergency, call State Department Overseas Citizens Services: +1-202-501-4444 (from abroad) · 1-888-407-4747 (from the US/Canada). Source: travel.state.gov",
+    "emergency": [
+      {
+        "country": "🇯🇵 Japan (Tokyo, Hakone, Kyoto, Osaka)",
+        "general": "110",
+        "police": "",
+        "ambulance": "119",
+        "fire": "119",
+        "note": "Verify before you travel."
+      }
+    ],
+    "basics": [
+      {
+        "country": "🇯🇵 Japan",
+        "currency": "JPY",
+        "plugs": "A, B",
+        "volts": 100,
+        "drive": "Left",
+        "tipping": "Tipping isn't customary and can cause confusion; don't tip at restaurants or in taxis.",
+        "water": "safe"
+      }
+    ],
+    "consulates": [],
+    "passport": [
+      "Report it to local police and get a written report (needed for a replacement and insurance).",
+      "Contact your nearest embassy/consulate (add them in Trip Studio → Help) — most issue an emergency passport within 1–2 days.",
+      "Bring: police report, a passport photo, proof of travel (flight booking) and a copy of the lost passport if you have one."
+    ]
+  }
+}

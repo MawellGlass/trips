@@ -1,0 +1,275 @@
+{
+ "code": "pt",
+ "lang": {
+  "name": "Português",
+  "flag": "🇵🇹",
+  "tts": "pt-PT",
+  "english": "Portuguese"
+ },
+ "phrases": {
+  "hello": [
+   "Olá / Bom dia",
+   "oh-LAH / bohn DEE-ah"
+  ],
+  "evening": [
+   "Boa noite",
+   "BOH-ah NOYT"
+  ],
+  "please": [
+   "Por favor",
+   "poor fah-VOR"
+  ],
+  "thanks": [
+   "Muito obrigado / Muito obrigada",
+   "MWEEN-too oh-bree-GAH-doo / oh-bree-GAH-dah"
+  ],
+  "sorry": [
+   "Desculpe / Com licença",
+   "desh-KOOL-puh / kohn lee-SEN-sah"
+  ],
+  "english": [
+   "Fala inglês?",
+   "FAH-lah een-GLESH"
+  ],
+  "little": [
+   "Só falo um pouco de português",
+   "SAW FAH-loo oon POH-koo duh poor-too-GESH"
+  ],
+  "slowly": [
+   "Pode falar mais devagar, por favor?",
+   "POD fah-LAR mysh duh-vah-GAR, poor fah-VOR"
+  ],
+  "yesno": [
+   "Sim / Não",
+   "seeng / nowng"
+  ],
+  "bye": [
+   "Adeus / Até logo",
+   "ah-DAY-oosh / ah-TEH LAW-goo"
+  ],
+  "table": [
+   "Uma mesa para dois, por favor",
+   "OO-mah MAY-zah PAH-rah DOYSH, poor fah-VOR"
+  ],
+  "menu": [
+   "A ementa, por favor",
+   "ah ee-MEN-tah, poor fah-VOR"
+  ],
+  "recommend": [
+   "O que nos recomenda?",
+   "oo kuh noosh ruh-koo-MEN-dah"
+  ],
+  "local": [
+   "Gostaríamos de provar um prato típico da região",
+   "goosh-tah-REE-ah-moosh duh proo-VAR oon PRAH-too TEE-pee-koo dah ruh-zhee-OWNG"
+  ],
+  "water": [
+   "Água da torneira, por favor",
+   "AH-gwah dah toor-NAY-rah, poor fah-VOR"
+  ],
+  "bill": [
+   "A conta, por favor",
+   "ah KOHN-tah, poor fah-VOR"
+  ],
+  "card": [
+   "Posso pagar com cartão?",
+   "POH-soo pah-GAR kohn kar-TOWNG"
+  ],
+  "delicious": [
+   "Estava delicioso!",
+   "ish-TAH-vah duh-lee-SYOH-zoo"
+  ],
+  "cheers": [
+   "Saúde!",
+   "sah-OOD"
+  ],
+  "nomeat": [
+   "Ela não come carne, mas come peixe",
+   "EH-lah nowng KOM KAR-nuh, mahsh KOM PAY-shuh"
+  ],
+  "broth": [
+   "Tem carne? Mesmo no caldo?",
+   "tayng KAR-nuh? MAYZH-moo noo KAHL-doo"
+  ],
+  "noham": [
+   "Sem fiambre, presunto nem bacon, por favor",
+   "sayng fee-AHM-bruh, pruh-ZOON-too nayng BAY-kon, poor fah-VOR"
+  ],
+  "fishday": [
+   "Qual é o peixe do dia?",
+   "kwahl EH oo PAY-shuh doo DEE-ah"
+  ],
+  "vegstock": [
+   "Pode ser feito com caldo de legumes?",
+   "POD sehr FAY-too kohn KAHL-doo duh luh-GOOMSH"
+  ],
+  "vegetarian": [
+   "Sou vegetariano/a: não como carne nem peixe",
+   "soh vuh-zhuh-tah-ree-AH-noo/nah: nowng KOH-moo KAR-nuh nayng PAY-shuh"
+  ],
+  "vegan": [
+   "Sou vegano/a: não como carne, peixe, ovos nem laticínios",
+   "soh vuh-GAH-noo/nah: nowng KOH-moo KAR-nuh, PAY-shuh, OH-voosh nayng lah-tee-SEE-nyoosh"
+  ],
+  "gluten": [
+   "Não posso comer glúten (trigo, cevada, centeio)",
+   "nowng POH-soo koo-MEHR GLOO-ten (TREE-goo, suh-VAH-dah, sen-TAY-oo)"
+  ],
+  "nuts": [
+   "Tenho alergia a frutos secos — é grave",
+   "TAY-nyoo ah-ler-ZHEE-ah ah FROO-toosh SEH-koosh — EH GRAHV"
+  ],
+  "shellfish": [
+   "Tenho alergia a marisco",
+   "TAY-nyoo ah-ler-ZHEE-ah ah mah-REESH-koo"
+  ],
+  "nopork": [
+   "Sem carne de porco, por favor",
+   "sayng KAR-nuh duh POR-koo, poor fah-VOR"
+  ],
+  "dairy": [
+   "Sem leite, manteiga nem queijo, por favor",
+   "sayng LAYT, mahn-TAY-gah nayng KAY-zhoo, poor fah-VOR"
+  ],
+  "allergy": [
+   "Tenho uma alergia alimentar grave — por favor, confirme com o cozinheiro",
+   "TAY-nyoo OO-mah ah-ler-ZHEE-ah ah-lee-men-TAR GRAHV — poor fah-VOR, kohn-FEERM kohn oo koo-zee-NYAY-roo"
+  ],
+  "station": [
+   "Onde é a estação de comboios?",
+   "OHN-duh EH ah ish-tah-SOWNG duh kohm-BOY-oosh"
+  ],
+  "platform": [
+   "De que linha parte o comboio para …?",
+   "duh kuh LEE-nyah PART oo kohm-BOY-oo PAH-rah"
+  ],
+  "tickets": [
+   "Dois bilhetes para …, por favor",
+   "doysh bee-LYETSH PAH-rah …, poor fah-VOR"
+  ],
+  "bus": [
+   "Este autocarro vai para …?",
+   "ESHT ow-toh-KAH-roo vy PAH-rah"
+  ],
+  "stop": [
+   "Onde devo sair para …?",
+   "OHN-duh DEH-voo sah-EER PAH-rah"
+  ],
+  "seat": [
+   "Este lugar está livre?",
+   "ESHT loo-GAR ish-TAH LEE-vruh"
+  ],
+  "wc": [
+   "Onde é a casa de banho?",
+   "OHN-duh EH ah KAH-zah duh BAH-nyoo"
+  ],
+  "howmuch": [
+   "Quanto custa?",
+   "KWAHN-too KOOSH-tah"
+  ],
+  "looking": [
+   "Estou só a ver, obrigado/a",
+   "ish-TOH SAW ah VEHR, oh-bree-GAH-doo/dah"
+  ],
+  "taxfree": [
+   "Pode dar-me o formulário de reembolso do IVA (tax free)?",
+   "POD DAR-muh oo for-moo-LAH-ryoo duh ree-em-BOL-soo doo EE-vah"
+  ],
+  "bags": [
+   "Podemos deixar as malas aqui?",
+   "poo-DEH-moosh day-SHAR ash MAH-lash ah-KEE"
+  ],
+  "laundry": [
+   "Lavar, secar e dobrar, por favor — podemos vir buscar [dia]?",
+   "lah-VAR, suh-KAR ee doo-BRAR — poo-DEH-moosh VEER boosh-KAR"
+  ],
+  "doctor": [
+   "Preciso de um médico",
+   "pruh-SEE-zoo dun MEH-dee-koo"
+  ],
+  "pharmacy": [
+   "Onde é a farmácia?",
+   "OHN-duh EH ah far-MAH-syah"
+  ],
+  "lost": [
+   "Perdi-me — pode mostrar-me no mapa?",
+   "pur-DEE-muh — POD moosh-TRAR-muh noo MAH-pah"
+  ]
+ },
+ "calm": [
+  "Estou a ter um ataque de pânico. Preciso de um momento.",
+  "Pode ajudar-me, por favor?",
+  "Um pouco de água, por favor?",
+  "Por favor, ligue para o 112."
+ ],
+ "taxi": "Olá! Para esta morada, por favor:",
+ "tips": [
+  "Greet with <b>“Bom dia”</b> (until lunch), <b>“Boa tarde”</b> (afternoon) or <b>“Boa noite”</b> (after dark). Men say <b>“obrigado”</b>, women say <b>“obrigada”</b> — it agrees with the speaker, not the listener.",
+  "Portuguese is not Spanish — opening in Spanish can grate. Try a little Portuguese, or English. In Brazil the language differs a lot in sound and words: <b>você</b> for “you”, <b>ônibus</b> (bus, Portugal <b>autocarro</b>), <b>trem</b> (train, Portugal <b>comboio</b>), <b>banheiro</b> (toilet, Portugal <b>casa de banho</b>), <b>cardápio</b> (menu, Portugal <b>ementa</b>). Both are understood.",
+  "In Portugal, bread, olives, butter or cheese put on the table unasked (the <b>couvert</b>) are charged if you touch them — just say <b>“Não, obrigado”</b> to send them back. Tipping is modest: round up or leave 5–10%. In Brazil a 10% <b>serviço</b> is usually already on the bill.",
+  "Tap water is safe in Portugal — ask for <b>água da torneira</b> (restaurants often bring bottled water by default). In Brazil drink filtered or bottled water.",
+  "Lunch is roughly 12:30–3pm and dinner from about 8pm (later in Brazil). Look for the <b>prato do dia</b> at lunch for good value. A coffee is <b>um café</b> — a small, strong espresso."
+ ],
+ "menu": [
+  [
+   "Bacalhau à Brás",
+   "Shredded salt cod with matchstick potatoes, egg and olives",
+   "ok"
+  ],
+  [
+   "Sardinhas assadas",
+   "Charcoal-grilled sardines",
+   "ok"
+  ],
+  [
+   "Arroz de marisco",
+   "Soupy rice with shellfish and fish",
+   "ok"
+  ],
+  [
+   "Polvo à lagareiro",
+   "Roasted octopus with garlic, olive oil and smashed potatoes",
+   "ok"
+  ],
+  [
+   "Caldo verde",
+   "Kale-and-potato soup — usually served with a slice of chouriço; ask “sem chouriço”",
+   "ask"
+  ],
+  [
+   "Sopa de legumes",
+   "Vegetable soup — sometimes made with meat stock; ask",
+   "ask"
+  ],
+  [
+   "Francesinha",
+   "Layered steak, ham and sausage sandwich under melted cheese and beer sauce",
+   "meat"
+  ],
+  [
+   "Bifana",
+   "Marinated pork cutlet in a bread roll",
+   "meat"
+  ],
+  [
+   "Feijoada",
+   "Bean stew with pork and sausages (Brazil's national dish)",
+   "meat"
+  ],
+  [
+   "Pastel de nata",
+   "Flaky custard tart, dusted with cinnamon",
+   "ok"
+  ],
+  [
+   "Couvert",
+   "Bread, olives, butter etc. brought unasked — charged if you eat them",
+   "info"
+  ],
+  [
+   "Prato do dia",
+   "Dish of the day — good-value lunch",
+   "info"
+  ]
+ ]
+}

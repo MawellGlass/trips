@@ -1,0 +1,5 @@
+# local-only
+trips/*/dist/
+*.bak
+_qa-*.png
+node_modules/

@@ -1,0 +1,489 @@
+{
+ "langs": {
+  "ja": {
+   "name": "日本語",
+   "flag": "🇯🇵",
+   "tts": "ja-JP",
+   "english": "Japanese",
+   "where": "Tokyo · Hakone · Kyoto · Osaka"
+  }
+ },
+ "cats": [
+  [
+   "basics",
+   "Essentials"
+  ],
+  [
+   "dining",
+   "Restaurant"
+  ],
+  [
+   "diet",
+   "Sam's pescatarian card"
+  ],
+  [
+   "move",
+   "Trains, buses & directions"
+  ],
+  [
+   "shop",
+   "Shopping & hotel"
+  ],
+  [
+   "help",
+   "Help"
+  ]
+ ],
+ "phrases": [
+  {
+   "id": "hello",
+   "cat": "basics",
+   "en": "Hello / good day",
+   "ja": [
+    "こんにちは",
+    "kohn-nee-chee-WAH (konnichiwa)"
+   ]
+  },
+  {
+   "id": "evening",
+   "cat": "basics",
+   "en": "Good evening",
+   "ja": [
+    "こんばんは",
+    "kohm-bahn-WAH (konbanwa)"
+   ]
+  },
+  {
+   "id": "please",
+   "cat": "basics",
+   "en": "Please",
+   "ja": [
+    "お願いします",
+    "oh-neh-gai shee-MAHS (onegaishimasu)"
+   ]
+  },
+  {
+   "id": "thanks",
+   "cat": "basics",
+   "en": "Thank you very much",
+   "ja": [
+    "どうもありがとうございます",
+    "DOH-moh ah-ree-GAH-toh goh-ZAI-mahs (dōmo arigatō gozaimasu)"
+   ]
+  },
+  {
+   "id": "sorry",
+   "cat": "basics",
+   "en": "Excuse me / sorry",
+   "ja": [
+    "すみません",
+    "soo-mee-mah-SEN (sumimasen)"
+   ]
+  },
+  {
+   "id": "english",
+   "cat": "basics",
+   "en": "Do you speak English?",
+   "ja": [
+    "英語を話せますか？",
+    "AY-goh oh hah-nah-seh-MAHS-kah (eigo o hanasemasu ka?)"
+   ]
+  },
+  {
+   "id": "little",
+   "cat": "basics",
+   "en": "I only speak a little [language]",
+   "ja": [
+    "日本語は少ししか話せません",
+    "nee-HOHN-goh wah soo-KOH-shee shee-kah hah-nah-seh-mah-SEN (nihongo wa sukoshi shika hanasemasen)"
+   ]
+  },
+  {
+   "id": "slowly",
+   "cat": "basics",
+   "en": "Could you speak more slowly, please?",
+   "ja": [
+    "もう少しゆっくり話していただけますか？",
+    "moh soo-KOH-shee YOOK-koo-ree hah-NAHSH-teh ee-tah-dah-keh-MAHS-kah (mō sukoshi yukkuri hanashite itadakemasu ka?)"
+   ]
+  },
+  {
+   "id": "yesno",
+   "cat": "basics",
+   "en": "Yes / No",
+   "ja": [
+    "はい / いいえ",
+    "HAI / EE-eh (hai / iie)"
+   ]
+  },
+  {
+   "id": "bye",
+   "cat": "basics",
+   "en": "Goodbye",
+   "ja": [
+    "さようなら",
+    "sah-YOH-nah-rah (sayōnara)"
+   ]
+  },
+  {
+   "id": "table",
+   "cat": "dining",
+   "en": "A table for two, please",
+   "ja": [
+    "二人でお願いします",
+    "foo-TAH-ree deh oh-neh-gai shee-MAHS (futari de onegaishimasu)"
+   ]
+  },
+  {
+   "id": "menu",
+   "cat": "dining",
+   "en": "The menu, please",
+   "ja": [
+    "メニューをお願いします",
+    "MEH-nyoo oh oh-neh-gai shee-MAHS (menyū o onegaishimasu)"
+   ]
+  },
+  {
+   "id": "recommend",
+   "cat": "dining",
+   "en": "What do you recommend?",
+   "ja": [
+    "おすすめは何ですか？",
+    "oh-soo-soo-meh wah NAHN des-kah (osusume wa nan desu ka?)"
+   ]
+  },
+  {
+   "id": "local",
+   "cat": "dining",
+   "en": "We'd like to try a local specialty",
+   "ja": [
+    "地元の名物を食べてみたいです",
+    "jee-MOH-toh noh meh-BOO-tsoo oh tah-beh-teh MEE-tai des (jimoto no meibutsu o tabete mitai desu)"
+   ]
+  },
+  {
+   "id": "water",
+   "cat": "dining",
+   "en": "Tap water, please",
+   "ja": [
+    "お水をください",
+    "oh-MEE-zoo oh koo-dah-SAI (omizu o kudasai)"
+   ]
+  },
+  {
+   "id": "bill",
+   "cat": "dining",
+   "en": "The bill, please",
+   "ja": [
+    "お会計をお願いします",
+    "oh-KAI-keh oh oh-neh-gai shee-MAHS (okaikei o onegaishimasu)"
+   ]
+  },
+  {
+   "id": "card",
+   "cat": "dining",
+   "en": "Can I pay by card?",
+   "ja": [
+    "カードで払えますか？",
+    "KAH-doh deh hah-rah-eh-MAHS-kah (kādo de haraemasu ka?)"
+   ]
+  },
+  {
+   "id": "delicious",
+   "cat": "dining",
+   "en": "It was delicious!",
+   "ja": [
+    "とても美味しかったです！",
+    "toh-TEH-moh oh-ee-SHEE-kaht-tah des (totemo oishikatta desu!)"
+   ]
+  },
+  {
+   "id": "cheers",
+   "cat": "dining",
+   "en": "Cheers!",
+   "ja": [
+    "乾杯！",
+    "kahn-PIE (kanpai!)"
+   ]
+  },
+  {
+   "id": "nomeat",
+   "cat": "diet",
+   "en": "She doesn't eat meat, but she does eat fish",
+   "ja": [
+    "彼女は肉を食べませんが、魚は食べます",
+    "kah-NOH-joh wah NEE-koo oh tah-beh-mah-SEN gah, sah-KAH-nah wah tah-beh-MAHS (kanojo wa niku o tabemasen ga, sakana wa tabemasu)"
+   ]
+  },
+  {
+   "id": "broth",
+   "cat": "diet",
+   "en": "Is there any meat in it — even in the stock?",
+   "ja": [
+    "肉は入っていますか？スープにも肉（鶏ガラ・豚骨など）を使っていますか？",
+    "NEE-koo wah HAIT-teh ee-MAHS-kah? SOO-poo nee-moh NEE-koo (toh-REE-gah-rah, tohn-KOH-tsoo nah-doh) oh tsoo-KAHT-teh ee-MAHS-kah? (niku wa haitte imasu ka? sūpu ni mo niku (torigara, tonkotsu nado) o tsukatte imasu ka?)"
+   ]
+  },
+  {
+   "id": "noham",
+   "cat": "diet",
+   "en": "Without ham or bacon, please",
+   "ja": [
+    "ハムやベーコンは抜きでお願いします",
+    "HAH-moo yah BAY-kohn wah NOO-kee deh oh-neh-gai shee-MAHS (hamu ya bēkon wa nuki de onegaishimasu)"
+   ]
+  },
+  {
+   "id": "fishday",
+   "cat": "diet",
+   "en": "What's the fish of the day?",
+   "ja": [
+    "今日のおすすめの魚は何ですか？",
+    "KYOH noh oh-soo-soo-meh noh sah-KAH-nah wah NAHN des-kah (kyō no osusume no sakana wa nan desu ka?)"
+   ]
+  },
+  {
+   "id": "vegstock",
+   "cat": "diet",
+   "en": "Can it be made with vegetable stock?",
+   "ja": [
+    "野菜のだしで作れますか？",
+    "YAH-sai noh DAH-shee deh tsoo-koo-reh-MAHS-kah (yasai no dashi de tsukuremasu ka?)"
+   ]
+  },
+  {
+   "id": "station",
+   "cat": "move",
+   "en": "Where is the train station?",
+   "ja": [
+    "駅はどこですか？",
+    "EH-kee wah DOH-koh des-kah (eki wa doko desu ka?)"
+   ]
+  },
+  {
+   "id": "platform",
+   "cat": "move",
+   "en": "Which platform for the train to …?",
+   "ja": [
+    "…行きの電車は何番線ですか？",
+    "… YOO-kee noh DEN-shah wah NAHM-bahn-sen des-kah (… yuki no densha wa nanbansen desu ka?)"
+   ]
+  },
+  {
+   "id": "tickets",
+   "cat": "move",
+   "en": "Two tickets to …, please",
+   "ja": [
+    "…までの切符を2枚お願いします",
+    "… MAH-deh noh keep-POO oh NEE-mai oh-neh-gai shee-MAHS (… made no kippu o nimai onegaishimasu)"
+   ]
+  },
+  {
+   "id": "bus",
+   "cat": "move",
+   "en": "Does this bus go to …?",
+   "ja": [
+    "このバスは…に行きますか？",
+    "koh-NOH BAH-soo wah … nee ee-kee-MAHS-kah (kono basu wa … ni ikimasu ka?)"
+   ]
+  },
+  {
+   "id": "stop",
+   "cat": "move",
+   "en": "Where do I get off for …?",
+   "ja": [
+    "…に行くには、どこで降りればいいですか？",
+    "… nee ee-KOO nee wah, DOH-koh deh OH-ree-reh-bah EE des-kah (… ni iku ni wa, doko de orireba ii desu ka?)"
+   ]
+  },
+  {
+   "id": "seat",
+   "cat": "move",
+   "en": "Is this seat free?",
+   "ja": [
+    "この席は空いていますか？",
+    "koh-NOH SEH-kee wah AI-teh ee-MAHS-kah (kono seki wa aite imasu ka?)"
+   ]
+  },
+  {
+   "id": "wc",
+   "cat": "move",
+   "en": "Where are the toilets?",
+   "ja": [
+    "トイレはどこですか？",
+    "TOY-reh wah DOH-koh des-kah (toire wa doko desu ka?)"
+   ]
+  },
+  {
+   "id": "howmuch",
+   "cat": "shop",
+   "en": "How much is it?",
+   "ja": [
+    "いくらですか？",
+    "ee-KOO-rah des-kah (ikura desu ka?)"
+   ]
+  },
+  {
+   "id": "looking",
+   "cat": "shop",
+   "en": "Just looking, thanks",
+   "ja": [
+    "見ているだけです。ありがとうございます",
+    "MEE-teh ee-roo DAH-keh des. ah-ree-GAH-toh goh-ZAI-mahs (mite iru dake desu. arigatō gozaimasu)"
+   ]
+  },
+  {
+   "id": "taxfree",
+   "cat": "shop",
+   "en": "Can I get a tax-free (VAT refund) form?",
+   "ja": [
+    "免税の手続きはできますか？",
+    "men-ZAY noh teh-TSOO-zoo-kee wah deh-kee-MAHS-kah (menzei no tetsuzuki wa dekimasu ka?)"
+   ]
+  },
+  {
+   "id": "bags",
+   "cat": "shop",
+   "en": "Can we leave our bags here?",
+   "ja": [
+    "ここに荷物を預けてもいいですか？",
+    "koh-KOH nee nee-MOH-tsoo oh ah-ZOO-keh-teh moh EE des-kah (koko ni nimotsu o azukete mo ii desu ka?)"
+   ]
+  },
+  {
+   "id": "laundry",
+   "cat": "shop",
+   "en": "Wash, dry and fold, please — can we pick it up on [day]?",
+   "ja": [
+    "洗濯、乾燥、たたみまでお願いします。[day]に受け取れますか？",
+    "sen-TAH-koo, KAHN-soh, tah-TAH-mee MAH-deh oh-neh-gai shee-MAHS. [day] nee oo-keh-toh-reh-MAHS-kah (sentaku, kansō, tatami made onegaishimasu. [day] ni uketoremasu ka?)"
+   ]
+  },
+  {
+   "id": "doctor",
+   "cat": "help",
+   "en": "I need a doctor",
+   "ja": [
+    "医者が必要です",
+    "EE-shah gah hee-TSOO-yoh des (isha ga hitsuyō desu)"
+   ]
+  },
+  {
+   "id": "pharmacy",
+   "cat": "help",
+   "en": "Where is the pharmacy?",
+   "ja": [
+    "薬局はどこですか？",
+    "YAHK-kyoh-koo wah DOH-koh des-kah (yakkyoku wa doko desu ka?)"
+   ]
+  },
+  {
+   "id": "lost",
+   "cat": "help",
+   "en": "I'm lost — can you show me on the map?",
+   "ja": [
+    "道に迷いました。地図で教えていただけますか？",
+    "MEE-chee nee mah-YOY-mahsh-tah. CHEE-zoo deh oh-SHEE-eh-teh ee-tah-dah-keh-MAHS-kah (michi ni mayoimashita. chizu de oshiete itadakemasu ka?)"
+   ]
+  }
+ ],
+ "tips": {
+  "ja": [
+   "A small bow or nod plus <b>“sumimasen”</b> (excuse me) or <b>“arigatō gozaimasu”</b> (thank you) covers most situations — no handshakes or hugs needed. Saying <b>“gochisōsama deshita”</b> (thanks for the meal) as you leave a restaurant is a lovely touch.",
+   "No tipping, anywhere — staff may chase you down to return the money. Pay at the register and place cash or card in the small tray rather than handing it over.",
+   "Cards and tap-to-pay IC transit cards are widely accepted, but small restaurants, shrines, temples and rural shops are often cash-only — always carry some yen. Convenience-store ATMs (7-Eleven, Lawson) take foreign cards.",
+   "Take your shoes off at a raised entryway (<b>genkan</b>), on tatami mats, and in temples, ryokan and some restaurants — wear presentable socks. Use the separate <b>toire surippa</b> (toilet slippers) in bathrooms, then leave them there.",
+   "Never stand chopsticks upright in rice or pass food chopstick-to-chopstick (both are funeral rituals). Diet note: <b>dashi</b> stock is usually bonito fish (fine for pescatarians, not vegetarians), but <b>tonkotsu</b> is pork and <b>torigara</b> is chicken broth."
+  ]
+ },
+ "menu": {
+  "ja": [
+   [
+    "寿司 (sushi)",
+    "Vinegared rice topped with raw or cooked fish and seafood",
+    "ok"
+   ],
+   [
+    "天ぷら (tenpura)",
+    "Light, crispy battered seafood and vegetables",
+    "ok"
+   ],
+   [
+    "味噌汁 (misoshiru)",
+    "Miso soup — usually made with fish dashi, fine for pescatarians",
+    "ok"
+   ],
+   [
+    "うどん / そば (udon / soba)",
+    "Thick wheat / thin buckwheat noodles in dashi broth — avoid “niku” (meat) versions; soba usually contains wheat too",
+    "ok"
+   ],
+   [
+    "豚骨ラーメン (tonkotsu rāmen)",
+    "Ramen in rich, creamy pork-bone broth",
+    "meat"
+   ],
+   [
+    "ラーメン (rāmen)",
+    "Even shōyu / miso / shio ramen usually use pork or chicken stock and come with chāshū pork — ask",
+    "ask"
+   ],
+   [
+    "お好み焼き (okonomiyaki)",
+    "Savory cabbage pancake — often made with pork belly; ask for a seafood (shīfūdo) version",
+    "ask"
+   ],
+   [
+    "カレーライス (karē raisu)",
+    "Japanese curry — the roux usually contains meat or beef fat, even “vegetable” curry",
+    "ask"
+   ],
+   [
+    "焼き鳥 (yakitori)",
+    "Grilled chicken skewers",
+    "meat"
+   ],
+   [
+    "餃子 (gyōza)",
+    "Pan-fried dumplings, usually pork and cabbage",
+    "meat"
+   ],
+   [
+    "だし (dashi)",
+    "Soup stock — usually bonito flakes + kelp (konbu); fish-based, not vegetarian",
+    "info"
+   ],
+   [
+    "肉 (niku) / 豚 (buta) / 鶏 (tori) / 牛 (gyū)",
+    "Menu words: meat / pork / chicken / beef",
+    "info"
+   ]
+  ]
+ },
+ "tools": [
+  "<b>Download offline language packs</b> for Japanese in Microsoft Translator, Google Translate or Apple Translate — they work with no signal (tunnels, trains, roaming gaps).",
+  "<b>Camera translation for menus</b>: point the Translate app's camera at a menu or sign for an instant overlay.",
+  "<b>Conversation mode</b> (Apple Translate / Microsoft Translator / Google Translate) for longer exchanges — pharmacy, hotel issue, lost item.",
+  "<b>Add Japanese keyboards</b> on your phone so autocorrect doesn't fight you when typing accents and searching places.",
+  "This tab works offline once loaded, and 🔊 uses your phone's built-in voices — no data needed."
+ ],
+ "cities": {
+  "ja": [
+   "Tokyo",
+   "Hakone",
+   "Kyoto",
+   "Osaka"
+  ]
+ },
+ "calm": {
+  "ja": [
+   "パニック発作が起きています。少し時間をください。",
+   "助けていただけますか？",
+   "お水をいただけますか？",
+   "112番に電話してください。"
+  ]
+ },
+ "taxi": {
+  "ja": "こんにちは。この住所までお願いします："
+ }
+}

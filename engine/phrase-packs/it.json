@@ -1,0 +1,270 @@
+{
+ "code": "it",
+ "lang": {
+  "name": "Italiano",
+  "flag": "🇮🇹",
+  "tts": "it-IT",
+  "english": "Italian"
+ },
+ "phrases": {
+  "hello": [
+   "Buongiorno",
+   "bwon-JOR-no"
+  ],
+  "evening": [
+   "Buonasera",
+   "bwo-na-SEH-ra"
+  ],
+  "please": [
+   "Per favore",
+   "pair fa-VOH-reh"
+  ],
+  "thanks": [
+   "Grazie mille",
+   "GRAHT-see-eh MEE-leh"
+  ],
+  "sorry": [
+   "Mi scusi",
+   "mee SKOO-zee"
+  ],
+  "english": [
+   "Parla inglese?",
+   "PAR-la een-GLEH-zeh"
+  ],
+  "little": [
+   "Parlo solo un po' d'italiano",
+   "PAR-lo SO-lo oon po dee-tahl-YAH-no"
+  ],
+  "slowly": [
+   "Può parlare più lentamente, per favore?",
+   "pwo par-LAH-reh pyoo len-ta-MEN-teh"
+  ],
+  "yesno": [
+   "Sì / No",
+   "see / no"
+  ],
+  "bye": [
+   "Arrivederci",
+   "ah-ree-veh-DAIR-chee"
+  ],
+  "table": [
+   "Un tavolo per due, per favore",
+   "oon TAH-vo-lo pair DOO-eh"
+  ],
+  "menu": [
+   "Il menù, per favore",
+   "eel meh-NOO"
+  ],
+  "recommend": [
+   "Cosa ci consiglia?",
+   "KO-za chee kon-SEEL-ya"
+  ],
+  "local": [
+   "Vorremmo assaggiare una specialità locale",
+   "vor-REM-mo as-sad-JAH-reh OO-na speh-cha-lee-TA lo-KAH-leh"
+  ],
+  "water": [
+   "Acqua del rubinetto, per favore",
+   "AHK-wa del roo-bee-NET-to"
+  ],
+  "bill": [
+   "Il conto, per favore",
+   "eel KON-to"
+  ],
+  "card": [
+   "Posso pagare con la carta?",
+   "POS-so pa-GAH-reh kon la KAR-ta"
+  ],
+  "delicious": [
+   "Era buonissimo!",
+   "EH-ra bwo-NEES-see-mo"
+  ],
+  "cheers": [
+   "Salute! / Cin cin!",
+   "sa-LOO-teh / cheen cheen"
+  ],
+  "nomeat": [
+   "Lei non mangia carne, ma mangia pesce",
+   "lay non MAHN-ja KAR-neh, ma MAHN-ja PEH-sheh"
+  ],
+  "broth": [
+   "C'è carne dentro, anche nel brodo?",
+   "cheh KAR-neh DEN-tro, AHN-keh nel BRO-do"
+  ],
+  "noham": [
+   "Senza prosciutto né pancetta, per favore",
+   "SEN-tsa pro-SHOOT-to neh pan-CHET-ta"
+  ],
+  "fishday": [
+   "Qual è il pesce del giorno?",
+   "kwa-LEH eel PEH-sheh del JOR-no"
+  ],
+  "vegstock": [
+   "Si può fare con brodo vegetale?",
+   "see pwo FAH-reh kon BRO-do veh-jeh-TAH-leh"
+  ],
+  "station": [
+   "Dov'è la stazione?",
+   "do-VEH la sta-TSYOH-neh"
+  ],
+  "platform": [
+   "Da quale binario parte il treno per …?",
+   "da KWA-leh bee-NAH-ryo PAR-teh eel TREH-no pair"
+  ],
+  "tickets": [
+   "Due biglietti per …, per favore",
+   "DOO-eh beel-YET-tee pair"
+  ],
+  "bus": [
+   "Questo autobus va a …?",
+   "KWES-to OW-to-boos va a"
+  ],
+  "stop": [
+   "Dove devo scendere per …?",
+   "DO-veh DEH-vo SHEN-deh-reh pair"
+  ],
+  "seat": [
+   "È libero questo posto?",
+   "eh LEE-beh-ro KWES-to POS-to"
+  ],
+  "wc": [
+   "Dov'è il bagno?",
+   "do-VEH eel BAHN-yo"
+  ],
+  "howmuch": [
+   "Quanto costa?",
+   "KWAN-to KOS-ta"
+  ],
+  "looking": [
+   "Sto solo guardando, grazie",
+   "sto SO-lo gwar-DAN-do"
+  ],
+  "taxfree": [
+   "Posso avere il modulo tax free?",
+   "POS-so a-VEH-reh eel MO-doo-lo tax free"
+  ],
+  "bags": [
+   "Possiamo lasciare i bagagli qui?",
+   "pos-SYAH-mo la-SHAH-reh ee ba-GAHL-yee kwee"
+  ],
+  "laundry": [
+   "Lavaggio, asciugatura e piegatura, per favore. Possiamo ritirare lunedì sera?",
+   "la-VAD-jo, a-shoo-ga-TOO-ra eh pyeh-ga-TOO-ra — pos-SYAH-mo ree-tee-RAH-reh loo-neh-DEE SEH-ra"
+  ],
+  "doctor": [
+   "Ho bisogno di un medico",
+   "oh bee-ZOHN-yo dee oon MEH-dee-ko"
+  ],
+  "pharmacy": [
+   "Dov'è la farmacia?",
+   "do-VEH la far-ma-CHEE-a"
+  ],
+  "lost": [
+   "Mi sono perso — me lo mostra sulla mappa?",
+   "mee SO-no PAIR-so — meh lo MOS-tra SOOL-la MAP-pa"
+  ],
+  "vegetarian": [
+   "Sono vegetariano/a — niente carne né pesce",
+   "SO-no veh-jeh-ta-RYAH-no — NYEN-teh KAR-neh neh PEH-sheh"
+  ],
+  "vegan": [
+   "Sono vegano/a — niente carne, pesce, uova o latticini",
+   "SO-no veh-GAH-no — NYEN-teh KAR-neh, PEH-sheh, WO-va o lat-tee-CHEE-nee"
+  ],
+  "gluten": [
+   "Non posso mangiare glutine (frumento, orzo, segale)",
+   "non POS-so man-JAH-reh GLOO-tee-neh (froo-MEN-to, OR-tso, SEH-ga-leh)"
+  ],
+  "nuts": [
+   "Sono allergico/a alla frutta a guscio — è grave",
+   "SO-no al-LAIR-jee-ko AL-la FROOT-ta a GOO-sho — eh GRAH-veh"
+  ],
+  "shellfish": [
+   "Sono allergico/a ai crostacei e ai frutti di mare",
+   "SO-no al-LAIR-jee-ko eye kro-STAH-cheh-ee eh eye FROOT-tee dee MAH-reh"
+  ],
+  "nopork": [
+   "Niente maiale, per favore",
+   "NYEN-teh ma-YAH-leh, pair fa-VOH-reh"
+  ],
+  "dairy": [
+   "Senza latte, burro né formaggio, per favore",
+   "SEN-tsa LAHT-teh, BOOR-ro neh for-MAHD-jo"
+  ],
+  "allergy": [
+   "Ho una grave allergia alimentare — può chiedere allo chef, per favore?",
+   "o OO-na GRAH-veh al-lair-JEE-a a-lee-men-TAH-reh — pwo KYEH-deh-reh AL-lo SHEF"
+  ]
+ },
+ "tips": [
+  "<b>“Buongiorno”</b> until early afternoon, then <b>“Buonasera”</b>. “Ciao” is for friends — use “Salve” as a safe neutral hello.",
+  "<b>Coperto</b> (cover charge, ~€2–4 pp) on the bill is normal and not a tip. Tipping isn't expected — round up or leave a couple of euros.",
+  "Coffee standing at the bar is cheaper than sitting. Cappuccino is a morning drink; after meals order <b>“un caffè”</b> (an espresso).",
+  "Regional train tickets bought on paper must be <b>validated</b> (convalida) in the machine before boarding — your Ventimiglia, Monza and Como legs.",
+  "Italians appreciate any attempt — even “Grazie” and “Per favore” land warmly. If they switch to English, keep the greetings in Italian."
+ ],
+ "menu": [
+  [
+   "Risotto alla milanese",
+   "Saffron risotto — traditionally beef stock + bone marrow; ask “con brodo vegetale?”",
+   "ask"
+  ],
+  [
+   "Cotoletta alla milanese",
+   "Breaded, pan-fried veal cutlet",
+   "meat"
+  ],
+  [
+   "Ossobuco",
+   "Braised veal shank",
+   "meat"
+  ],
+  [
+   "Baccalà mantecato",
+   "Venetian whipped salt cod on polenta or bread",
+   "ok"
+  ],
+  [
+   "Sarde in saor",
+   "Venetian sweet-and-sour sardines with onions",
+   "ok"
+  ],
+  [
+   "Nero di seppia",
+   "Cuttlefish-ink pasta or risotto",
+   "ok"
+  ],
+  [
+   "Fritto misto (di mare)",
+   "Mixed fried seafood",
+   "ok"
+  ],
+  [
+   "Cicchetti",
+   "Venetian bar snacks — mixed, point at the fish ones",
+   "ask"
+  ],
+  [
+   "Panzerotti",
+   "Fried filled dough (Luini in Milan) — fillings vary",
+   "ask"
+  ],
+  [
+   "Schiacciata",
+   "Tuscan flatbread sandwich (All'Antico Vinaio) — pick a non-meat filling",
+   "ask"
+  ],
+  [
+   "Coperto",
+   "Cover charge per person on the bill — normal, not a tip",
+   "info"
+  ]
+ ],
+ "calm": [
+  "Sto avendo un attacco di panico. Ho bisogno di un momento.",
+  "Può aiutarmi, per favore?",
+  "Un po’ d’acqua, per favore?",
+  "Chiami il 112, per favore."
+ ],
+ "taxi": "Buongiorno! A questo indirizzo, per favore:"
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Japan 2027",
+  "people": [ { "name": "Alex" }, { "name": "Sam", "diet": "pescatarian" } ],
+  "start": "2027-04-01", "overnightFlight": true, "homeAirport": "PHL", "homeCurrency": "USD",
+  "route": [
+    { "city": "Tokyo", "country": "Japan", "nights": 4 }, { "city": "Hakone", "country": "Japan", "nights": 1 },
+    { "city": "Kyoto", "country": "Japan", "nights": 3 }, { "city": "Osaka", "country": "Japan", "nights": 2 }
+  ],
+  "theme": { "accent": "#0f766e" }
+}

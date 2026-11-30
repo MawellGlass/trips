@@ -1,0 +1,239 @@
+{
+ "code": "de",
+ "lang": {
+  "name": "Deutsch",
+  "flag": "🇩🇪",
+  "tts": "de-DE",
+  "english": "German"
+ },
+ "phrases": {
+  "hello": [
+   "Guten Tag",
+   "GOO-ten tahk"
+  ],
+  "evening": [
+   "Guten Abend",
+   "GOO-ten AH-bent"
+  ],
+  "please": [
+   "Bitte",
+   "BIT-teh"
+  ],
+  "thanks": [
+   "Danke schön",
+   "DAHN-keh shurn"
+  ],
+  "sorry": [
+   "Entschuldigung",
+   "ent-SHOOL-dee-goong"
+  ],
+  "english": [
+   "Sprechen Sie Englisch?",
+   "SHPREH-khen zee ENG-lish"
+  ],
+  "little": [
+   "Ich spreche nur ein bisschen Deutsch",
+   "ikh SHPREH-kheh noor ine BISS-khen doytch"
+  ],
+  "slowly": [
+   "Können Sie bitte langsamer sprechen?",
+   "KURN-en zee BIT-teh LAHNG-zah-mer SHPREH-khen"
+  ],
+  "yesno": [
+   "Ja / Nein",
+   "yah / nine"
+  ],
+  "bye": [
+   "Auf Wiedersehen",
+   "owf VEE-der-zay-en"
+  ],
+  "table": [
+   "Einen Tisch für zwei, bitte",
+   "EYE-nen tish fewr tsvy"
+  ],
+  "menu": [
+   "Die Speisekarte, bitte",
+   "dee SHPY-zeh-kar-teh"
+  ],
+  "recommend": [
+   "Was empfehlen Sie?",
+   "vahs emp-FAY-len zee"
+  ],
+  "local": [
+   "Wir möchten eine regionale Spezialität probieren",
+   "veer MURKH-ten EYE-neh reh-gyo-NAH-leh shpeh-tsya-lee-TAIT pro-BEE-ren"
+  ],
+  "water": [
+   "Ein Glas Leitungswasser, bitte",
+   "ine glahs LY-toongs-vah-ser"
+  ],
+  "bill": [
+   "Die Rechnung, bitte",
+   "dee REKH-noong"
+  ],
+  "card": [
+   "Kann ich mit Karte zahlen?",
+   "kahn ikh mit KAR-teh TSAH-len"
+  ],
+  "delicious": [
+   "Es war sehr lecker!",
+   "es var zair LEK-er"
+  ],
+  "cheers": [
+   "Prost!",
+   "prohst"
+  ],
+  "nomeat": [
+   "Sie isst kein Fleisch, aber Fisch",
+   "zee ist kine flysh, AH-ber fish"
+  ],
+  "broth": [
+   "Ist da Fleisch drin, auch in der Brühe?",
+   "ist dah flysh drin, owkh in der BREW-eh"
+  ],
+  "noham": [
+   "Ohne Schinken und Speck, bitte",
+   "OH-neh SHING-ken oont shpek"
+  ],
+  "fishday": [
+   "Was ist der Fisch des Tages?",
+   "vahs ist der fish des TAH-ges"
+  ],
+  "vegstock": [
+   "Geht das mit Gemüsebrühe?",
+   "gayt dahs mit geh-MEW-zeh-brew-eh"
+  ],
+  "station": [
+   "Wo ist der Bahnhof?",
+   "voh ist der BAHN-hohf"
+  ],
+  "platform": [
+   "Von welchem Gleis fährt der Zug nach …?",
+   "fon VEL-khem glys fairt der tsook nahkh"
+  ],
+  "tickets": [
+   "Zwei Fahrkarten nach …, bitte",
+   "tsvy FAR-kar-ten nahkh"
+  ],
+  "bus": [
+   "Fährt dieser Bus nach …?",
+   "fairt DEE-zer boos nahkh"
+  ],
+  "stop": [
+   "Wo muss ich für … aussteigen?",
+   "voh mooss ikh fewr … OWS-shty-gen"
+  ],
+  "seat": [
+   "Ist dieser Platz frei?",
+   "ist DEE-zer plahts fry"
+  ],
+  "wc": [
+   "Wo ist die Toilette?",
+   "voh ist dee toy-LET-teh"
+  ],
+  "howmuch": [
+   "Wie viel kostet das?",
+   "vee feel KOS-tet dahs"
+  ],
+  "looking": [
+   "Ich schaue nur, danke",
+   "ikh SHOW-eh noor"
+  ],
+  "taxfree": [
+   "Kann ich ein Tax-Free-Formular bekommen?",
+   "kahn ikh ine tax-free for-moo-LAR beh-KOM-en"
+  ],
+  "bags": [
+   "Können wir unser Gepäck hier lassen?",
+   "KURN-en veer OON-zer geh-PEK heer LAH-sen"
+  ],
+  "laundry": [
+   "Waschen, trocknen und falten, bitte — können wir es [Tag] abholen?",
+   "VAH-shen, TROK-nen oont FAHL-ten — KURN-en veer es … AHP-hoh-len"
+  ],
+  "doctor": [
+   "Ich brauche einen Arzt",
+   "ikh BROW-kheh EYE-nen artst"
+  ],
+  "pharmacy": [
+   "Wo ist die Apotheke?",
+   "voh ist dee ah-po-TAY-keh"
+  ],
+  "lost": [
+   "Ich habe mich verlaufen — können Sie es mir auf der Karte zeigen?",
+   "ikh HAH-beh mikh fer-LOW-fen — KURN-en zee es meer owf der KAR-teh TSY-gen"
+  ],
+  "vegetarian": [
+   "Ich bin Vegetarier(in) — kein Fleisch und kein Fisch",
+   "ikh bin veh-geh-TAH-ree-er — kine flysh oont kine fish"
+  ],
+  "vegan": [
+   "Ich bin Veganer(in) — kein Fleisch, Fisch, keine Eier und keine Milchprodukte",
+   "ikh bin veh-GAH-ner — kine flysh, fish, KY-neh EYE-er oont KY-neh MILKH-pro-dook-teh"
+  ],
+  "gluten": [
+   "Ich darf kein Gluten essen (Weizen, Gerste, Roggen)",
+   "ikh darf kine gloo-TAYN ES-sen (VY-tsen, GAIR-steh, ROG-gen)"
+  ],
+  "nuts": [
+   "Ich bin allergisch gegen Nüsse — es ist ernst",
+   "ikh bin ah-LAIR-gish GAY-gen NEW-seh — es ist airnst"
+  ],
+  "shellfish": [
+   "Ich bin allergisch gegen Schalentiere und Meeresfrüchte",
+   "ikh bin ah-LAIR-gish GAY-gen SHAH-len-tee-reh oont MAY-res-frewkh-teh"
+  ],
+  "nopork": [
+   "Kein Schweinefleisch, bitte",
+   "kine SHVY-neh-flysh, BIT-teh"
+  ],
+  "dairy": [
+   "Ohne Milch, Butter und Käse, bitte",
+   "OH-neh milkh, BOO-ter oont KAY-zeh"
+  ],
+  "allergy": [
+   "Ich habe eine schwere Lebensmittelallergie — bitte fragen Sie in der Küche nach",
+   "ikh HAH-beh EYE-neh SHVAIR-eh LAY-bens-mit-tel-ah-lair-GEE — BIT-teh FRAH-gen zee in der KEW-kheh nahkh"
+  ]
+ },
+ "tips": [
+  "Freiburg (Germany) speaks Standard German: <b>“Guten Tag”</b>, <b>“Danke schön”</b>, <b>“Tschüss”</b>.",
+  "Germany is more cash-friendly than France/Switzerland — carry some euros for bakeries and market stalls.",
+  "Tipping: round up or add ~5–10%; say the total you want to pay when handing over money (“Zwanzig, bitte” = make it 20).",
+  "Shops close on Sundays in Germany."
+ ],
+ "menu": [
+  [
+   "Schäufele",
+   "Freiburg / Baden smoked pork shoulder",
+   "meat"
+  ],
+  [
+   "Flammkuchen",
+   "Thin flatbread — usually with Speck (bacon); ask “ohne Speck”",
+   "ask"
+  ],
+  [
+   "Forelle",
+   "Black Forest trout",
+   "ok"
+  ],
+  [
+   "Schwarzwälder Kirschtorte",
+   "Black Forest cherry cake",
+   "ok"
+  ],
+  [
+   "Maultaschen",
+   "Swabian filled pasta — usually meat, veg versions exist",
+   "ask"
+  ]
+ ],
+ "calm": [
+  "Ich habe eine Panikattacke. Ich brauche einen Moment.",
+  "Können Sie mir bitte helfen?",
+  "Etwas Wasser, bitte?",
+  "Bitte rufen Sie die 112 an."
+ ],
+ "taxi": "Guten Tag! Bitte zu dieser Adresse:"
+}

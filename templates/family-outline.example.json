@@ -1,0 +1,8 @@
+{ "name": "Family Reunion 2027", "start": "2027-06-20", "overnightFlight": true, "homeAirport": "PHL",
+  "people": [
+    { "name": "Alex", "group": "Rivera family" }, { "name": "Sam", "group": "Rivera family", "diet": "pescatarian" },
+    { "name": "Jordan", "group": "Chen family" }, { "name": "Mei", "group": "Chen family", "diet": "vegetarian" },
+    { "name": "Lily", "group": "Chen family", "diet": "nut allergy" }, { "name": "Leo", "group": "Chen family" },
+    { "name": "Grandma Rose" } ],
+  "route": [ { "city": "Rome", "country": "Italy", "nights": 3 }, { "city": "Florence", "country": "IT", "nights": 2 }, { "city": "Barcelona", "country": "spain", "nights": 3, "by": "flight" } ],
+  "theme": { "accent": "#7c3aed" } }

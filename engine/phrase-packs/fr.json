@@ -1,0 +1,270 @@
+{
+ "code": "fr",
+ "lang": {
+  "name": "Français",
+  "flag": "🇫🇷",
+  "tts": "fr-FR",
+  "english": "French"
+ },
+ "phrases": {
+  "hello": [
+   "Bonjour",
+   "bohn-ZHOOR"
+  ],
+  "evening": [
+   "Bonsoir",
+   "bohn-SWAHR"
+  ],
+  "please": [
+   "S'il vous plaît",
+   "seel voo PLEH"
+  ],
+  "thanks": [
+   "Merci beaucoup",
+   "mair-SEE boh-KOO"
+  ],
+  "sorry": [
+   "Excusez-moi",
+   "ex-kew-zay MWAH"
+  ],
+  "english": [
+   "Vous parlez anglais ?",
+   "voo par-LAY ahn-GLEH"
+  ],
+  "little": [
+   "Je parle un peu français",
+   "zhuh parl uhn puh frahn-SEH"
+  ],
+  "slowly": [
+   "Vous pouvez parler plus lentement, s'il vous plaît ?",
+   "voo poo-VAY par-LAY plew lahnt-MAHN"
+  ],
+  "yesno": [
+   "Oui / Non",
+   "wee / nohn"
+  ],
+  "bye": [
+   "Au revoir",
+   "oh ruh-VWAHR"
+  ],
+  "table": [
+   "Une table pour deux, s'il vous plaît",
+   "ewn TAH-bluh poor DUH"
+  ],
+  "menu": [
+   "La carte, s'il vous plaît",
+   "la KART"
+  ],
+  "recommend": [
+   "Qu'est-ce que vous recommandez ?",
+   "kess-kuh voo ruh-ko-mahn-DAY"
+  ],
+  "local": [
+   "On aimerait goûter une spécialité locale",
+   "ohn em-REH goo-TAY ewn spay-see-ah-lee-TAY lo-KAHL"
+  ],
+  "water": [
+   "Une carafe d'eau, s'il vous plaît",
+   "ewn ka-RAHF doh"
+  ],
+  "bill": [
+   "L'addition, s'il vous plaît",
+   "la-dee-SYOHN"
+  ],
+  "card": [
+   "Je peux payer par carte ?",
+   "zhuh puh pay-YAY par KART"
+  ],
+  "delicious": [
+   "C'était délicieux !",
+   "say-TEH day-lee-SYUH"
+  ],
+  "cheers": [
+   "Santé !",
+   "sahn-TAY"
+  ],
+  "nomeat": [
+   "Elle ne mange pas de viande, mais elle mange du poisson",
+   "el nuh mahnzh pah duh VYAHND, meh el mahnzh dew pwah-SOHN"
+  ],
+  "broth": [
+   "Il y a de la viande dedans, même dans le bouillon ?",
+   "eel-yah duh la VYAHND duh-DAHN, mem dahn luh boo-YOHN"
+  ],
+  "noham": [
+   "Sans jambon ni lardons, s'il vous plaît",
+   "sahn zhahm-BOHN nee lar-DOHN"
+  ],
+  "fishday": [
+   "Quel est le poisson du jour ?",
+   "kel eh luh pwah-SOHN dew ZHOOR"
+  ],
+  "vegstock": [
+   "C'est possible avec un bouillon de légumes ?",
+   "say po-SEE-bluh ah-VEK uhn boo-YOHN duh lay-GEWM"
+  ],
+  "station": [
+   "Où est la gare ?",
+   "oo eh la GAR"
+  ],
+  "platform": [
+   "Le train pour …, c'est quel quai ?",
+   "luh TRAHN poor …, say kel KAY"
+  ],
+  "tickets": [
+   "Deux billets pour …, s'il vous plaît",
+   "duh bee-YEH poor"
+  ],
+  "bus": [
+   "Ce bus va à … ?",
+   "suh bewss vah ah"
+  ],
+  "stop": [
+   "Je descends où pour … ?",
+   "zhuh day-SAHN oo poor"
+  ],
+  "seat": [
+   "Cette place est libre ?",
+   "set plahs eh LEE-bruh"
+  ],
+  "wc": [
+   "Où sont les toilettes ?",
+   "oo sohn lay twah-LET"
+  ],
+  "howmuch": [
+   "C'est combien ?",
+   "say kohm-BYAHN"
+  ],
+  "looking": [
+   "Je regarde seulement, merci",
+   "zhuh ruh-GARD suhl-MAHN"
+  ],
+  "taxfree": [
+   "Je peux avoir la détaxe ?",
+   "zhuh puh ah-VWAHR la day-TAKS"
+  ],
+  "bags": [
+   "On peut laisser nos bagages ici ?",
+   "ohn puh leh-SAY noh ba-GAHZH ee-SEE"
+  ],
+  "laundry": [
+   "Lavage, séchage et pliage, s'il vous plaît — on peut le récupérer [jour] ?",
+   "la-VAHZH, say-SHAHZH ay plee-AHZH — ohn puh luh ray-kew-pay-RAY"
+  ],
+  "doctor": [
+   "J'ai besoin d'un médecin",
+   "zhay buh-ZWAHN duhn mayd-SAHN"
+  ],
+  "pharmacy": [
+   "Où est la pharmacie ?",
+   "oo eh la far-ma-SEE"
+  ],
+  "lost": [
+   "Je suis perdu — vous pouvez me montrer sur la carte ?",
+   "zhuh swee pair-DEW — voo poo-VAY muh mohn-TRAY sewr la KART"
+  ],
+  "vegetarian": [
+   "Je suis végétarien(ne) — ni viande ni poisson",
+   "zhuh swee vay-zhay-ta-RYAHN — nee VYAHND nee pwah-SOHN"
+  ],
+  "vegan": [
+   "Je suis végan(e) — ni viande, ni poisson, ni œufs, ni produits laitiers",
+   "zhuh swee vay-GAHN — nee VYAHND, nee pwah-SOHN, nee ZUH, nee pro-DWEE leh-TYAY"
+  ],
+  "gluten": [
+   "Je ne peux pas manger de gluten (blé, orge, seigle)",
+   "zhuh nuh puh pah mahn-ZHAY duh glew-TEN (BLAY, ORZH, SEG-luh)"
+  ],
+  "nuts": [
+   "Je suis allergique aux fruits à coque — c'est grave",
+   "zhuh swee za-lair-ZHEEK oh FRWEE ah KOK — say GRAHV"
+  ],
+  "shellfish": [
+   "Je suis allergique aux fruits de mer",
+   "zhuh swee za-lair-ZHEEK oh frwee duh MAIR"
+  ],
+  "nopork": [
+   "Pas de porc, s'il vous plaît",
+   "pah duh POR, seel voo PLEH"
+  ],
+  "dairy": [
+   "Sans lait, beurre ni fromage, s'il vous plaît",
+   "sahn LEH, BUR nee fro-MAHZH"
+  ],
+  "allergy": [
+   "J'ai une allergie alimentaire grave — vérifiez avec le chef, s'il vous plaît",
+   "zhay ewn a-lair-ZHEE a-lee-mahn-TAIR GRAHV — vay-ree-FYAY ah-VEK luh SHEF"
+  ]
+ },
+ "tips": [
+  "Always open with <b>“Bonjour, madame / monsieur”</b> before asking anything — in shops, bakeries, buses. Skipping it reads as rude; saying it buys a lot of goodwill. Switch to <b>“Bonsoir”</b> from about 6pm.",
+  "Your French is your superpower here: lead in French even if they reply in English. <b>“Est-ce que je pourrais…”</b> (could I…) is the polite request opener.",
+  "Service is included (<i>service compris</i>). Leave a few euros or round up for good service — no 15–20%.",
+  "<b>“Une carafe d'eau”</b> = free tap water. “Une bouteille d'eau” is paid bottled water.",
+  "Monaco speaks French (the local Monégasque dialect is ceremonial). Strasbourg is French too; you'll see Alsatian dialect on signs."
+ ],
+ "menu": [
+  [
+   "Bouillabaisse",
+   "Marseille's saffron fish stew (served in 2 courses)",
+   "ok"
+  ],
+  [
+   "Socca",
+   "Crispy chickpea-flour pancake — Nice street food",
+   "ok"
+  ],
+  [
+   "Pissaladière",
+   "Onion tart topped with anchovies and olives",
+   "ok"
+  ],
+  [
+   "Pan bagnat",
+   "Nice's tuna / anchovy salad sandwich",
+   "ok"
+  ],
+  [
+   "Salade niçoise",
+   "Tuna or anchovy, egg, olives, raw veg",
+   "ok"
+  ],
+  [
+   "Estocaficada / stockfish",
+   "Dried cod stewed with tomato and olives",
+   "ok"
+  ],
+  [
+   "Daube niçoise",
+   "Slow-braised beef stew in red wine",
+   "meat"
+  ],
+  [
+   "Petits farcis",
+   "Stuffed vegetables — usually stuffed with meat; ask “sans viande ?”",
+   "ask"
+  ],
+  [
+   "Barbagiuan",
+   "Monaco's fried pastry, usually chard + ricotta — confirm the filling",
+   "ask"
+  ],
+  [
+   "Navettes",
+   "Marseille's boat-shaped orange-blossom biscuits",
+   "ok"
+  ],
+  [
+   "Tarte flambée (Strasbourg)",
+   "Alsace flatbread — classic version has bacon lardons; ask “sans lardons”",
+   "ask"
+  ]
+ ],
+ "calm": [
+  "Je fais une crise de panique. J’ai besoin d’un moment.",
+  "Pouvez-vous m’aider, s’il vous plaît ?",
+  "Un peu d’eau, s’il vous plaît ?",
+  "Appelez le 112, s’il vous plaît."
+ ],
+ "taxi": "Bonjour ! À cette adresse, s'il vous plaît :"
+}
