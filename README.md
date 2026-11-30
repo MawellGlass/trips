@@ -93,7 +93,8 @@ engine/
   phrase-packs/         _core.json (shared phrase list) + one JSON pack per language
   games-defaults.json   generic game content; games-client.js, calm-client.js, *.css, assets/
 trips/<trip>/           trip.config.json, trip-data.json, lang-data.json, games-data.json, gate.json
-.github/workflows/      the publish pipeline
+<trip>/                 the built trip app (index.html, sw.js, manifest) — what GitHub Pages serves
+trips.json, site.json   trip list + which repo this site is
 ```
 
 ## Data reference (for the Advanced editor)
