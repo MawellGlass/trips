@@ -4,15 +4,19 @@ A reusable trip planner: a **phone app for each trip** (itinerary, bookings, bud
 games, safety info — works offline) and **Trip Studio**, a web app where you create and edit trips with forms.
 No code, no AI needed. The original `Europe-2026-Trip` folder is untouched and still powers the live Europe site.
 
-## Two ways to run it
+## Where it lives
 
-| | Published website (recommended) | On this computer |
+- **Live:** https://mawellglass.github.io/trips/ — Trip Studio. Each trip's app is at `https://mawellglass.github.io/trips/<trip>/`.
+- **Repo:** https://github.com/MawellGlass/trips — the repo *is* the website (GitHub Pages serves `main` as-is).
+  Every Studio save builds the trip app in your browser and commits source + app in one commit; it's live in ~20–60 s.
+  No build server, no Actions, nothing to maintain.
+- **Separate from Europe 2026:** that planner keeps its own repo (`europe-2026-trip`), URL, phone app, storage and offline cache.
+
+| | On the web (recommended) | On this computer |
 |---|---|---|
-| Start | open `https://<you>.github.io/<repo>/` | `node trip.js studio` → http://127.0.0.1:8790/ |
-| Trips saved to | GitHub (one commit per save) | the `trips/` folder |
-| Trip apps | rebuilt & published automatically (~1 min) | rebuilt on every save, opened from Studio |
-| Needs | a GitHub token pasted once in Studio → Settings | Node.js |
-
+| Start | open the live URL above | `node trip.js studio` → http://127.0.0.1:8790/ (in a clone of the repo) |
+| Saving | Settings → paste a GitHub token once per browser | saves to `trips/`, rebuilds `<trip>/` |
+| Publish | automatic on save | `git push` |
 ## Using Trip Studio
 
 1. **＋ New trip** — name, departure date, who's going (any number of people, optionally in groups/families,
@@ -51,17 +55,15 @@ No code, no AI needed. The original `Europe-2026-Trip` folder is untouched and s
 - **Any currency** (all ISO codes): symbols and names come from the browser; live exchange rates with an
   offline fallback; low-value currencies (¥, ₫, ₩) get sensible "quick math".
 
-## Publishing on GitHub (one-time setup)
+## Saving from a browser (one-time per browser)
 
-1. Create a **public** repo (e.g. `trips`) and push this folder to it (`main` branch).
-2. Repo → Settings → Pages → Source: **GitHub Actions**. The included workflow
-   (`.github/workflows/pages.yml`) builds Studio + every trip on each push.
-3. Open `https://<you>.github.io/<repo>/`, go to **Settings**, paste a fine-grained token
-   (repository access: only this repo; permission: Contents → Read and write). Done — create and edit
-   trips from any browser; each trip's app lives at `https://<you>.github.io/<repo>/<trip>/`.
-4. On each phone, open the trip's app and *Add to Home Screen*. The in-app ☁ sync (ticks, budget, games)
-   uses the same kind of token; share the in-app setup link with your travel partners.
+Trip Studio → **Settings** → paste a GitHub **fine-grained token**: GitHub → Settings → Developer settings →
+Fine-grained tokens → Generate → Repository access: *only* `trips` → Permissions: **Contents: Read and write**.
+It's stored only in that browser. On each phone, open the trip's app and *Add to Home Screen*; the in-app ☁ sync
+(ticks, budget, games) uses the same kind of token, and the app can share a setup link with your travel partners.
 
+To publish this engine somewhere else: fork/copy the repo, edit `site.json` (owner/repo/branch), enable
+Pages → *Deploy from a branch* → `main` / root.
 Privacy: trip files are public in a public repo. A trip **passcode** (Studio → Overview) hides the app
 from casual visitors but is not encryption — keep passport/card numbers out of trips. The in-app
 🔒 Private info and 🎟 Ticket wallet stay on each phone and are never uploaded.
@@ -73,7 +75,7 @@ from casual visitors but is not encryption — keep passport/card numbers out of
 | `node trip.js studio [port]` | Run Trip Studio locally |
 | `node trip.js new [--outline f.json]` | Create a trip from questions or an outline file |
 | `node trip.js check <trip>` / `build <trip>` / `preview <trip>` | Validate / build / serve one trip |
-| `node trip.js build-site [out]` | Build the whole website (what the GitHub Action runs) |
+| `node trip.js build-all` | Rebuild every trip app in place (after engine changes), then `git push` |
 | `node trip.js geocode <trip>` / `rates <trip>` | Refresh weather coordinates / fallback exchange rates |
 | `node trip.js list` | List trips |
 
