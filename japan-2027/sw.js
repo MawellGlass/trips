@@ -1,5 +1,5 @@
 /* Offline support for a Trip Planner v2 site. Generated from engine/sw-template.js by engine/build.js. */
-const VERSION = "20261130152650";
+const VERSION = "20261130153107";
 const SHELL = "japan2027-shell-" + VERSION;
 const DATA_CACHE = "japan2027-data";
 const SHELL_URLS = [
